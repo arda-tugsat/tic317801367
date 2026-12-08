@@ -1,0 +1,8 @@
+{
+ "scenario": "S3_binary",
+ "outer": false,
+ "b_mass_msun": 0.112,
+ "K_b": 8.39701288315459,
+ "wobble_uas": 12.043484677062326,
+ "orbit": null
+}

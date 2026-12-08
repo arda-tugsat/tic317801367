@@ -1,0 +1,539 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Source Identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: designation
+#   datatype: string
+#   description: Unique source designation (unique across all Data Releases)
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: quality_flag
+#   datatype: int16
+#   description: Bitwise code indicating the quality of the astrometry of this source
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+# - name: spurious_class
+#   datatype: int16
+#   description: Bitwise code indicating the spurious category for this source
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: unreliable_astrometry
+#   datatype: bool
+#   description: Unreliable AGIS astrometry
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: random_index_as
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: in_gaia_source
+#   datatype: bool
+#   description: Flag indicating presence in the main Gaia source catalogue
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: astro_pipeline
+#   datatype: int16
+#   description: Pipeline module that provided the astrometry for this source
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: ref_epoch
+#   unit: yr
+#   datatype: float64
+#   description: Reference epoch
+#   meta: !!omap
+#   - {ucd: meta.ref;time.epoch}
+#   - {utype: 'stc:AstroCoords.Time.TimeInstant'}
+# - name: ra
+#   unit: deg
+#   datatype: float64
+#   description: Right ascension
+#   meta: !!omap
+#   - {ucd: pos.eq.ra;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C1'}
+# - name: ra_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of right ascension
+#   meta: !!omap
+#   - {ucd: stat.error;pos.eq.ra}
+#   - {utype: 'stc:AstroCoords.Position3D.Error3.C1'}
+# - name: dec
+#   unit: deg
+#   datatype: float64
+#   description: Declination
+#   meta: !!omap
+#   - {ucd: pos.eq.dec;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C2'}
+# - name: dec_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of declination
+#   meta: !!omap
+#   - {ucd: stat.error;pos.eq.dec}
+#   - {utype: 'stc:AstroCoords.Position3D.Error3.C2'}
+# - name: parallax
+#   unit: mas
+#   datatype: float64
+#   description: Parallax
+#   meta: !!omap
+#   - {ucd: pos.parallax.trig}
+# - name: parallax_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of parallax
+#   meta: !!omap
+#   - {ucd: stat.error;pos.parallax.trig}
+# - name: parallax_over_error
+#   datatype: float32
+#   description: Parallax divided by its standard error
+#   meta: !!omap
+#   - {ucd: stat.snr;pos.parallax.trig}
+# - name: pmra
+#   unit: mas / yr
+#   datatype: float64
+#   description: Proper motion in right ascension direction
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq.ra}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C1'}
+# - name: pmra_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Standard error of proper motion in right ascension direction
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm;pos.eq.ra}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C1'}
+# - name: pmdec
+#   unit: mas / yr
+#   datatype: float64
+#   description: Proper motion in declination direction
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq.dec}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C2'}
+# - name: pmdec_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Standard error of proper motion in declination direction
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm;pos.eq.dec}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C2'}
+# - name: pm
+#   unit: mas / yr
+#   datatype: float32
+#   description: Total proper motion
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq}
+# - name: ra_dec_corr
+#   datatype: float32
+#   description: Correlation between right ascension and declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_parallax_corr
+#   datatype: float32
+#   description: Correlation between right ascension and parallax
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_pmra_corr
+#   datatype: float32
+#   description: Correlation between RA and proper motion in RA
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_pmdec_corr
+#   datatype: float32
+#   description: Correlation between right ascension and proper motion in declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: dec_parallax_corr
+#   datatype: float32
+#   description: Correlation between declination and parallax
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: dec_pmra_corr
+#   datatype: float32
+#   description: Correlation between declination and proper motion in right ascension
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: dec_pmdec_corr
+#   datatype: float32
+#   description: Correlation between declination and proper motion in declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: parallax_pmra_corr
+#   datatype: float32
+#   description: Correlation between parallax and proper motion in right ascension
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: parallax_pmdec_corr
+#   datatype: float32
+#   description: Correlation between parallax and proper motion in declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: pmra_pmdec_corr
+#   datatype: float32
+#   description: Correlation between proper motion in RA and proper motion in Dec
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: astrometric_n_obs_al
+#   datatype: int16
+#   description: Total number of observations in the along-scan (AL) direction
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_n_obs_ac
+#   datatype: int16
+#   description: Total number of observations in the across-scan (AC) direction
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_n_good_obs_al
+#   datatype: int16
+#   description: Number of good observations in the along-scan (AL) direction
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_gof_al
+#   datatype: float32
+#   description: Goodness of fit statistic of model wrt along-scan observations
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: astrometric_chi2_al
+#   datatype: float32
+#   description: AL chi-square value
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: mean_parallax_factor_al
+#   datatype: float32
+#   description: Mean Parallax factor AL
+#   meta: !!omap
+#   - {ucd: arith.factor;pos.parallax}
+# - name: astrometric_excess_noise
+#   unit: mas
+#   datatype: float32
+#   description: Rescaled excess noise of the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: astrometric_params
+#   datatype: int16
+#   description: Bitwise code describing which astrometric parameters are provided
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+# - name: tentative_parallax_bias
+#   unit: mas
+#   datatype: float64
+#   description: Parallax bias correction
+#   meta: !!omap
+#   - {ucd: stat.error.sys;pos.parallax.trig}
+# - name: blended
+#   datatype: int16
+#   description: Source update flag indicating use of blended transits
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: astrometric_primary_flag
+#   datatype: bool
+#   description: Primary or secondary
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: rv_used_in_astrometry
+#   unit: km / s
+#   datatype: float32
+#   description: Assumed radial velocity used in the astrometric solution
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: nu_eff_used_in_astrometry
+#   unit: 1 / um
+#   datatype: float32
+#   description: Effective wavenumber of the source used in the astrometric solution
+#   meta: !!omap
+#   - {ucd: em.wavenumber;em.opt}
+# - name: pseudocolour
+#   unit: 1 / um
+#   datatype: float32
+#   description: Astrometrically estimated pseudocolour of the source
+#   meta: !!omap
+#   - {ucd: em.wavenumber}
+# - name: pseudocolour_error
+#   unit: 1 / um
+#   datatype: float32
+#   description: Standard error of the pseudocolour of the source
+#   meta: !!omap
+#   - {ucd: stat.error;em.wavenumber}
+# - name: ra_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between right ascension and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.eq.ra}
+# - name: dec_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between declination and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.eq.dec}
+# - name: parallax_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between parallax and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.parallax}
+# - name: pmra_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between proper motion in right asension and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.pm;pos.eq.ra}
+# - name: pmdec_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between proper motion in declination and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.pm;pos.eq.dec}
+# - name: astrometric_matched_transits
+#   datatype: int16
+#   description: Matched FOV transits used in the AGIS solution
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: visibility_periods_used
+#   datatype: int16
+#   description: Number of visibility periods used in Astrometric solution
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_sigma5d_max
+#   unit: mas
+#   datatype: float32
+#   description: The longest semi-major axis of the 5-d error ellipsoid
+#   meta: !!omap
+#   - {ucd: stat;pos.errorEllipse}
+# - name: matched_transits
+#   datatype: int16
+#   description: Number of transits matched to this source
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: matched_multi_peak_transits
+#   datatype: int16
+#   description: Number of transits matched having more than one DIPD peak
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: matched_semesters
+#   datatype: int16
+#   description: Number of semesters having at least one peak matched
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: which_matched_semesters
+#   datatype: int32
+#   description: Bitwise info on which semesters have at least one matched peak
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: verified_transits
+#   datatype: int16
+#   description: Number of processable transits matched to this source
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: blended_transits
+#   datatype: int16
+#   description: Number of transits where this source blended with another source
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: matched_transits_sso
+#   datatype: int16
+#   description: Number of transits that are also matched to a Solar System Object
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: ipd_gof_harmonic_amplitude
+#   datatype: float32
+#   description: Amplitude of the IPD GoF versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ipd_gof_harmonic_phase
+#   unit: deg
+#   datatype: float32
+#   description: Phase of the IPD GoF versus position angle of scan
+#   meta: !!omap
+#   - {ucd: pos.posAng;stat.value}
+# - name: ipd_frac_multi_peak
+#   datatype: int16
+#   description: Percent of successful-IPD windows with more than one peak
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ipd_frac_odd_win
+#   datatype: int16
+#   description: Percent of transits with truncated windows or multiple gate
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ipd_frac_high_gof
+#   datatype: int16
+#   description: Percent of successful-IPD windows with only one peak but high GoF
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ruwe
+#   datatype: float32
+#   description: Renormalised unit weight error
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: scan_direction_strength_k1
+#   datatype: float32
+#   description: Degree of concentration of scan directions across the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: scan_direction_strength_k2
+#   datatype: float32
+#   description: Degree of concentration of scan directions across the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: scan_direction_strength_k3
+#   datatype: float32
+#   description: Degree of concentration of scan directions across the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: scan_direction_strength_k4
+#   datatype: float32
+#   description: Degree of concentration of scan directions across the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: scan_direction_mean_k1
+#   unit: deg
+#   datatype: float32
+#   description: Mean position angle of scan directions across the source
+#   meta: !!omap
+#   - {ucd: pos.posAng;stat.mean}
+# - name: scan_direction_mean_k2
+#   unit: deg
+#   datatype: float32
+#   description: Mean position angle of scan directions across the source
+#   meta: !!omap
+#   - {ucd: pos.posAng;stat.mean}
+# - name: scan_direction_mean_k3
+#   unit: deg
+#   datatype: float32
+#   description: Mean position angle of scan directions across the source
+#   meta: !!omap
+#   - {ucd: pos.posAng;stat.mean}
+# - name: scan_direction_mean_k4
+#   unit: deg
+#   datatype: float32
+#   description: Mean position angle of scan directions across the source
+#   meta: !!omap
+#   - {ucd: pos.posAng;stat.mean}
+# - name: duplicated_source
+#   datatype: bool
+#   description: Source with multiple source identifiers
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: astrometric_duplicate_source_id
+#   datatype: int64
+#   description: Duplicate source identifier
+#   meta: !!omap
+#   - {ucd: meta.id}
+# - name: l
+#   unit: deg
+#   datatype: float64
+#   description: Galactic longitude
+#   meta: !!omap
+#   - {ucd: pos.galactic.lon}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C1'}
+# - name: b
+#   unit: deg
+#   datatype: float64
+#   description: Galactic latitude
+#   meta: !!omap
+#   - {ucd: pos.galactic.lat}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C2'}
+# - name: ecl_lon
+#   unit: deg
+#   datatype: float64
+#   description: Ecliptic longitude
+#   meta: !!omap
+#   - {ucd: pos.ecliptic.lon}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C1'}
+# - name: ecl_lat
+#   unit: deg
+#   datatype: float64
+#   description: Ecliptic latitude
+#   meta: !!omap
+#   - {ucd: pos.ecliptic.lat}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C2'}
+# - name: sea_env_flag
+#   datatype: int16
+#   description: Flag indicating the nature of the source environment
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: sea_num_detections
+#   datatype: int32
+#   description: Number of components found by the image segregation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: sea_num_components
+#   datatype: int32
+#   description: Number of components for which parameters are provided
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: sea_power_ratio
+#   datatype: float32
+#   description: Ratio between the flux levels measured in two apertures by SEAPipe
+#   meta: !!omap
+#   - {ucd: phot.flux;arith.ratio}
+# - name: sea_power_fraction
+#   datatype: float32
+#   description: Fraction of the larger aperture above detection threshold in SEAPipe
+#   meta: !!omap
+#   - {ucd: arith.factor;phot.flux}
+# - name: sea_max_gap
+#   unit: deg
+#   datatype: float32
+#   description: Maximum angular gap between useable transits of SEAPipe
+#   meta: !!omap
+#   - {ucd: phys.angSize;stat.max}
+# - name: sea_num_transits
+#   datatype: int32
+#   description: Number of transits which were useable by SEAPipe
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: num_components
+#   datatype: int16
+#   description: The number of consolidated components found by SEAPipe
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: consolidated_num_input_cpts
+#   datatype: string
+#   description: Number of SEAPipe sources forming each of the components reported
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   subtype: float64[null]
+# - name: component_ids
+#   datatype: string
+#   description: Source identifiers for the consolidated components found by SEAPipe
+#   meta: !!omap
+#   - {ucd: meta.id.assoc}
+#   subtype: float64[null]
+# - name: source_ids_sharing_transits
+#   datatype: string
+#   description: Source identifier related to this one in data processing
+#   meta: !!omap
+#   - {ucd: meta.id.assoc}
+#   subtype: float64[null]
+# - name: healpix_id
+#   datatype: string
+#   description: Level 12 HEALPix identification string
+#   meta: !!omap
+#   - {ucd: pos.healpix}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: raw_g_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: Approximate G magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: healpix29
+#   datatype: int64
+#   description: Level 29 HEALPix index for HATS
+#   meta: !!omap
+#   - {ucd: pos.healpix}
+# schema: astropy-2.0
+solution_id source_id designation quality_flag spurious_class unreliable_astrometry random_index_as in_gaia_source astro_pipeline ref_epoch ra ra_error dec dec_error parallax parallax_error parallax_over_error pmra pmra_error pmdec pmdec_error pm ra_dec_corr ra_parallax_corr ra_pmra_corr ra_pmdec_corr dec_parallax_corr dec_pmra_corr dec_pmdec_corr parallax_pmra_corr parallax_pmdec_corr pmra_pmdec_corr astrometric_n_obs_al astrometric_n_obs_ac astrometric_n_good_obs_al astrometric_gof_al astrometric_chi2_al mean_parallax_factor_al astrometric_excess_noise astrometric_params tentative_parallax_bias blended astrometric_primary_flag rv_used_in_astrometry nu_eff_used_in_astrometry pseudocolour pseudocolour_error ra_pseudocolour_corr dec_pseudocolour_corr parallax_pseudocolour_corr pmra_pseudocolour_corr pmdec_pseudocolour_corr astrometric_matched_transits visibility_periods_used astrometric_sigma5d_max matched_transits matched_multi_peak_transits matched_semesters which_matched_semesters verified_transits blended_transits matched_transits_sso ipd_gof_harmonic_amplitude ipd_gof_harmonic_phase ipd_frac_multi_peak ipd_frac_odd_win ipd_frac_high_gof ruwe scan_direction_strength_k1 scan_direction_strength_k2 scan_direction_strength_k3 scan_direction_strength_k4 scan_direction_mean_k1 scan_direction_mean_k2 scan_direction_mean_k3 scan_direction_mean_k4 duplicated_source astrometric_duplicate_source_id l b ecl_lon ecl_lat sea_env_flag sea_num_detections sea_num_components sea_power_ratio sea_power_fraction sea_max_gap sea_num_transits num_components consolidated_num_input_cpts component_ids source_ids_sharing_transits healpix_id raw_g_mean_mag healpix29
+1636464728270176265 2991678303464551808 """Gaia DR4 2991678303464551808""" 0 0 False 2285468476 True 3 2017.5 89.1957910275583 0.008378193 -17.248900064469435 0.01056039 1.3141139137390085 0.015266138 86.080315 1.4680551883480288 0.004513308 6.142158261589972 0.006599089 6.3151636 -0.08341969 0.01330567 -0.1858057 0.3417347 -0.22849092 0.3211023 -0.1574991 -0.16992256 0.008441488 -0.052949537 1100 0 1095 31.104607 4625.0986 -0.010278509 0.17013115 95 -0.06510929760035476 0 False 55.576588 1.587166 1.5993848 0.0021513049 0.007904575 -0.026447576 0.01942402 -0.031372447 0.02501401 125 42 0.017904492 132 0 11 2047 132 0 0 0.13604517 22.471157 0 0 1 1.7354299 0.027937513 0.2255353 0.08975367 0.2533365 50.65105 -88.07347 54.82509 42.606857 False "" 222.77627479230884 -19.63273252785332 88.98715647138442 -40.685353520861106 0 1 1 1.4630845 1.0 41.768227 122 "" "" "" [] """5030021021302""" 13.11 1495839160180792093

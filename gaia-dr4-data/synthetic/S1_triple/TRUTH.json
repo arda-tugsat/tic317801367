@@ -1,0 +1,16 @@
+{
+ "scenario": "S1_triple",
+ "outer": true,
+ "b_mass_msun": 0.112,
+ "K_b": 8.39701288315459,
+ "wobble_uas": 12.043484677062326,
+ "orbit": {
+  "Pyr": 6.1,
+  "e": 0.4,
+  "om": 1.1,
+  "Om": 2.3,
+  "inc": 1.66,
+  "ph0": 0.35,
+  "alpha": 1.19
+ }
+}

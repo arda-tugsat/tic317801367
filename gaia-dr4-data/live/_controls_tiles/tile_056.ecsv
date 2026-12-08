@@ -1,0 +1,92 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier (unique within a particular Data Release)
+#   meta: !!omap
+#   - {ucd: meta.id}
+# - name: ra
+#   unit: deg
+#   datatype: float64
+#   description: Right ascension
+#   meta: !!omap
+#   - {ucd: pos.eq.ra;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C1'}
+# - name: dec
+#   unit: deg
+#   datatype: float64
+#   description: Declination
+#   meta: !!omap
+#   - {ucd: pos.eq.dec;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C2'}
+# - name: phot_g_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: G-band mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: bp_rp
+#   unit: mag
+#   datatype: float32
+#   description: BP - RP colour
+#   meta: !!omap
+#   - {ucd: phot.color;em.opt.B;em.opt.R}
+# - name: parallax
+#   unit: mas
+#   datatype: float64
+#   description: Parallax
+#   meta: !!omap
+#   - {ucd: pos.parallax.trig}
+# - name: ruwe
+#   datatype: float32
+#   description: Renormalised unit weight error
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: astrometric_excess_noise
+#   unit: mas
+#   datatype: float32
+#   description: Rescaled Excess noise of the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: radial_velocity
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: rv_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute the radial velocity
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: grvs_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated Grvs magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: random_index
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# schema: astropy-2.0
+source_id ra dec phot_g_mean_mag bp_rp parallax ruwe astrometric_excess_noise radial_velocity rv_nb_transits grvs_mag random_index
+3003951151034301952 93.2869717267764 -11.384798769333415 13.207289 0.7424927 1.3810197053017703 1.0246447 0.0 -21.435667 46 12.529155 1485298111
+2998185213278051584 91.56908713812791 -11.473152935355815 13.011204 0.83989716 1.353321559481814 1.0301533 0.0 0.712491 52 12.259616 1224843457
+3004198300632010752 92.27373876877236 -11.052452802320385 13.123893 0.8103676 1.637202890756054 1.0286636 0.0 -29.307487 48 12.386995 1926762310
+3004067772284262016 93.3593032475352 -10.981465999637521 12.999085 0.75455093 1.2210017359317487 0.9987297 0.0 -13.927338 41 12.3420725 550012596
+3004384947028568192 93.17371658246738 -10.170286888601181 12.980523 0.81569386 1.348299788366133 0.9878596 0.0 8.859072 36 12.2973385 705022577
+2997981013353770368 91.90740207690392 -11.601316029074074 12.97087 0.8119383 0.9118471124617568 0.99469256 0.0 8.288035 41 12.241392 70882871
+3004817329975584384 93.10945817251861 -9.8022120416198 13.030826 0.7715101 1.7398677921772192 0.98896664 0.0 6.581811 42 12.341884 87273432
+3004153293672934528 93.41971508552963 -10.644140782957965 13.100751 0.75913143 1.4319655113577439 0.97779167 0.0 15.582583 42 12.418918 104333185
+3004390032269424128 93.08418683646768 -10.048171760549112 13.164133 0.7727413 1.7232164101062497 0.98026365 0.0 41.907593 42 12.460789 790636414
+3005177110796082432 92.36853910604728 -9.969773660406318 13.0191765 0.73950195 1.4143532848876756 1.0085158 0.0 29.407051 47 12.372297 1885547945
+3000936225728306816 93.33242286358322 -11.614512240145874 12.942137 0.80952454 1.3495778073479907 0.98776364 0.0 44.831295 46 12.258353 958397753
+3004457342996839680 92.91654801238805 -9.798038643370289 13.039436 0.71873665 1.3477721319959057 1.0460961 0.00798568 34.705395 47 12.371725 1602072521
+3004449886934293376 92.66539758504479 -9.90757374874424 13.118317 0.8395672 1.9277844564229834 1.0106947 0.0 25.765717 41 12.371411 1622851840
+3005087805539981184 91.53262495712725 -10.107152260334885 13.086912 0.6437664 0.8309867046683455 0.9835905 0.0 24.095451 53 12.492419 1795297538
+3004114261010313600 93.25029881431159 -11.019482934757791 13.097041 0.8195343 1.6161697669490707 1.0173239 0.0 27.624483 31 12.407113 72956857

@@ -1,0 +1,5 @@
+# Keep every file byte for byte as committed: MANIFEST-SHA256.txt and the hash lists in research/ must match on any OS.
+* -text
+# Language statistics: the analysis is Python; the 3D model and the LaTeX are not the main language of the repository.
+docs/** linguist-documentation
+paper/** linguist-documentation

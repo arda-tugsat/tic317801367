@@ -1,0 +1,801 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: teff_espucd
+#   unit: K
+#   datatype: float32
+#   description: Effective temperature estimate from ESP-UCD based on the RP spectrum
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective}
+# - name: teff_espucd_uncertainty
+#   unit: K
+#   datatype: float32
+#   description: Uncertainty of the effective temperature estimate produced by ESP-UCD
+#   meta: !!omap
+#   - {ucd: stat.error;phys.temperature.effective}
+# - name: flags_espucd
+#   datatype: string
+#   description: Quality flags of the ESP-UCD parameter estimates
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: youthindex_espucd
+#   datatype: float32
+#   description: Youth index for ultracool dwarfs
+#   meta: !!omap
+#   - {ucd: spect.index}
+# - name: spectraltype_espels
+#   datatype: string
+#   description: Spectral type tag from ESP-ELS
+#   meta: !!omap
+#   - {ucd: src.spType}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: flags_espels_spectraltype
+#   datatype: string
+#   description: Quality flag of the spectraltype classification made by ESP-ELS
+#   meta: !!omap
+#   - {ucd: meta.code.qual;src.spType}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: spectraltype_espels_processmode
+#   datatype: string
+#   description: Processing mode adopted to derive the spectral type tag
+#   meta: !!omap
+#   - {ucd: meta.code.status;src.spType}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: ew_espels_halpha
+#   unit: nm
+#   datatype: float32
+#   description: Halpha pseudo-equivalent width from ESP-ELS
+#   meta: !!omap
+#   - {ucd: spect.line.eqWidth}
+# - name: ew_espels_halpha_uncertainty
+#   unit: nm
+#   datatype: float32
+#   description: Uncertainty of the Halpha pseudo-equivalent width from ESP-ELS
+#   meta: !!omap
+#   - {ucd: stat.error;spect.line.eqWidth}
+# - name: flags_espels_halpha
+#   datatype: string
+#   description: Quality flag of the Halpha pseudo-equivalent width from ESP-ELS
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: ew_espels_halpha_model
+#   unit: nm
+#   datatype: float32
+#   description: Halpha pseudo-equivalent width from ESP-ELS measured on the synthetic spectrum
+#   meta: !!omap
+#   - {ucd: spect.line.eqWidth}
+# - name: ew_espels_halpha_probability
+#   datatype: float32
+#   description: Probability that H-alpha is in emission
+#   meta: !!omap
+#   - {ucd: phys.emissMeasure;stat.probability}
+# - name: teff_gspphot
+#   unit: K
+#   datatype: float32
+#   description: Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective}
+# - name: teff_gspphot_lower
+#   unit: K
+#   datatype: float32
+#   description: Lower confidence level (16%) of effective temperature from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.temperature.effective}
+# - name: teff_gspphot_upper
+#   unit: K
+#   datatype: float32
+#   description: Upper confidence level (84%) of effective temperature from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.temperature.effective}
+# - name: logg_gspphot
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Surface gravity from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.gravity}
+# - name: logg_gspphot_lower
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Lower confidence level (16%) of surface gravity from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.gravity}
+# - name: logg_gspphot_upper
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Upper confidence level (84%) of surface gravity from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.gravity}
+# - name: mh_gspphot
+#   unit: dex
+#   datatype: float32
+#   description: Global metallicity from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe}
+# - name: mh_gspphot_lower
+#   unit: dex
+#   datatype: float32
+#   description: Lower confidence level (16%) of global metallicity from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: mh_gspphot_upper
+#   unit: dex
+#   datatype: float32
+#   description: Upper confidence level (84%) of global metallicity from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: feh_gspphot
+#   unit: dex
+#   datatype: float32
+#   description: Iron abundance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe}
+# - name: feh_gspphot_upper
+#   unit: dex
+#   datatype: float32
+#   description: Upper confidence level (84%) of iron abundance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: feh_gspphot_lower
+#   unit: dex
+#   datatype: float32
+#   description: Lower confidence level (16%) of iron abundance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: distance_gspphot
+#   unit: pc
+#   datatype: float32
+#   description: Distance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: pos.distance}
+# - name: distance_gspphot_lower
+#   unit: pc
+#   datatype: float32
+#   description: Lower confidence level (16%) of distance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;pos.distance}
+# - name: distance_gspphot_upper
+#   unit: pc
+#   datatype: float32
+#   description: Upper confidence level (84%) of distance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;pos.distance}
+# - name: azero_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction parameter from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt.V}
+# - name: azero_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction parameter from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt.V}
+# - name: azero_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction parameter from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt.V}
+# - name: ag_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in G band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: ag_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in G band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: ag_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in G band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: abp_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in BP band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt.B}
+# - name: abp_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in BP band band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt.B}
+# - name: abp_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in BP band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt.B}
+# - name: arp_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in RP band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt.R}
+# - name: arp_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in RP band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt.R}
+# - name: arp_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in RP band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt.R}
+# - name: av_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in Johnson V band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: av_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in Johnson V band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: av_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in Johnson V band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aj_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in 2MASS J band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: aj_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in 2MASS J band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aj_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in 2MASS J band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: ah_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in 2MASS H band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: ah_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in 2MASS H band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: ah_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in 2MASS H band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aks_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in 2MASS Ks band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: aks_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in 2MASS Ks band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aks_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in 2MASS Ks band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aw1_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in WISE W1 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: aw1_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in WISE W1 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aw1_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in WISE W1 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aw2_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in WISE W2 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: aw2_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of extinction in WISE W2 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: aw2_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of extinction in WISE W2 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.absorption;em.opt}
+# - name: ebpminrp_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Reddening in BP minus RP colour from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phot.color.excess;em.opt}
+# - name: ebpminrp_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of reddening in BP minus RP colour from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phot.color.excess;em.opt}
+# - name: ebpminrp_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of reddening in BP minus RP colour from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phot.color.excess;em.opt}
+# - name: ebminv_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Reddening in B minus V colour from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phot.color.excess;em.opt}
+# - name: ebminv_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of reddening in B minus V colour from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phot.color.excess;em.opt}
+# - name: ebminv_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of reddening in B minus V colour from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phot.color.excess;em.opt}
+# - name: absmag_g_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Absolute magnitude in G band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.magAbs;em.opt}
+# - name: absmag_g_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of absolute magnitude in G band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_g_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of absolute magnitude G band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_j_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Absolute magnitude in 2MASS J band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.magAbs;em.opt}
+# - name: absmag_j_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of absolute magnitude in 2MASS J band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_j_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of absolute magnitude in 2MASS J band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_h_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Absolute magnitude in 2MASS H band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.magAbs;em.opt}
+# - name: absmag_h_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of absolute magnitude in 2MASS H band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_h_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of absolute magnitude in 2MASS H band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_ks_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Absolute magnitude in 2MASS Ks band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.magAbs;em.opt}
+# - name: absmag_ks_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of absolute magnitude in 2MASS Ks band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_ks_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of absolute magnitude in 2MASS Ks band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_w1_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Absolute magnitude in WISE W1 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.magAbs;em.opt}
+# - name: absmag_w1_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of absolute magnitude in WISE W1 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_w1_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of absolute magnitude in WISE W1 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_w2_gspphot
+#   unit: mag
+#   datatype: float32
+#   description: Absolute magnitude in WISE W2 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.magAbs;em.opt}
+# - name: absmag_w2_gspphot_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of absolute magnitude in WISE W2 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: absmag_w2_gspphot_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of absolute magnitude in WISE W2 band from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.magAbs;em.opt}
+# - name: radius_gspphot
+#   unit: solRad
+#   datatype: float32
+#   description: Radius from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.size.radius}
+# - name: radius_gspphot_lower
+#   unit: solRad
+#   datatype: float32
+#   description: Lower confidence level (16%) of radius from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.size.radius}
+# - name: radius_gspphot_upper
+#   unit: solRad
+#   datatype: float32
+#   description: Upper confidence level (84%) of radius from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;phys.size.radius}
+# - name: mass_gspphot
+#   unit: solMass
+#   datatype: float32
+#   description: Mass from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.mass}
+# - name: mass_gspphot_lower
+#   unit: solMass
+#   datatype: float32
+#   description: Lower confidence level (16%) of mass from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.mass;stat.value}
+# - name: mass_gspphot_upper
+#   unit: solMass
+#   datatype: float32
+#   description: Upper confidence level (84%) of mass from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: phys.mass;stat.value}
+# - name: age_gspphot
+#   unit: Gyr
+#   datatype: float32
+#   description: Age from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;time.age}
+# - name: age_gspphot_lower
+#   unit: Gyr
+#   datatype: float32
+#   description: Lower confidence level (16%) of age from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;time.age}
+# - name: age_gspphot_upper
+#   unit: Gyr
+#   datatype: float32
+#   description: Upper confidence level (84%) of age from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: stat.value;time.age}
+# - name: logposterior_gspphot
+#   datatype: float32
+#   description: mean log-posterior of MCMC of GSP-Phot Aeneas MCMC best library
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: loglikelihood_gspphot
+#   datatype: float32
+#   description: mean likelihood of MCMC of GSP-Phot Aeneas MCMC best library
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: logpost_spread_gspphot
+#   datatype: float32
+#   description: maximum minus minimum of log-posterior throughout MCMC chain for best library
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: mcmcaccept_gspphot
+#   datatype: float32
+#   description: MCMC acceptance rate of GSP-Phot Aeneas MCMC best library
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: libname_gspphot
+#   datatype: string
+#   description: Name of library that achieves the highest mean log-posterior in MCMC samples and was used to derive GSP-Phot parameters
+#     in this table
+#   meta: !!omap
+#   - {ucd: meta.record}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: radius_flame
+#   unit: solRad
+#   datatype: float32
+#   description: Radius of the star from FLAME using effective temperature from GSP-Phot and luminosity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.size.radius}
+# - name: radius_flame_lower
+#   unit: solRad
+#   datatype: float32
+#   description: Lower confidence level (16%) of FLAME radius
+#   meta: !!omap
+#   - {ucd: stat.value;phys.size.radius}
+# - name: radius_flame_upper
+#   unit: solRad
+#   datatype: float32
+#   description: Upper confidence level (84%) of FLAME radius
+#   meta: !!omap
+#   - {ucd: stat.value;phys.size.radius}
+# - name: lum_flame
+#   unit: solLum
+#   datatype: float32
+#   description: Luminosity of the star from FLAME using G band magnitude, extinction, parallax or distance, and a bolometric correction
+#   meta: !!omap
+#   - {ucd: phys.luminosity}
+# - name: lum_flame_lower
+#   unit: solLum
+#   datatype: float32
+#   description: Lower confidence level (16%) of FLAME luminosity
+#   meta: !!omap
+#   - {ucd: stat.value;phys.luminosity}
+# - name: lum_flame_upper
+#   unit: solLum
+#   datatype: float32
+#   description: Upper confidence level (84%) of FLAME luminosity
+#   meta: !!omap
+#   - {ucd: stat.value;phys.luminosity}
+# - name: mass_flame
+#   unit: solMass
+#   datatype: float32
+#   description: Mass of the star from FLAME using stellar models, the FLAME luminosity and GSP-Phot parameters
+#   meta: !!omap
+#   - {ucd: phys.mass}
+# - name: mass_flame_lower
+#   unit: solMass
+#   datatype: float32
+#   description: Lower confidence level (16%) of FLAME mass
+#   meta: !!omap
+#   - {ucd: stat.value;phys.mass}
+# - name: mass_flame_upper
+#   unit: solMass
+#   datatype: float32
+#   description: Upper confidence level (84%) of FLAME mass
+#   meta: !!omap
+#   - {ucd: stat.value;phys.mass}
+# - name: age_flame
+#   unit: Gyr
+#   datatype: float32
+#   description: Age of the star from FLAME using stellar models, see FLAME mass for details
+#   meta: !!omap
+#   - {ucd: time.age}
+# - name: age_flame_lower
+#   unit: Gyr
+#   datatype: float32
+#   description: Lower confidence level (16%) of FLAME age
+#   meta: !!omap
+#   - {ucd: stat.value;time.age}
+# - name: age_flame_upper
+#   unit: Gyr
+#   datatype: float32
+#   description: Upper confidence level (84%) of FLAME age
+#   meta: !!omap
+#   - {ucd: stat.value;time.age}
+# - name: flags_flame
+#   datatype: string
+#   description: Flags indicating quality and processing information from FLAME
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: evolstage_flame
+#   datatype: float32
+#   description: Evolutionary stage of the star from FLAME using stellar models, see FLAME mass for details
+#   meta: !!omap
+#   - {ucd: time.phase}
+# - name: evolstage_flame_lower
+#   datatype: float32
+#   description: Lower confidence level (16%) of the FLAME evolutionary stage
+#   meta: !!omap
+#   - {ucd: stat.value;time.phase}
+# - name: evolstage_flame_upper
+#   datatype: float32
+#   description: Upper confidence level (84%) of the FLAME evolutionary stage
+#   meta: !!omap
+#   - {ucd: stat.value;time.phase}
+# - name: gravredshift_flame
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity correction due to the gravitational redshift from FLAME using GSP-Phot logg and FLAME radius
+#   meta: !!omap
+#   - {ucd: src.redshift;stat.value}
+# - name: gravredshift_flame_lower
+#   unit: km / s
+#   datatype: float32
+#   description: Lower confidence level (16%) of the FLAME parameter gravredshift
+#   meta: !!omap
+#   - {ucd: src.redshift;stat.value}
+# - name: gravredshift_flame_upper
+#   unit: km / s
+#   datatype: float32
+#   description: Upper confidence level (84%) of the FLAME parameter gravredshift
+#   meta: !!omap
+#   - {ucd: stat.value;src.redshift}
+# - name: bc_flame
+#   unit: mag
+#   datatype: float32
+#   description: Bolometric correction applied to derive the FLAME luminosity using GSP-Phot parameters
+#   meta: !!omap
+#   - {ucd: phot.mag.bc}
+# - name: bc_flame_lower
+#   unit: mag
+#   datatype: float32
+#   description: Lower confidence level (16%) of the FLAME bolometric correction
+#   meta: !!omap
+#   - {ucd: phot.mag.bc}
+# - name: bc_flame_upper
+#   unit: mag
+#   datatype: float32
+#   description: Upper confidence level (84%) of the FLAME bolometric correction
+#   meta: !!omap
+#   - {ucd: phot.mag.bc}
+# - name: mh_flame_model
+#   unit: dex
+#   datatype: float32
+#   description: Model metallicity from FLAME using stellar models, see FLAME mass for details
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe}
+# - name: mh_flame_model_lower
+#   unit: dex
+#   datatype: float32
+#   description: Lower confidence level (16%) of the model metallicity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe}
+# - name: mh_flame_model_upper
+#   unit: dex
+#   datatype: float32
+#   description: Upper confidence level (84%) of the model metallicity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.value}
+# - name: logg_flame_model
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Model surface gravity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.gravity}
+# - name: logg_flame_model_lower
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Lower confidence level (16%) of the model surface gravity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.gravity;stat.value}
+# - name: logg_flame_model_upper
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Upper confidence level (84%) of the model surface gravity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.gravity;stat.value}
+# - name: teff_flame_model
+#   unit: K
+#   datatype: float32
+#   description: Model effective temperature from FLAME
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective;src.redshift}
+# - name: teff_flame_model_lower
+#   unit: K
+#   datatype: float32
+#   description: Lower confidence level (16%) of the model effective temperature from FLAME
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective;stat.value}
+# - name: teff_flame_model_upper
+#   unit: K
+#   datatype: float32
+#   description: Upper confidence level (84%) of the model effective temperature from FLAME
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective;stat.value}
+# - name: lum_flame_model
+#   unit: solLum
+#   datatype: float32
+#   description: Model luminosity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.luminosity.fun}
+# - name: lum_flame_model_lower
+#   unit: solLum
+#   datatype: float32
+#   description: Lower confidence level (16%) of the model luminosity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.luminosity.fun;stat.value}
+# - name: lum_flame_model_upper
+#   unit: solLum
+#   datatype: float32
+#   description: Upper confidence level (84%) of the model luminosity from FLAME
+#   meta: !!omap
+#   - {ucd: phys.luminosity.fun;stat.value}
+# - name: logposterior_flame
+#   datatype: float32
+#   description: Median log-posterior of the MCMC samples from FLAME inference on model parameters
+#   meta: !!omap
+#   - {ucd: stat.param;stat.median}
+# schema: astropy-2.0
+solution_id source_id teff_espucd teff_espucd_uncertainty flags_espucd youthindex_espucd spectraltype_espels flags_espels_spectraltype spectraltype_espels_processmode ew_espels_halpha ew_espels_halpha_uncertainty flags_espels_halpha ew_espels_halpha_model ew_espels_halpha_probability teff_gspphot teff_gspphot_lower teff_gspphot_upper logg_gspphot logg_gspphot_lower logg_gspphot_upper mh_gspphot mh_gspphot_lower mh_gspphot_upper feh_gspphot feh_gspphot_upper feh_gspphot_lower distance_gspphot distance_gspphot_lower distance_gspphot_upper azero_gspphot azero_gspphot_lower azero_gspphot_upper ag_gspphot ag_gspphot_lower ag_gspphot_upper abp_gspphot abp_gspphot_lower abp_gspphot_upper arp_gspphot arp_gspphot_lower arp_gspphot_upper av_gspphot av_gspphot_lower av_gspphot_upper aj_gspphot aj_gspphot_lower aj_gspphot_upper ah_gspphot ah_gspphot_lower ah_gspphot_upper aks_gspphot aks_gspphot_lower aks_gspphot_upper aw1_gspphot aw1_gspphot_lower aw1_gspphot_upper aw2_gspphot aw2_gspphot_lower aw2_gspphot_upper ebpminrp_gspphot ebpminrp_gspphot_lower ebpminrp_gspphot_upper ebminv_gspphot ebminv_gspphot_lower ebminv_gspphot_upper absmag_g_gspphot absmag_g_gspphot_lower absmag_g_gspphot_upper absmag_j_gspphot absmag_j_gspphot_lower absmag_j_gspphot_upper absmag_h_gspphot absmag_h_gspphot_lower absmag_h_gspphot_upper absmag_ks_gspphot absmag_ks_gspphot_lower absmag_ks_gspphot_upper absmag_w1_gspphot absmag_w1_gspphot_lower absmag_w1_gspphot_upper absmag_w2_gspphot absmag_w2_gspphot_lower absmag_w2_gspphot_upper radius_gspphot radius_gspphot_lower radius_gspphot_upper mass_gspphot mass_gspphot_lower mass_gspphot_upper age_gspphot age_gspphot_lower age_gspphot_upper logposterior_gspphot loglikelihood_gspphot logpost_spread_gspphot mcmcaccept_gspphot libname_gspphot radius_flame radius_flame_lower radius_flame_upper lum_flame lum_flame_lower lum_flame_upper mass_flame mass_flame_lower mass_flame_upper age_flame age_flame_lower age_flame_upper flags_flame evolstage_flame evolstage_flame_lower evolstage_flame_upper gravredshift_flame gravredshift_flame_lower gravredshift_flame_upper bc_flame bc_flame_lower bc_flame_upper mh_flame_model mh_flame_model_lower mh_flame_model_upper logg_flame_model logg_flame_model_lower logg_flame_model_upper teff_flame_model teff_flame_model_lower teff_flame_model_upper lum_flame_model lum_flame_model_lower lum_flame_model_upper logposterior_flame
+1636464728270176259 2991678303464551808 "" "" """""" "" """F""" """2""" """0""" 0.18498911 0.010414103 """0""" 0.17314854 0.002 6535.3125 6532.0093 6539.4004 4.2237 4.2195 4.2281 -0.134 -0.1369 -0.1314 -0.1825 -0.1789 -0.1864 769.382 764.1967 774.3436 0.2752 0.2729 0.2775 0.2427 0.2406 0.2448 0.2953 0.2928 0.2978 0.1725 0.1711 0.174 0.2741 0.2718 0.2764 0.0816 0.0808 0.0823 0.0505 0.0501 0.051 0.032 0.0317 0.0323 0.0148 0.0146 0.0149 0.0093 0.0091 0.0094 0.1227 0.1217 0.1238 0.08 0.0793 0.0807 3.3726 3.3578 3.3886 2.6348 2.6204 2.6499 2.4334 2.419 2.4478 2.4077 2.3935 2.4222 2.4017 2.3875 2.4162 2.4005 2.3863 2.4149 1.4035 1.3943 1.4123 1.2097 1.2061 1.2135 2.6754673 2.6607263 2.695257 -273.95908 -297.0646 10.96656 0.43941176 """MARCS""" 1.3940816 1.2572018 1.5222071 3.1893268 2.498834 3.9406254 1.2185265 1.1304463 1.2994937 2.9470642 1.476355 4.965897 """0010""" 267.97638 192.17848 345.6916 0.5404522 0.5115787 0.5673019 0.060987204 0.054919027 0.06682884 -0.031597346 -0.067701936 0.0045072436 4.223699 4.1626644 4.2851305 6412.408 6112.427 6708.887 3.060773 2.487597 3.6256416 -6.775643

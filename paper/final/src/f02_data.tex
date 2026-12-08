@@ -1,0 +1,35 @@
+\headroom{7.5}
+\section{Observations} \label{sec:data}
+
+\subsection{\tess} \label{sec:tessdata}
+
+I found the signal in a box-least-squares search \citep{kovacs2002} of the 2-min light curves of the Transiting Exoplanet Survey Satellite \citep[\tess;][]{ricker2015} from its Science Processing Operations Center \citep[SPOC;][]{jenkins2016}, corrected for instrumental systematics (PDCSAP), of 4\,575 dwarf stars observed in at least two of Sectors~105--108. The light curves were detrended with a 0.5-d biweight filter \citep{hippke2019wotan}, cleaned of fast rotational modulation and flares, and binned to 10\,min; the search covered periods from 0.3\,d to the smaller of 40\,d and half the baseline and recovered 171 of the 196 known hosts of \tess\ Objects of Interest \citep[TOIs;][]{guerrero2021} in the sample. It flagged the red dwarf \mdwarf\ in Sectors~107 and 108 at $P=11.6218$\,d with a diluted depth of 6945\,ppm and a signal-to-noise ratio of 12.3. The search ephemeris predicted dips in the 2018 and 2020 data of the same star (Sectors~6 and 33), which played no part in the detection, and both sectors show them.
+
+The dips are on the F star \target, which was never a 2-min target and lies $\nMdSep''$ (about one \tess\ pixel) from the red dwarf. \tess\ observed the field in eight sectors (Table~\ref{tab:obs}), and the transit is seen in each of them (Figure~\ref{fig:sectors}). For Sectors~6, 33, 107 and 108 I extracted photometry with custom apertures on the F star from the SPOC target pixel files of the red dwarf, and for Sectors~87, 98, 109 and 110 from $11\times11$-pixel cutouts of the full-frame images (FFIs) made with TESScut \citep{brasseur2019}, at a cadence of 200\,s. The FFI light curves of the F star from QLP \citep{huang2020}, GSFC-ELEANOR-LITE \citep{powell2022} and TGLC \citep{han2023} served as checks. All data were accessed with Lightkurve \citep{lightkurve2018}. Every aperture contains light from the red dwarf, whose starspot modulation ($P_{\rm rot}=0.452$\,d) remains in the light curves of the transit fit with a half-amplitude of \nSpotLeftLo--\nSpotLeftHi\ parts per thousand (ppt) of the flux of the F star. I clipped flares and isolated points more than $8\sigma$ below the median.
+
+\begingroup\setlength{\tabcolsep}{2.0pt}
+\begin{deluxetable*}{lccc@{\hspace{8pt}}ccc}[t!]
+\tablecaption{\tess\ data used for \target\label{tab:obs}}
+\tablehead{\colhead{Sector} & \colhead{Data span (UT)} & \colhead{Cadence} & \colhead{Source} & \colhead{Points} & \colhead{Scatter (ppm)\tablenotemark{a}} & \colhead{Transits}}
+\startdata
+6   & 2018-12-15 -- 2019-01-06 & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,582 & 3961 & 2 \\
+33  & 2020-12-18 -- 2021-01-13 & 2 min & SPOC TPF of \mdwarf, custom aperture & 17\,454 & 5394 & 2 \\
+87  & 2024-12-18 -- 2025-01-14 & 200 s & TESScut FFI, 3-pixel aperture & 11\,168 & 4051 & 2 \\
+98  & 2025-11-09 -- 2026-01-05 & 200 s & TESScut FFI, 3-pixel aperture & 23\,824 & 4632 & 4 \\
+107 & 2026-08-12 -- 2026-09-07\tablenotemark{b} & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,680 & 4712 & 2 \\
+108 & 2026-09-07 -- 2026-10-04 & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,416 & 4385 & 2 \\
+109 & 2026-10-05 -- 2026-10-31 & 200 s & TESScut FFI, 4-pixel aperture & 11\,173 & 3958 & 2 \\
+110 & 2026-11-01 -- 2026-11-19 & 200 s & TESScut FFI, 2-pixel aperture & 6\,919 & 4297 & 2 \\
+\enddata
+\tablenotetext{a}{Robust scatter ($1.4826\times$ the median absolute deviation) at native cadence after detrending; the points are counted before detrending.}
+\tablenotetext{b}{Sector~107 began on 2026 August 9; the 2-min light curve used here starts at BTJD 4264.8 (BTJD is BJD$_{\rm TDB}-2\,457\,000$).}
+\tablecomments{Sector~98 lasted \nFvSecNinetyEight\,d, twice the usual length, and holds four transits.}
+\end{deluxetable*}
+\endgroup
+
+\subsection{\gaia\ DR4} \label{sec:dr4data}
+
+For \target\ DR4 contains \nNccd\ along-scan positions from \nNastTr\ crossings of the focal plane over \nAstSpanYr\,yr \citep{hernandez2026}; \nNrv\ RVS velocities over \nRVspanYr\,yr, of which \nNrvGood\ are valid and not marked as outliers (median uncertainty \nRVmedErr\,\kms), and the \nNspec\ epoch spectra behind them, each with a signal-to-noise ratio of about \nSpecSNR\ per sample \citep{blomme2026}; \nNphotG\ measurements in $G$, most of them with blue and red photometry; and the one-dimensional images of \nImgN\ CCD crossings. For comparison I took the same products for two sets of control stars, in the order of the random index of the catalogue. For the astrometry these are \nNctlAst\ stars within $6^\circ$ whose $G$ and $G_{\rm BP}-G_{\rm RP}$ lie within 0.15\,mag of the target's, with parallaxes of 0.8--2.0\,mas and a renormalised unit weight error \citep[RUWE;][]{lindegren2021} below 1.4; for the velocities, \nNctlRV\ stars within $10^\circ$ and 0.3\,mag in $G$ with at least ten RVS epochs.
+
+The DR4 catalogue reaches a verdict of its own, without knowledge of the transits \citep{gaia2026}. It lists two orbits for \target: an astrometric orbit with $P=\nGorbP\pm\nGorbPerr$\,d, a photocentre semi-major axis of $\nGorbA\pm\nGorbAerr$\,mas, $e=\nGorbE\pm\nGorbEerr$ and $i=\nGorbI\pm\nGorbIerr^\circ$ (significance \nGorbSig), and a single-lined spectroscopic orbit with $P=\nGsbP\pm\nGsbPerr$\,d, a semi-amplitude of $\nGsbK\pm\nGsbKerr$\,\kms\ and $e=\nGsbE\pm\nGsbEerr$ (significance \nGsbSig). A combined astrometric and spectroscopic solution of the outer orbit has $P=\nGrtbP\pm\nGrtbPerr$\,d and $e=\nGrtbE\pm\nGrtbEerr$. The uncertainties of these solutions were rescaled after the fits, and spurious spectroscopic orbits are still expected in DR4 \citep{fabricius2026}. I use the catalogue orbits as checks of my analysis by an independent pipeline, on the same data.
+

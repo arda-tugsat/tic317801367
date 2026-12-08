@@ -1,0 +1,190 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Source Identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: designation
+#   datatype: string
+#   description: Unique source designation (unique across all Data Releases)
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: random_index_as
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: in_gaia_source
+#   datatype: bool
+#   description: Flag indicating presence in the main Gaia source catalogue
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_variable_flag
+#   datatype: string
+#   description: Photometric variability flag
+#   meta: !!omap
+#   - {ucd: meta.code;src.var}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: phot_variable_score
+#   datatype: float32
+#   description: Photometric variability score between 0 and 1
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_variable_best_class
+#   datatype: string
+#   description: Photometric best variability class
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: in_qso_candidates
+#   datatype: bool
+#   description: Flag indicating presence in the QSO candidates table
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_galaxy_candidates
+#   datatype: bool
+#   description: Flag indicating presence in the galaxy candidates table
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: lens_num_components
+#   datatype: int32
+#   description: Number of components found in the lens candidates table
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: non_single_star
+#   datatype: int16
+#   description: Flag indicating presence in the various Non-Single Star tables
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: sea_env_flag
+#   datatype: int16
+#   description: Flag indicating the nature of the source environment
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: has_xp
+#   datatype: bool
+#   description: Flag indicating the availability of mean BP/RP spectrum
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_all_source_rvs_rv
+#   datatype: bool
+#   description: Flag indicating the availability of mean RV obtained from RVS
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_all_source_rvs_vbroad
+#   datatype: bool
+#   description: Flag indicating the availability of mean vbroad obtained from RVS
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_rvs
+#   datatype: int16
+#   description: Flag indicating the availability of mean RVS spectrum
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_epoch_astrometry
+#   datatype: bool
+#   description: Flag indicating the availability of epoch astrometry
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_epoch_image
+#   datatype: bool
+#   description: Flag indicating the availability of epoch images
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_epoch_photometry
+#   datatype: bool
+#   description: Flag indicating the availability of epoch photometry
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_epoch_rv
+#   datatype: bool
+#   description: Flag indicating the availability of epoch radial velocity
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_epoch_xp
+#   datatype: bool
+#   description: Flag indicating the availability of epoch BP/RP spectrum
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_epoch_rvs
+#   datatype: int16
+#   description: Flag indicating the availability of epoch RVS spectrum
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_mcmc_gspphot
+#   datatype: bool
+#   description: Flag indicating the availability of GSP-Phot MCMC samples
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_class
+#   datatype: bool
+#   description: Flag for class astrophysical parameters from a Gaia-only processing
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_class_ir
+#   datatype: bool
+#   description: Flag for class astrophysical parameters from a Gaia+IR processing
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_xp
+#   datatype: bool
+#   description: Flag indicating the availability of XP astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_xp_supp
+#   datatype: bool
+#   description: Flag for supplementary astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_rvs
+#   datatype: bool
+#   description: Flag indicating the availability of RVS astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_chem
+#   datatype: bool
+#   description: Flag indicating the availability of chemo astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_emission
+#   datatype: bool
+#   description: Flag for emission star astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_hot
+#   datatype: bool
+#   description: Flag for hot star astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_rvs_epoch
+#   datatype: bool
+#   description: Flag for RVS epoch astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: in_ap_xp_epoch
+#   datatype: bool
+#   description: Flag for XP epoch astrophysical parameters
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_residual_image
+#   datatype: bool
+#   description: Flag indicating presence of reconstructed 2d image data
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# schema: astropy-2.0
+solution_id source_id designation random_index_as in_gaia_source phot_variable_flag phot_variable_score phot_variable_best_class in_qso_candidates in_galaxy_candidates lens_num_components non_single_star sea_env_flag has_xp has_all_source_rvs_rv has_all_source_rvs_vbroad has_rvs has_epoch_astrometry has_epoch_image has_epoch_photometry has_epoch_rv has_epoch_xp has_epoch_rvs has_mcmc_gspphot in_ap_class in_ap_class_ir in_ap_xp in_ap_xp_supp in_ap_rvs in_ap_chem in_ap_emission in_ap_hot in_ap_rvs_epoch in_ap_xp_epoch has_residual_image
+1636464728270176265 2991678303464551808 """Gaia DR4 2991678303464551808""" 2285468476 True """VARIABLE""" 0.9017165 """SOLARLIKE""" False False 0 3 0 True True False 3 True True True True True 2 True True True True True True True True False False False False

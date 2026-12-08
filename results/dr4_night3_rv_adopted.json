@@ -1,0 +1,136 @@
+{
+ "n": 64,
+ "K": 7.855818464760439,
+ "sigma_K": 1.3219233714329734,
+ "gamma": 52.211464691878724,
+ "sigma_gamma": 0.9400417996960722,
+ "jitter": 2.7900160046032267,
+ "outer_semi_amplitude_pred_kms": 4.245421020097005,
+ "outer_half_range_at_epochs_kms": 4.094894463508094,
+ "outer_orbit": "Gaia DR4 nss_two_body_orbit, solution type Orbital",
+ "parallax_mas": 1.3492602893874506,
+ "S_free": [
+  -0.7257891975907745,
+  0.36430308896634517
+ ],
+ "outer_semi_amplitude_measured_kms": [
+  3.081280715611213,
+  1.546619991583991
+ ],
+ "K_with_own_frozen_orbit": [
+  7.8923782110880065,
+  1.3219233714329734
+ ],
+ "jackknife": {
+  "min": 7.299084457101668,
+  "max": 8.555254117801505,
+  "jackknife_sigma": 1.3056087700742522
+ },
+ "halves": {
+  "first_half": [
+   8.43591933624734,
+   1.8975399024046322,
+   32
+  ],
+  "second_half": [
+   7.748203739914586,
+   1.9680594263423155,
+   32
+  ]
+ },
+ "student_t4": {
+  "K": 8.006624987067399,
+  "sigma_K": 1.7782683923955116,
+  "n_downweighted": 2
+ },
+ "wrong_periods": {
+  "data": {
+   "n": 2000,
+   "sd_kms": 2.199301773743773,
+   "max_abs_kms": 7.735697312368241,
+   "P_of_max_d": 8.24637543124951,
+   "sd_z": 1.60430169489917,
+   "max_abs_z": 5.0776725346246
+  },
+  "signal_removed": {
+   "n": 2000,
+   "sd_kms": 1.3377599898063608,
+   "max_abs_kms": 4.261614343689607,
+   "P_of_max_d": 3.658587603036368,
+   "sd_z": 0.9760509660123623,
+   "max_abs_z": 3.252871555442705
+  }
+ },
+ "permutations": {
+  "n": 200000,
+  "velocities_with_their_errors": {
+   "n_ge_observed": 0,
+   "p_upper": 4.9999750001249995e-06,
+   "largest_kms": 6.751789574063892
+  },
+  "standardised_residuals": {
+   "n_ge_observed": 0,
+   "p_upper": 4.9999750001249995e-06,
+   "largest_kms": 7.284826077826813
+  }
+ },
+ "frozen_model_bias": {
+  "K_injected": 7.855818464760439,
+  "K_recovered_parabola": 8.904795832819161,
+  "bias_parabola": 1.048977368058722,
+  "K_recovered_no_outer_term": 8.969558315385816,
+  "K_parabola_on_data": [
+   9.387756018278731,
+   1.3660339550686473
+  ],
+  "corr_sinusoid_outer": -0.22815911161106442
+ },
+ "frozen_trial_ephemerides": {
+  "stored": {
+   "n": 200,
+   "mean": 0.05581414390548582,
+   "sd": 2.0442635492700707,
+   "z99": 4.391497736767685,
+   "zmax": 4.4332952655030775
+  },
+  "recomputed": {
+   "n": 200,
+   "mean": 0.05581414390548582,
+   "sd": 2.0442635492700707,
+   "z99": 4.391497736767685,
+   "zmax": 4.4332952655030775
+  },
+  "signal_removed": {
+   "n": 200,
+   "mean": 0.0942948782326052,
+   "sd": 1.1535700603047188,
+   "z99": 2.684183571770166,
+   "zmax": 2.984172947829063
+  },
+  "target_z": 6.920828567950353
+ },
+ "controls": {
+  "n": 120,
+  "target_z": 6.920828567950353,
+  "n_abs_ge_target": 1,
+  "n_signed_ge_target": 0,
+  "stars_abs_ge_target": [
+   {
+    "sid": "3018702100249820032",
+    "K": -11.780464501246874,
+    "z": -11.795170985316483,
+    "jitter": 20.396128464339927
+   }
+  ],
+  "K_reference_kms": 8.39701288315459,
+  "n_pass_frozen_rule": 3,
+  "lnLR_passing": [
+   10.560896097327419,
+   4.778895605384259,
+   4.110339865079021
+  ],
+  "target_lnLR": 23.680407154017217,
+  "n_lnLR_ge_target": 0
+ },
+ "gaussian_tail_one_sided": 2.2450479765466097e-12
+}

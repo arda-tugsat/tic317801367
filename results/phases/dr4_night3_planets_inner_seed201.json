@@ -1,0 +1,263 @@
+{
+ "note": "EXPLORATORY (2026-12-04, after the fifth referee round; NOT pre-registered): could a planet orbit the F star INSIDE the\norbit of Ab?\n\nThe transit search for further planets covers periods below 33 d. night2_planets.py tested orbits around the inner pair\n(from 0.18 au), around B and around all three stars, and none inside the 11.62-d orbit. The reader referee of the fifth round\npointed out that the periods of the search are therefore orbits on which no tested planet survives, except possibly those\naround the F star alone, for which the formula of Holman & Wiegert (1999) gives a limit of about 0.048 au (3.5 d).\n\nHere: the same three massive bodies and the same configuration as night2_planets.py (REBOUND, IAS15; inner orbit tilted by\n17 deg against the outer one), with massless test planets on initially circular orbits around the F star, coplanar with the\ninner orbit, a = 0.020 ... 0.100 au in steps of 0.004 au. A planet counts as lost when its osculating semi-major axis about\nthe F star has changed by more than 25 % or its eccentricity exceeds 0.5 (the rule of night2_planets.py), checked every year.\nSurvival for the run is not proof of stability over the age of the system. No tides, no relativity, point masses.",
+ "complete": true,
+ "t_reached_yr": 3000.0,
+ "T_END_yr": 3000.0,
+ "n_orbits_Ab": 94262.07176910696,
+ "a_in_au": 0.11105230174863258,
+ "mu_in": 0.07552351819704177,
+ "holman_wiegert_1999_S_au": 0.04834118500922976,
+ "holman_wiegert_1999_S_period_d": 3.4722513584321506,
+ "particles": [
+  {
+   "hash": "S0",
+   "a0": 0.02,
+   "P0_d": 0.9240175323012007,
+   "t_lost": null,
+   "e_max": 0.0039902306815243135,
+   "a_min": 0.01996967688803222,
+   "a_max": 0.020005931885823742,
+   "why": null
+  },
+  {
+   "hash": "S1",
+   "a0": 0.024,
+   "P0_d": 1.2146525903319023,
+   "t_lost": null,
+   "e_max": 0.008798673866001918,
+   "a_min": 0.023940953058055197,
+   "a_max": 0.024021374648483838,
+   "why": null
+  },
+  {
+   "hash": "S2",
+   "a0": 0.028,
+   "P0_d": 1.530637203781484,
+   "t_lost": null,
+   "e_max": 0.013311476925608436,
+   "a_min": 0.027899429035154417,
+   "a_max": 0.028059306385480903,
+   "why": null
+  },
+  {
+   "hash": "S3",
+   "a0": 0.032,
+   "P0_d": 1.8700800000000002,
+   "t_lost": null,
+   "e_max": 0.020005562091810945,
+   "a_min": 0.03181535911602153,
+   "a_max": 0.032111385878980075,
+   "why": null
+  },
+  {
+   "hash": "S4",
+   "a0": 0.036,
+   "P0_d": 2.231459295797259,
+   "t_lost": null,
+   "e_max": 0.02841090126805882,
+   "a_min": 0.03581275499293991,
+   "a_max": 0.03633741606081146,
+   "why": null
+  },
+  {
+   "hash": "S5",
+   "a0": 0.04,
+   "P0_d": 2.6135162521017548,
+   "t_lost": null,
+   "e_max": 0.040968575192240474,
+   "a_min": 0.0394976359374657,
+   "a_max": 0.0403689691783624,
+   "why": null
+  },
+  {
+   "hash": "S6",
+   "a0": 0.044,
+   "P0_d": 3.015186867044893,
+   "t_lost": null,
+   "e_max": 0.06558738287437209,
+   "a_min": 0.0433679535288493,
+   "a_max": 0.04485604885628798,
+   "why": null
+  },
+  {
+   "hash": "S7",
+   "a0": 0.048,
+   "P0_d": 3.435556333637974,
+   "t_lost": null,
+   "e_max": 0.08862741474350291,
+   "a_min": 0.04675060270452361,
+   "a_max": 0.04904946644586937,
+   "why": null
+  },
+  {
+   "hash": "S8",
+   "a0": 0.052,
+   "P0_d": 3.8738271048667103,
+   "t_lost": 440.0,
+   "e_max": 0.48562177843939147,
+   "a_min": 0.04758283706186578,
+   "a_max": 0.05585909355874614,
+   "why": "a"
+  },
+  {
+   "hash": "S9",
+   "a0": 0.056,
+   "P0_d": 4.329295785321211,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.056,
+   "a_max": 0.056,
+   "why": "a"
+  },
+  {
+   "hash": "S10",
+   "a0": 0.06,
+   "P0_d": 4.801335939090285,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.06,
+   "a_max": 0.06,
+   "why": "a"
+  },
+  {
+   "hash": "S11",
+   "a0": 0.064,
+   "P0_d": 5.289384997445356,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.064,
+   "a_max": 0.064,
+   "why": "a"
+  },
+  {
+   "hash": "S12",
+   "a0": 0.068,
+   "P0_d": 5.7929340884909095,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.068,
+   "a_max": 0.068,
+   "why": "a"
+  },
+  {
+   "hash": "S13",
+   "a0": 0.072,
+   "P0_d": 6.311519999999999,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.072,
+   "a_max": 0.072,
+   "why": "a"
+  },
+  {
+   "hash": "S14",
+   "a0": 0.076,
+   "P0_d": 6.844718732336633,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.076,
+   "a_max": 0.076,
+   "why": "a"
+  },
+  {
+   "hash": "S15",
+   "a0": 0.08,
+   "P0_d": 7.392140258409605,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.08,
+   "a_max": 0.08,
+   "why": "a"
+  },
+  {
+   "hash": "S16",
+   "a0": 0.084,
+   "P0_d": 7.953424214714063,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.084,
+   "a_max": 0.084,
+   "why": "a"
+  },
+  {
+   "hash": "S17",
+   "a0": 0.088,
+   "P0_d": 8.528236320928261,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.088,
+   "a_max": 0.088,
+   "why": "a"
+  },
+  {
+   "hash": "S18",
+   "a0": 0.092,
+   "P0_d": 9.116265376918335,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.092,
+   "a_max": 0.092,
+   "why": "a"
+  },
+  {
+   "hash": "S19",
+   "a0": 0.096,
+   "P0_d": 9.717220722655219,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.096,
+   "a_max": 0.096,
+   "why": "a"
+  },
+  {
+   "hash": "S20",
+   "a0": 0.1,
+   "P0_d": 10.330830073135461,
+   "t_lost": 1.0,
+   "e_max": 0.0,
+   "a_min": 0.1,
+   "a_max": 0.1,
+   "why": "a"
+  }
+ ],
+ "summary": {
+  "n": 21,
+  "n_survive": 8,
+  "survivors_a": [
+   0.02,
+   0.024,
+   0.028,
+   0.032,
+   0.036,
+   0.04,
+   0.044,
+   0.048
+  ],
+  "outermost_survivor_au": 0.048,
+  "outermost_survivor_period_d": 3.435556333637974,
+  "innermost_lost_au": 0.052,
+  "innermost_lost_period_d": 3.8738271048667103,
+  "t_lost_max_yr": 440.0,
+  "e_max_survivors": [
+   0.0039902306815243135,
+   0.008798673866001918,
+   0.013311476925608436,
+   0.020005562091810945,
+   0.02841090126805882,
+   0.040968575192240474,
+   0.06558738287437209,
+   0.08862741474350291
+  ]
+ },
+ "phase_run": {
+  "seed": 201,
+  "T_END_yr": 3000.0,
+  "masses": [
+   1.25,
+   0.10211660286067012,
+   0.2632780355689692
+  ],
+  "seconds": 1405.5667498111725,
+  "script": "night3_planets_inner.py"
+ }
+}

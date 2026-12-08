@@ -1,0 +1,38 @@
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 636807 B, 264 s
+worker 3/4 chunk 4/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 667378 B, 298 s
+worker 3/4 chunk 8/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 574027 B, 301 s
+worker 3/4 chunk 12/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 659588 B, 286 s
+worker 3/4 chunk 16/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 652480 B, 287 s
+worker 3/4 chunk 20/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 626440 B, 297 s
+worker 3/4 chunk 24/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 693234 B, 288 s
+worker 3/4 chunk 28/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 665095 B, 304 s
+worker 3/4 chunk 32/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 650473 B, 312 s
+worker 3/4 chunk 36/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 639220 B, 302 s
+worker 3/4 chunk 40/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 626292 B, 333 s
+worker 3/4 chunk 44/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 528608 B, 319 s
+worker 3/4 chunk 48/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 670208 B, 325 s
+worker 3/4 chunk 52/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 653659 B, 320 s
+worker 3/4 chunk 56/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 657196 B, 328 s
+worker 3/4 chunk 60/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 671303 B, 282 s
+worker 3/4 chunk 64/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 671285 B, 321 s
+worker 3/4 chunk 68/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 688786 B, 297 s
+worker 3/4 chunk 72/75: ok
+worker 3/4 done: 18 chunks ok

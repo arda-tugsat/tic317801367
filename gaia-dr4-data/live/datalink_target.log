@@ -1,0 +1,46 @@
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 1: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /da
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 9200 B, 35 s
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_STANDARD]: 1 file(s), 8612 B, 35 s
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 82583 B, 44 s
+  EPOCH_ASTROMETRY [DATAMODEL_STANDARD]: 1 file(s), 84229 B, 40 s
+  EPOCH_PHOTOMETRY [DATAMODEL_GAIA]: 1 file(s), 12823 B, 39 s
+  EPOCH_PHOTOMETRY [DATAMODEL_STANDARD] attempt 1: HTTP 500 <!doctype html><html lang="en"><head><title>HTTP Status 500 – Internal Server Error</title><style type="text/css">body {font-family:Tahoma,Arial,sans-
+  EPOCH_PHOTOMETRY [DATAMODEL_STANDARD] attempt 2: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /da
+  EPOCH_PHOTOMETRY [DATAMODEL_STANDARD] attempt 3: HTTP 500 <!doctype html><html lang="en"><head><title>HTTP Status 500 – Internal Server Error</title><style type="text/css">body {font-family:Tahoma,Arial,sans-
+  EPOCH_PHOTOMETRY [DATAMODEL_STANDARD] attempt 4: HTTP 500 <!doctype html><html lang="en"><head><title>HTTP Status 500 – Internal Server Error</title><style type="text/css">body {font-family:Tahoma,Arial,sans-
+  EPOCH_PHOTOMETRY [DATAMODEL_STANDARD] attempt 5: HTTP 500 <!doctype html><html lang="en"><head><title>HTTP Status 500 – Internal Server Error</title><style type="text/css">body {font-family:Tahoma,Arial,sans-
+  EPOCH_PHOTOMETRY [DATAMODEL_STANDARD] attempt 6: HTTP 500 <!doctype html><html lang="en"><head><title>HTTP Status 500 – Internal Server Error</title><style type="text/css">body {font-family:Tahoma,Arial,sans-
+  EPOCH_PARAMETERS_RVS_DOUBLE [DATAMODEL_GAIA]: empty zip
+  EPOCH_PARAMETERS_RVS_DOUBLE [DATAMODEL_STANDARD]: empty zip
+  EPOCH_FLAGS_NSS [DATAMODEL_GAIA]: 1 file(s), 3787 B, 39 s
+  EPOCH_FLAGS_NSS [DATAMODEL_STANDARD]: 1 file(s), 3895 B, 37 s
+  EPOCH_FLAGS_VARI [DATAMODEL_GAIA]: 1 file(s), 3335 B, 46 s
+  EPOCH_FLAGS_VARI [DATAMODEL_STANDARD]: 1 file(s), 3172 B, 50 s
+  EPOCH_PHOTOMETRY_CCD [DATAMODEL_GAIA]: 1 file(s), 35185 B, 46 s
+  EPOCH_PHOTOMETRY_CCD [DATAMODEL_STANDARD]: 1 file(s), 35229 B, 39 s
+  MEAN_SPECTRUM_RVS [DATAMODEL_GAIA]: 1 file(s), 11146 B, 68 s
+  MEAN_SPECTRUM_RVS [DATAMODEL_STANDARD]: 1 file(s), 13381 B, 82 s
+  EPOCH_SPECTRUM_RVS [DATAMODEL_GAIA]: 1 file(s), 525818 B, 51 s
+  EPOCH_SPECTRUM_RVS [DATAMODEL_STANDARD]: 69 file(s), 927741 B, 51 s
+  MEAN_SPECTRUM_XP [DATAMODEL_GAIA]: 1 file(s), 14551 B, 68 s
+  MEAN_SPECTRUM_XP [DATAMODEL_STANDARD]: 1 file(s), 14521 B, 60 s
+('EPOCH_PARAMETERS_RVS_SINGLE', 'DATAMODEL_GAIA') ok
+('EPOCH_PARAMETERS_RVS_SINGLE', 'DATAMODEL_STANDARD') ok
+('EPOCH_ASTROMETRY', 'DATAMODEL_GAIA') ok
+('EPOCH_ASTROMETRY', 'DATAMODEL_STANDARD') ok
+('EPOCH_PHOTOMETRY', 'DATAMODEL_GAIA') ok
+('EPOCH_PHOTOMETRY', 'DATAMODEL_STANDARD') failed
+('EPOCH_PARAMETERS_RVS_DOUBLE', 'DATAMODEL_GAIA') empty
+('EPOCH_PARAMETERS_RVS_DOUBLE', 'DATAMODEL_STANDARD') empty
+('EPOCH_FLAGS_NSS', 'DATAMODEL_GAIA') ok
+('EPOCH_FLAGS_NSS', 'DATAMODEL_STANDARD') ok
+('EPOCH_FLAGS_VARI', 'DATAMODEL_GAIA') ok
+('EPOCH_FLAGS_VARI', 'DATAMODEL_STANDARD') ok
+('EPOCH_PHOTOMETRY_CCD', 'DATAMODEL_GAIA') ok
+('EPOCH_PHOTOMETRY_CCD', 'DATAMODEL_STANDARD') ok
+('MEAN_SPECTRUM_RVS', 'DATAMODEL_GAIA') ok
+('MEAN_SPECTRUM_RVS', 'DATAMODEL_STANDARD') ok
+('EPOCH_SPECTRUM_RVS', 'DATAMODEL_GAIA') ok
+('EPOCH_SPECTRUM_RVS', 'DATAMODEL_STANDARD') ok
+('MEAN_SPECTRUM_XP', 'DATAMODEL_GAIA') ok
+('MEAN_SPECTRUM_XP', 'DATAMODEL_STANDARD') ok

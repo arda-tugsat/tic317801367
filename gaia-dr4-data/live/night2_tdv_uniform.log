@@ -1,0 +1,16 @@
+spot periods (d): {6: 0.4527, 33: 0.4528, 87: 0.4515, 98: 0.4516, 107: 0.4542, 108: 0.4514, 109: 0.4516, 110: 0.4536} [1s]
+[pre] REAL joint: db/dt -0.0115 (formal 0.0032), a/R* 19.37, b0 0.741, dchi2 vs no drift 15.4, 18 transits, depth per sector {"6": 0.764, "33": 0.869, "87": 0.689, "98": 0.761, "107": 0.524, "108": 0.674, "109": 0.733, "110": 0.856}  [12s]
+[pre] single T14 (h): E0:3.46 E1:3.56 E63:3.75 E64:3.56 E189:3.75 E190:3.93 E217:3.71 E219:3.56 E220:3.89 E221:3.71 E240:3.84 E242:3.89 E243:3.75 E244:4.16 E245:4.19 E246:4.05 E247:3.97 E248:3.97
+[pre] NULL (32 trains, ~10 independent): fitted db/dt mean +0.0024, sd 0.0088, range -0.0287..+0.0246; dchi2 median 0.5, max 15.0; trains with dchi2 >= real: 0.000; trains with db/dt <= real: 0.031
+[pre] DRIFT trains (injected -0.0110): recovered -0.0117 +- 0.0067
+[pre] => joint db/dt = -0.0138 +- 0.0088 /yr  (z = -1.58);  per-transit durations: +3.19 +- 1.19 min/yr (z +2.69), line chi2 5.4/16; slope of the fake trains' own durations: mean -0.51, sd 1.55 min/yr  [140s]
+[harm] REAL joint: db/dt -0.0093 (formal 0.0024), a/R* 18.34, b0 0.769, dchi2 vs no drift 14.8, 18 transits, depth per sector {"6": 0.896, "33": 0.997, "87": 0.76, "98": 0.895, "107": 0.7, "108": 0.799, "109": 0.821, "110": 1.018}  [152s]
+[harm] single T14 (h): E0:3.51 E1:3.61 E63:3.75 E64:3.56 E189:3.66 E190:4.05 E217:3.66 E219:3.56 E220:3.97 E221:3.80 E240:3.93 E242:4.01 E243:3.80 E244:4.12 E245:3.93 E246:4.05 E247:3.97 E248:4.12
+[harm] NULL (32 trains, ~10 independent): fitted db/dt mean +0.0013, sd 0.0041, range -0.0086..+0.0153; dchi2 median 0.3, max 8.0; trains with dchi2 >= real: 0.000; trains with db/dt <= real: 0.000
+[harm] DRIFT trains (injected -0.0110): recovered -0.0114 +- 0.0030
+[harm] => joint db/dt = -0.0106 +- 0.0041 /yr  (z = -2.58);  per-transit durations: +3.32 +- 0.71 min/yr (z +4.66), line chi2 8.3/16; slope of the fake trains' own durations: mean -0.25, sd 0.86 min/yr  [281s]
+written
+
+real	4m41.652s
+user	0m0.000s
+sys	0m0.015s

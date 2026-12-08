@@ -1,0 +1,12 @@
+{
+  "spec_version": 1,
+  "process": {
+    "compiler": "xelatex"
+  },
+  "sources": [
+    {
+      "filename": "ms.tex",
+      "usage": "toplevel"
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+ "note": "means and standard errors (sd / sqrt(S)) over independent seeds of night2_synthesis.py; see night3_class_mc.py",
+ "N": 2000000,
+ "sets": {
+  "(no flag)": {
+   "seeds": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "leaves_that_vary": 1094,
+   "age_sensitivity": {
+    "gaia_flame": {
+     "star_min": 0.9930112427179136,
+     "star_min_se": 2.8296641534823942e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9930027537254532,
+     "planet_max_plus_3se": 0.006979420669693773,
+     "bd_max_plus_3se": 1.8646816522408247e-05,
+     "largest_se_star": 7.189923262008226e-06,
+     "star_min_per_seed": [
+      0.9930074588425977,
+      0.993010654503407,
+      0.9930074344865035,
+      0.9930194230391465
+     ]
+    },
+    "uniform": {
+     "star_min": 0.989956589005173,
+     "star_min_se": 1.2268789124907443e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9899197826377983,
+     "planet_max_plus_3se": 0.006932171660055281,
+     "bd_max_plus_3se": 0.003152276227736439,
+     "largest_se_star": 2.4694599937789678e-05,
+     "star_min_per_seed": [
+      0.9899774397891592,
+      0.9899325174708637,
+      0.9899780349250199,
+      0.989938363835649
+     ]
+    },
+    "log_uniform": {
+     "star_min": 0.9564152979779739,
+     "star_min_se": 6.53833598880225e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9562191478983098,
+     "planet_max_plus_3se": 0.007779407470893296,
+     "bd_max_plus_3se": 0.03600328606452622,
+     "largest_se_star": 6.53833598880225e-05,
+     "star_min_per_seed": [
+      0.9562727301861511,
+      0.956589625981369,
+      0.9564057274462808,
+      0.956393108298095
+     ]
+    }
+   }
+  },
+  "_radius_sys": {
+   "seeds": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "leaves_that_vary": 1094,
+   "age_sensitivity": {
+    "gaia_flame": {
+     "star_min": 0.9915348935997554,
+     "star_min_se": 4.295824967838667e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.991522006124852,
+     "planet_max_plus_3se": 0.007627564650607687,
+     "bd_max_plus_3se": 0.0008505061606803279,
+     "largest_se_star": 6.4520191892341625e-06,
+     "star_min_per_seed": [
+      0.991530879204136,
+      0.9915341144152886,
+      0.9915274609025228,
+      0.9915471198770742
+     ]
+    },
+    "uniform": {
+     "star_min": 0.9876435586049733,
+     "star_min_se": 1.0951218967908547e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9876107049480696,
+     "planet_max_plus_3se": 0.007591517804505675,
+     "bd_max_plus_3se": 0.004801134337074098,
+     "largest_se_star": 1.8978364221882933e-05,
+     "star_min_per_seed": [
+      0.9876655744691387,
+      0.987623364368769,
+      0.9876591551491636,
+      0.987626140432822
+     ]
+    },
+    "log_uniform": {
+     "star_min": 0.9518350349897297,
+     "star_min_se": 4.886161722098875e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9516884501380667,
+     "planet_max_plus_3se": 0.008516655000132276,
+     "bd_max_plus_3se": 0.03979662274335459,
+     "largest_se_star": 4.901033210730712e-05,
+     "star_min_per_seed": [
+      0.9517336464241839,
+      0.9519646415021128,
+      0.9518451528208051,
+      0.9517966992118168
+     ]
+    }
+   }
+  },
+  "_radius_shift": {
+   "seeds": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "leaves_that_vary": 1094,
+   "age_sensitivity": {
+    "gaia_flame": {
+     "star_min": 0.9951993675107749,
+     "star_min_se": 2.6821359784872154e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9951913211028394,
+     "planet_max_plus_3se": 0.004804326631394472,
+     "bd_max_plus_3se": 5.744482842472869e-06,
+     "largest_se_star": 3.9179736567551355e-06,
+     "star_min_per_seed": [
+      0.9952009584869669,
+      0.9952028324999105,
+      0.9951914077929723,
+      0.9952022712632498
+     ]
+    },
+    "uniform": {
+     "star_min": 0.9927850407861822,
+     "star_min_se": 3.6848245717890884e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9927739863124668,
+     "planet_max_plus_3se": 0.00470634364550778,
+     "bd_max_plus_3se": 0.002524626042016507,
+     "largest_se_star": 2.2646497003953698e-05,
+     "star_min_per_seed": [
+      0.9927955629066006,
+      0.9927799958501209,
+      0.992784727994211,
+      0.9927798763937961
+     ]
+    },
+    "log_uniform": {
+     "star_min": 0.964100096435442,
+     "star_min_se": 2.7650789938835347e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9640171440656256,
+     "planet_max_plus_3se": 0.004778794186527173,
+     "bd_max_plus_3se": 0.031206797617055554,
+     "largest_se_star": 3.773737563499854e-05,
+     "star_min_per_seed": [
+      0.9640510565546058,
+      0.9641782902698826,
+      0.9640962579885343,
+      0.9640747809287458
+     ]
+    }
+   }
+  },
+  "_prior_corr": {
+   "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "leaves_that_vary": 1175,
+   "age_sensitivity": {
+    "gaia_flame": {
+     "star_min": 0.9932881744426211,
+     "star_min_se": 2.700217680869108e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9932800737895785,
+     "planet_max_plus_3se": 0.0067027405315852485,
+     "bd_max_plus_3se": 1.835179089355968e-05,
+     "largest_se_star": 4.684349135529797e-06,
+     "star_min_per_seed": [
+      0.9932814200605883,
+      0.9932844913417865,
+      0.9932813965550858,
+      0.9932929187364838,
+      0.9932969922665639,
+      0.9932918276952181
+     ]
+    },
+    "uniform": {
+     "star_min": 0.9903438439956592,
+     "star_min_se": 8.077136204964632e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9903196125870444,
+     "planet_max_plus_3se": 0.006660814800872766,
+     "bd_max_plus_3se": 0.0030277070249669687,
+     "largest_se_star": 1.651629382204344e-05,
+     "star_min_per_seed": [
+      0.9903685620033195,
+      0.990325371099665,
+      0.9903691338690296,
+      0.9903309929749122,
+      0.9903380870099565,
+      0.9903309170170721
+     ]
+    },
+    "log_uniform": {
+     "star_min": 0.9580407868563955,
+     "star_min_se": 4.244045414514919e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9579134654939601,
+     "planet_max_plus_3se": 0.007487168483243746,
+     "bd_max_plus_3se": 0.03460357059963405,
+     "largest_se_star": 4.514989993697567e-05,
+     "star_min_per_seed": [
+      0.9579204075243134,
+      0.9582258898750747,
+      0.958048615872006,
+      0.9580364502185609,
+      0.9579687668360503,
+      0.9580445908123668
+     ]
+    }
+   }
+  },
+  "_radius_sys_prior_corr": {
+   "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "leaves_that_vary": 1175,
+   "age_sensitivity": {
+    "gaia_flame": {
+     "star_min": 0.9918705960796554,
+     "star_min_se": 4.018072640201535e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9918585418617348,
+     "planet_max_plus_3se": 0.007325347509053214,
+     "bd_max_plus_3se": 0.0008167048498021239,
+     "largest_se_star": 4.179862597140917e-06,
+     "star_min_per_seed": [
+      0.9918621092268058,
+      0.9918652188933054,
+      0.9918588233475212,
+      0.99187772028154,
+      0.9918832211430693,
+      0.9918764835856915
+     ]
+    },
+    "uniform": {
+     "star_min": 0.9881228836752171,
+     "star_min_se": 7.010712474663153e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9881018515377931,
+     "planet_max_plus_3se": 0.007294256281629178,
+     "bd_max_plus_3se": 0.0046085381280915804,
+     "largest_se_star": 1.3213271110349062e-05,
+     "star_min_per_seed": [
+      0.9881457126171699,
+      0.9881051221804081,
+      0.9881395391551753,
+      0.9881077924860314,
+      0.988127008653521,
+      0.9881121269589962
+     ]
+    },
+    "log_uniform": {
+     "star_min": 0.953631459473224,
+     "star_min_se": 3.217541067999615e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.953534933241184,
+     "planet_max_plus_3se": 0.00819956426947219,
+     "bd_max_plus_3se": 0.038269811515665435,
+     "largest_se_star": 3.574128541726824e-05,
+     "star_min_per_seed": [
+      0.95354404218965,
+      0.9537667983067701,
+      0.9536515722858177,
+      0.9536048460409697,
+      0.9535711972476838,
+      0.9536503007684523
+     ]
+    }
+   }
+  },
+  "_radius_shift_prior_corr": {
+   "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "leaves_that_vary": 1175,
+   "age_sensitivity": {
+    "gaia_flame": {
+     "star_min": 0.9953893846739419,
+     "star_min_se": 1.9920507657738704e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9953834085216445,
+     "planet_max_plus_3se": 0.004613024012655186,
+     "bd_max_plus_3se": 4.92363717984401e-06,
+     "largest_se_star": 2.76055495551356e-06,
+     "star_min_per_seed": [
+      0.9953893805452578,
+      0.9953911812464792,
+      0.9953802029774603,
+      0.9953906419665338,
+      0.9953900910463885,
+      0.9953948102615322
+     ]
+    },
+    "uniform": {
+     "star_min": 0.9930611412713285,
+     "star_min_se": 5.500608866549224e-06,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9930446394447289,
+     "planet_max_plus_3se": 0.004521275748745655,
+     "bd_max_plus_3se": 0.0024383093997764694,
+     "largest_se_star": 1.5287451377850124e-05,
+     "star_min_per_seed": [
+      0.9930774431212152,
+      0.9930624790074389,
+      0.9930670282348547,
+      0.9930623645716958,
+      0.9930609673863244,
+      0.9930365653064418
+     ]
+    },
+    "log_uniform": {
+     "star_min": 0.9654662872180211,
+     "star_min_se": 2.4554899133649532e-05,
+     "star_min_row": "K=robust_t | R=corr (741 pc) | student_t4",
+     "star_min_minus_3se": 0.9653926225206201,
+     "planet_max_plus_3se": 0.004599045971701142,
+     "bd_max_plus_3se": 0.030009967750881668,
+     "largest_se_star": 3.151621737648315e-05,
+     "star_min_per_seed": [
+      0.9654160342189809,
+      0.965538611406043,
+      0.9654595817359614,
+      0.965438889939505,
+      0.9654035127925191,
+      0.9655410932151169
+     ]
+    }
+   }
+  }
+ },
+ "single_seeds_original_sizes_prior_corr": {
+  "5": {
+   "gaia_flame": {
+    "star_min": 0.9933515243185816,
+    "bd_max": 2.3479595452716133e-05,
+    "planet_max": 0.00663505133360025
+   },
+   "uniform": {
+    "star_min": 0.9904436551872312,
+    "bd_max": 0.002912095135342822,
+    "planet_max": 0.006644249677425882
+   },
+   "log_uniform": {
+    "star_min": 0.9580474296275164,
+    "bd_max": 0.03449027883142137,
+    "planet_max": 0.007462291541062128
+   }
+  },
+  "6": {
+   "gaia_flame": {
+    "star_min": 0.9932830534213416,
+    "bd_max": 1.9939600817281682e-05,
+    "planet_max": 0.006701559690562634
+   },
+   "uniform": {
+    "star_min": 0.9902406529388974,
+    "bd_max": 0.0030873596295325624,
+    "planet_max": 0.0066719874315701025
+   },
+   "log_uniform": {
+    "star_min": 0.9582346052494779,
+    "bd_max": 0.034316517881823,
+    "planet_max": 0.007448876868699122
+   }
+  },
+  "7": {
+   "gaia_flame": {
+    "star_min": 0.9932989337995703,
+    "bd_max": 1.8413608355651626e-05,
+    "planet_max": 0.006689059529149282
+   },
+   "uniform": {
+    "star_min": 0.9901623177816022,
+    "bd_max": 0.003181865392535283,
+    "planet_max": 0.006655816825862387
+   },
+   "log_uniform": {
+    "star_min": 0.9577284777784202,
+    "bd_max": 0.03480429866801683,
+    "planet_max": 0.007467223553562991
+   }
+  },
+  "8": {
+   "gaia_flame": {
+    "star_min": 0.9933246121324052,
+    "bd_max": 2.3878542405039063e-05,
+    "planet_max": 0.006651509325189767
+   },
+   "uniform": {
+    "star_min": 0.9903631548843983,
+    "bd_max": 0.0029490959258634385,
+    "planet_max": 0.006687749189738338
+   },
+   "log_uniform": {
+    "star_min": 0.9576560639410648,
+    "bd_max": 0.034856734578929696,
+    "planet_max": 0.007487201480005591
+   }
+  },
+  "9": {
+   "gaia_flame": {
+    "star_min": 0.9933148542600658,
+    "bd_max": 1.908478715552722e-05,
+    "planet_max": 0.006666060952778663
+   },
+   "uniform": {
+    "star_min": 0.990362107589976,
+    "bd_max": 0.0030035589283413564,
+    "planet_max": 0.006634333481682607
+   },
+   "log_uniform": {
+    "star_min": 0.957806989469322,
+    "bd_max": 0.03472749808229841,
+    "planet_max": 0.007465512448379635
+   }
+  }
+ }
+}

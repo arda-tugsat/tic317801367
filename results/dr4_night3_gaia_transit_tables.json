@@ -1,0 +1,42 @@
+{
+ "tables": [
+  "gaiadr4.gaia_exoplanet_candidates",
+  "gaiadr4.rvs_transit_description",
+  "gaiadr4.vari_planetary_transit"
+ ],
+ "checks": {
+  "gaiadr4.gaia_exoplanet_candidates": {
+   "n_rows": 9595,
+   "target_rows": 0,
+   "positive_control_source": 1390498204701092096,
+   "positive_control_rows": 1,
+   "columns": [
+    "source_id",
+    "gaia_confirmed_id",
+    "comments",
+    "gaia_candidate_id",
+    "known_system",
+    "origin",
+    "solution_type"
+   ]
+  },
+  "gaiadr4.rvs_transit_description": {
+   "error": "RuntimeError(\"cnt_rvs_transit_description: gave up: DALFormatError: ReadTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Read timed out. (read timeout=120)\")"
+  },
+  "gaiadr4.vari_planetary_transit": {
+   "n_rows": 1007,
+   "target_rows": 0,
+   "positive_control_source": 128623485853170432,
+   "positive_control_rows": 1,
+   "columns": [
+    "transit_period",
+    "solution_id",
+    "source_id",
+    "transit_depth",
+    "transit_reference_time",
+    "num_in_transit",
+    "transit_duration"
+   ]
+  }
+ }
+}

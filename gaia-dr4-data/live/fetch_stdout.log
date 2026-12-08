@@ -1,0 +1,67 @@
+[2026-12-02T11:03:15+00:00] status: service=ESA, availability=True, n_tables=120, has_gaia_source=True
+[2026-12-02T11:03:18+00:00] resolve: dr3_source_id=2991678303464551808, source_id=2991678303464551808, via=dr3_neighbourhood, n_matches=1, angular_distance=0.1818183809518814, magnitude_difference=0.015444755554199219
+[2026-12-02T11:03:21+00:00] tables: table=gaia_source, rows=1
+[2026-12-02T11:03:24+00:00] tables: table=all_source_flags, rows=1
+[2026-12-02T11:03:27+00:00] tables: table=all_source_rvs, rows=1
+[2026-12-02T11:03:30+00:00] tables: table=all_source_astrometry, rows=1
+[2026-12-02T11:03:33+00:00] tables: table=all_source_photometry, rows=1
+[2026-12-02T11:03:36+00:00] tables: table=spurious_signal, rows=1
+[2026-12-02T11:03:38+00:00] retry: what=nss_two_body_orbit, attempt=1, error=DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types'), wait_s=5.0
+[2026-12-02T11:03:45+00:00] retry: what=nss_two_body_orbit, attempt=2, error=DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types'), wait_s=10.0
+[2026-12-02T11:03:57+00:00] retry: what=nss_two_body_orbit, attempt=3, error=DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types'), wait_s=20.0
+[2026-12-02T11:04:17+00:00] tables: table=nss_two_body_orbit, status=error, error=RuntimeError("nss_two_body_orbit: gave up after 3 tries: DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_s
+[2026-12-02T11:04:19+00:00] tables: table=nss_acceleration_astro, rows=0
+[2026-12-02T11:04:22+00:00] tables: table=nss_masses, rows=2
+[2026-12-02T11:04:24+00:00] tables: table=nss_multiple_orbits, rows=0
+[2026-12-02T11:04:27+00:00] tables: table=nss_non_linear_spectro, rows=0
+[2026-12-02T11:04:29+00:00] tables: table=nss_resolved_pair, rows=0
+[2026-12-02T11:04:30+00:00] tables: table=rvs_two_body_orbit, rows=1
+[2026-12-02T11:04:33+00:00] tables: table=rvs_transit_description, rows=76
+[2026-12-02T11:05:34+00:00] retry: what=vari_summary, attempt=1, error=DALQueryError: Job timeout/aborted., wait_s=5.0
+[2026-12-02T11:06:40+00:00] retry: what=vari_summary, attempt=2, error=DALQueryError: Job timeout/aborted., wait_s=10.0
+[2026-12-02T11:07:52+00:00] retry: what=vari_summary, attempt=3, error=DALQueryError: Job timeout/aborted., wait_s=20.0
+[2026-12-02T11:08:12+00:00] tables: table=vari_summary, status=error, error=RuntimeError('vari_summary: gave up after 3 tries: DALQueryError: Job timeout/aborted.')
+[2026-12-02T11:08:16+00:00] tables: table=vari_planetary_transit, rows=0
+[2026-12-02T11:08:24+00:00] tables: table=vari_eclipsing_binary, rows=0
+[2026-12-02T11:08:29+00:00] tables: table=vari_rad_vel_statistics, rows=1
+[2026-12-02T11:08:39+00:00] tables: table=vari_classifier_result, rows=1
+[2026-12-02T13:30:20+00:00] status: service=ESA, availability=True, schema_query_error=DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync
+[2026-12-02T13:31:03+00:00] status: service=ARI, availability=False, n_tables=58, has_gaia_source=True
+[2026-12-02T13:31:10+00:00] tables: table=nss_two_body_orbit, rows=2
+[2026-12-02T16:01:14+00:00] status: service=ESA, availability=True, schema_query_error=DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync
+[2026-12-02T16:02:48+00:00] status: service=ARI, availability=True, n_tables=58, has_gaia_source=True
+[2026-12-02T18:16:33+00:00] status: service=ESA, availability=True, schema_query_error=DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync
+[2026-12-02T18:16:39+00:00] status: service=ARI, availability=True, schema_query_error=DALFormatError: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-02T18:17:09+00:00] status: service=AIP, error=ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='gaia.aip.de', port=443): Read timed out. (read timeout=30)"))
+[2026-12-02T18:17:09+00:00] status: result=no TAP service exposes gaiadr4.gaia_source yet
+[2026-12-02T18:31:33+00:00] status: service=ESA, availability=True, schema_query_error=DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync
+[2026-12-03T17:58:24+00:00] status: service=ESA, availability=True, n_tables=120, has_gaia_source=True
+[2026-12-03T19:27:26+00:00] status: service=ESA, availability=True, n_tables=120, has_gaia_source=True
+[2026-12-03T19:27:35+00:00] tables: table=nss_acceleration_astro, rows=0
+[2026-12-03T19:27:40+00:00] tables: table=nss_multiple_orbits, rows=0
+[2026-12-03T19:27:42+00:00] tables: table=nss_non_linear_spectro, rows=0
+[2026-12-03T19:27:47+00:00] tables: table=nss_resolved_pair, rows=0
+[2026-12-03T19:28:50+00:00] retry: what=vari_summary, attempt=1, error=DALQueryError: Job timeout/aborted., wait_s=5.0
+[2026-12-03T19:29:58+00:00] retry: what=vari_summary, attempt=2, error=DALQueryError: Job timeout/aborted., wait_s=10.0
+[2026-12-03T19:31:12+00:00] retry: what=vari_summary, attempt=3, error=DALQueryError: Job timeout/aborted., wait_s=20.0
+[2026-12-03T19:31:32+00:00] tables: table=vari_summary, status=error, error=RuntimeError('vari_summary: gave up after 3 tries: DALQueryError: Job timeout/aborted.')
+[2026-12-03T19:31:53+00:00] retry: what=vari_planetary_transit, attempt=1, error=DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.es, wait_s=5.0
+[2026-12-03T19:32:11+00:00] tables: table=vari_planetary_transit, rows=0
+[2026-12-03T19:32:15+00:00] tables: table=vari_eclipsing_binary, rows=0
+[2026-12-03T19:32:24+00:00] tables: table=ap_rvs, rows=1
+[2026-12-03T19:32:31+00:00] tables: table=ap_xp, rows=1
+[2026-12-03T19:32:39+00:00] tables: table=ap_chem, rows=1
+[2026-12-03T19:32:42+00:00] tables: table=dr3_neighbourhood, rows=1
+[2026-12-03T19:32:50+00:00] cone: rows=4
+[2026-12-03T19:32:57+00:00] environment: rows=0
+[2026-12-03T19:33:17+00:00] retry: what=datalink EPOCH_ASTROMETRY [RAW] 0, attempt=1, error=RuntimeError('HTTP 500'), wait_s=5.0
+[2026-12-03T19:33:39+00:00] retry: what=datalink EPOCH_ASTROMETRY [RAW] 0, attempt=2, error=RuntimeError('HTTP 500'), wait_s=10.0
+[2026-12-03T19:34:08+00:00] retry: what=datalink EPOCH_ASTROMETRY [RAW] 0, attempt=3, error=RuntimeError('HTTP 500'), wait_s=20.0
+[2026-12-03T19:34:48+00:00] retry: what=datalink EPOCH_ASTROMETRY [RAW] 0, attempt=4, error=RuntimeError('HTTP 500'), wait_s=40.0
+[2026-12-03T19:35:49+00:00] retry: what=datalink EPOCH_ASTROMETRY [RAW] 0, attempt=5, error=ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es, wait_s=80.0
+[2026-12-03T19:37:09+00:00] datalink: type=EPOCH_ASTROMETRY, chunk=0, structure=RAW, status=error, will retry next run, error=RuntimeError('datalink EPOCH_ASTROMETRY [RAW] 0: gave up after 5 tries: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host=\'gea.esac.esa.int\', port=443): 
+[2026-12-03T19:37:28+00:00] retry: what=datalink EPOCH_ASTROMETRY [STANDARD] 0, attempt=1, error=RuntimeError('HTTP 500'), wait_s=5.0
+[2026-12-03T19:37:51+00:00] retry: what=datalink EPOCH_ASTROMETRY [STANDARD] 0, attempt=2, error=RuntimeError('HTTP 500'), wait_s=10.0
+[2026-12-03T19:38:19+00:00] retry: what=datalink EPOCH_ASTROMETRY [STANDARD] 0, attempt=3, error=RuntimeError('HTTP 500'), wait_s=20.0
+[2026-12-03T19:39:00+00:00] retry: what=datalink EPOCH_ASTROMETRY [STANDARD] 0, attempt=4, error=ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es, wait_s=40.0
+[2026-12-03T19:40:01+00:00] retry: what=datalink EPOCH_ASTROMETRY [STANDARD] 0, attempt=5, error=ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es, wait_s=80.0

@@ -1,0 +1,56 @@
+\headroom{7.5}
+\section{The outer companion} \label{sec:outer}
+
+\subsection{Mass of B and the transit times} \label{sec:mb}
+
+The astrometry measures the orbit of the photocentre. If the inner pair has the mass $M_{\rm in}=M_\star+M_{\rm Ab}$ and B contributes a fraction $\beta$ of the light, the photocentre semi-major axis $a_0$ and the relative semi-major axis $a_{\rm out}$ obey
+\begin{equation}
+\begin{split}
+a_0&=\varpi\,a_{\rm out}\left|\frac{M_{\rm B}}{M_{\rm in}+M_{\rm B}}-\beta\right| ,\\
+a_{\rm out}^3&=\left(M_{\rm in}+M_{\rm B}\right)P_{\rm out}^2 ,
+\end{split} \label{eq:alpha}
+\end{equation}
+with $a_{\rm out}$ in au, $P_{\rm out}$ in years and masses in solar masses. For a dark companion the equations give $M_{\rm B}=\nMB\pm\nMBerr\,\msun$ (95\% interval \nMBlo--\nMBhi) at $a_{\rm out}=\nAout\pm\nAoutErr$\,au (\nMBraw\,$\msun$ without the parallax correction), in agreement with the \nGmTwoLo--\nGmTwoHi\,$\msun$ of the catalogue. A main-sequence star of that mass is an M dwarf of about \nBHTB\,K that contributes \nLightB\ of the light in $G$; allowing for it changes the mass to \nMBlum\,$\msun$.
+
+As the inner pair moves on the outer orbit, its transits arrive early and late by the light-travel time \citep{irwin1952}, with a half-range of \nLThalf\,min, or \nLTresHzero\,min at the observed epochs once a linear ephemeris has absorbed its share. That is less than the scatter of the transit times, and a fit that scales the predicted delay gives $s=\nLTs\pm\nLTsErr$ ($s=1$ for the faint B, $s=0$ without an outer orbit). B also perturbs the inner orbit directly, by \nDynHzeroLo--\nDynHzeroHi\,min at these epochs, so I compare configurations with the measured times through three-body integrations over \nNbNnode\ orientations of the inner orbit, with the timing errors inflated by a further \nTimInflTwo, the ratio of the scatter of $s$ in fits to shuffled residuals to its formal error. The faint B fits the times as well as a linear ephemeris does.
+
+\subsection{A bright B} \label{sec:hone}
+
+Equation~(\ref{eq:alpha}) has a second root: because the light grows faster than the mass, a companion of about one solar mass also produces the measured $a_0$. In that case (H1; the faint B is H0) the light of the system comes from two stars of \nHoneMA\ and \nRootBright\,$\msun$ \citep[at 3\,Gyr in the models of][]{baraffe2015}, \nArelBright\,au apart; B gives \nRootBrightLight\ of the light, and the star with the transiting companion has a radius of about $\nHoneRA\,\rsun$. The velocities cannot decide between the roots, because the lines of the two stars would never be more than \nSepBright\,\kms\ apart, close to the resolution of the RVS \citep[26\,\kms;][]{katz2023}, and would blend. Four factors bear on H1 (Table~\ref{tab:alt}).
+
+\textit{Transit and velocity amplitude.} Under H1, \nDiluHone\ of the red light comes from B and dilutes both the transit and $K$. Refitting the transit shape with that third light requires $k=\nHoneTLk$ and a density $3\pi(a/R_\star)^3/(GP^2)$ of \nHoneTLrho\,g\,cm$^{-3}$, where H1 predicts \nHoneRho\ (including the mass of the transiting star); for H0 the fitted $\nRhoTr$ stands against \nRhoPredHzero. The joint likelihood ratio of $K$, the radius ratio and the density, with the mass of the transiting star integrated out, is \nHoneLRdata\ (\nHoneLRdataRaw\ in favour of H1 without the parallax correction). With the transit fit of free limb darkening (Section~\ref{sec:fit}), whose density is higher, and the same refit for H1, it is \nLDFreeLRhone.
+
+\textit{Transit times.} Under H1 the inner pair moves \nRootBrightAF\,au around the centre of mass instead of \nRootFaintAF\,au, and the delays grow accordingly ($s=\nLTpredHone$). The three-body integrations give a likelihood ratio of \nHoneLRtime\ against H1.
+
+\textit{Colour.} Two stars that share the light are redder than one star of the same brightness. I tested this against \nCmdN\ stars within 100\,pc from \gaia\ DR3 \citep{gaia2023}, with RUWE below 1.2, without stellar models: for H0, how common the colour of the system is among single stars within 0.10\,mag of its absolute magnitude, and for H1 among sums of two stars that share the light as H1 requires (200\,000 draws), with densities from a Gaussian kernel of 0.02\,mag. The photometry of the system is that of DR3 ($G=\nCmdGdrThree$, $G_{\rm BP}-G_{\rm RP}=\nCmdColDrThree$), and the extinction has the distribution of the neighbouring F and G stars (Section~\ref{sec:star}) as its prior, with a reddening of $0.5\,A_G$ in $G_{\rm BP}-G_{\rm RP}$. The likelihood ratio is \nCmdLRnbInd\ against H1 if the colours of the two stars are independent and \nCmdLRnbCor\ if they lie at the same rank among stars of their brightness; I adopt the larger, \nCmdLRnb. In \nCmdCalN\ mock pairs built from the same nearby stars at most \nCmdCalPairLow\ gave a ratio this low, whereas \nCmdCalSingleLow\ of single stars do.
+
+\textit{Prior.} For a flat distribution of mass ratios \citep{tokovinin2014} the odds of the two roots are the ratio of the widths of the mass intervals that produce the measured $a_0$, \nBrightPriorOdds\ (\nBrightPriorOddsFall\ if companions become rarer as the inverse square root of the mass ratio).
+
+\begingroup\setlength{\tabcolsep}{3.5pt}
+\begin{deluxetable}{lccccc}
+\tabletypesize{\footnotesize}
+\tablecaption{The adopted picture (H0) against three alternatives\label{tab:alt}}
+\tablehead{\colhead{} & \colhead{Prior} & \colhead{Transit} & \colhead{$K$ and} & \colhead{Colour} & \colhead{Posterior} \\[-9pt] & \colhead{odds} & \colhead{times} & \colhead{transit} & & }
+\startdata
+H1: bright B & \nBrightPriorOdds\tablenotemark{a} & \nHoneLRtime & \nHoneLRdata & \nCmdLRnb & \nPbright \\
+H2: B is the pair &\nPriOddsPairCorr\tablenotemark{b} & \nHtwoLRtime & \nLRampHtwo\tablenotemark{c} & \nodata & \nPHtwoCorr \\
+H3: a wider pair &\nPriOddsPairCorr\tablenotemark{b} & \nodata & \nLRampBlendCorr\tablenotemark{c} & \nodata & \nPHthreeCorr\tablenotemark{d} \\
+\enddata
+\tablenotetext{a}{\nBrightPriorOddsFall\ for a mass-ratio distribution falling as $q^{-1/2}$.}
+\tablenotetext{b}{The prior probability of a bound eclipsing pair (\nPriSEBcorr) over that of a transit of the F star (\nPriStarCorr). Built as for H1 from the photocentre orbit, the odds of H2 are \nHtwoPriOddsMass\ and its probability \nPHtwoMass.}
+\tablenotetext{c}{Likelihood of $K$ alone.}
+\tablenotetext{d}{Including the \nHthreeEscCorr\ of such pairs that would have escaped the searches for a fourth star (Section~\ref{sec:further}).}
+\tablecomments{Odds and likelihoods are relative to H0, for the corrected parallax. The posteriors of H2 and H3 leave out the colour, which would lower them further.}
+\end{deluxetable}
+\endgroup
+
+Together,
+\begin{equation}
+\frac{P({\rm H1})}{P({\rm H0})}=\underbrace{\nBrightPriorOdds}_{\rm prior}\times\underbrace{\nHoneLRtime}_{\rm timing}\times\underbrace{\nHoneLRdata}_{{\rm transit},\ K}\times\underbrace{\nCmdLRnb}_{\rm colour}=\nBrightPostOdds , \label{eq:h1}
+\end{equation}
+so $P({\rm H1})=\nPbright$. The colour factor depends on choices: changing one of them moves $P({\rm H1})$ between \nPbrightOneLo\ (extinctions from StarHorse; \citealt{anders2022}) and \nPbrightOneHi\ (metal-poor comparison stars), and several unfavourable choices together give up to \nPbrightAllHi. These ranges are not bounds: in the limiting case of no dust in front of the system $P({\rm H1})$ is \nPbrightZero. Without the colour test it is \nPbrightNoCol, and with the transit fit of free limb darkening \nLDFreePbright. Without the parallax correction, the adopted calculation gives \nPbrightRaw, several unfavourable choices up to \nPbrightAllRawHi, and no dust \nPbrightZeroRaw. B is therefore the faint root with a probability of about \nPfaint\ for the adopted choices; a single spectrum at high resolution would resolve the lines of a second bright star and replace this estimate with an observation. A helium white dwarf of the mass of B would belong on an orbit of about \nWDperAtM\,d \citep{tauris1999}, so it is unlikely, but GALEX \citep{martin2005} excludes only white dwarfs hotter than about \nWDTlo--\nWDThi\,K, and I assign it no probability.
+
+\subsection{Eclipses on another star} \label{sec:alt}
+
+The pixel tests cannot exclude a pair of eclipsing stars bound to the F star and unresolved from it, whose deep eclipses, diluted by the F star, would imitate a shallow transit; I call the dips eclipses where the question is which star is covered. From the light curve alone, with TRICERATOPS \citep{giacalone2021} and a population of bound pairs weighted by the depth, duration and shape of the transit, the absence of a secondary eclipse and the transit times, the probability of such a pair is \nPriSEBcorr. If the pair is B itself (H2), Equation~(\ref{eq:alpha}) is satisfied by a primary of \nHtwoPrim\,$\msun$ with a companion of \nHtwoSec\,$\msun$, which would make the system \nHtwoExcess\,mag brighter than observed; the eclipsed star sits on the other side of the centre of mass, so the transit delays change sign ($s=\nLTpredHtwo$), and the three-body integrations give a likelihood ratio of \nHtwoLRtime. If the pair orbits further out (H3), it would be only \nFvHthreeDGmed\,mag fainter than the F star, and the searches for a fourth star (Section~\ref{sec:further}) would have found \nHthreeFoundCorr\ of such pairs. Both dilute the 11.62-day velocity variation (Table~\ref{tab:alt}). The eclipses are on the F star with a probability of \nPonFcorrX, or above \nFvPonFmass\ with the prior of H2 built from the photocentre orbit. A solution of H2 that conserves the total light (an eclipsed star of \nHtwoLCm\,$\msun$ beside an F star of \nHtwoLCother\,$\msun$) has a probability of \nHtwoLCPfix, or \nHtwoLCPK\ from $K$ alone. Systems of the H2 kind exist \citep{duan2026}, and the colour test, which counts against any second bright star, is not included in these numbers.
+

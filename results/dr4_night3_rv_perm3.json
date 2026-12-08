@@ -1,0 +1,47 @@
+{
+ "scheme": "velocities permuted, errors left at their epochs",
+ "n": 1200000,
+ "n_ge": 101,
+ "p": 8.416666666666666e-05,
+ "p_upper95": 9.877670449728656e-05,
+ "max_abs_K": 9.045491531428292,
+ "K": 7.8558184647604445,
+ "catalogue_orbit_flags": {
+  "rv_used": "1",
+  "astrometric_n_obs_al": "1100",
+  "rv_n_obs_primary": "--",
+  "flags": "0",
+  "solution_type": "Orbital",
+  "nss_solution_type": null
+ },
+ "columns_with_rv": [
+  "n_edge_observations",
+  "rv_n_good_obs_primary",
+  "rv_n_good_obs_secondary",
+  "rv_n_obs_primary",
+  "rv_n_obs_secondary",
+  "rv_used",
+  "rv_used_in_astrometry"
+ ],
+ "size_under_null": {
+  "n_data_sets": 3000,
+  "n_shuffles": 999,
+  "schemes": {
+   "errors stay": {
+    "frac_p_below_0p05": 0.01633333333333333,
+    "frac_p_below_0p01": 0.002
+   },
+   "velocity and error together": {
+    "frac_p_below_0p05": 0.05333333333333334,
+    "frac_p_below_0p01": 0.01
+   },
+   "standardised residuals": {
+    "frac_p_below_0p05": 0.04766666666666667,
+    "frac_p_below_0p01": 0.01
+   }
+  },
+  "sd_K_shuffled_errors_stay": 1.646298862213034,
+  "sd_K_error_model": 1.338012838535841,
+  "binomial_se_at_0p05": 0.003979112128771107
+ }
+}

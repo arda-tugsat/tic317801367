@@ -1,0 +1,50 @@
+{
+ "n": 125,
+ "robust_sd_mmag": 1.3927087783813474,
+ "scan_angle_amp_2psi_mmag": 1.1216193043301872,
+ "scan_angle_amp_4psi_mmag": 0.7235834277147962,
+ "var_explained": 0.20817057901564728,
+ "P=32.61": {
+  "power_raw": 0.19777842505961843,
+  "period_raw": 31.308778809688746,
+  "power_after_scan_angle_removal": 0.11363298852261504,
+  "power_of_scan_angle_model": 0.48963963680757866,
+  "fap_raw": 0.0020923887203637267,
+  "fap_after": 0.48483639420151836
+ },
+ "P=31.5": {
+  "power_raw": 0.24763607216068778,
+  "period_raw": 31.218244398136225,
+  "power_after_scan_angle_removal": 0.13471744989369638,
+  "power_of_scan_angle_model": 0.4897166988834229,
+  "fap_raw": 4.83001058883943e-05,
+  "fap_after": 0.15488714264404835
+ },
+ "P=63.0": {
+  "power_raw": 0.18118124327037008,
+  "period_raw": 63.80952380952382,
+  "power_after_scan_angle_removal": 0.18687518605010012,
+  "power_of_scan_angle_model": 0.16778709611702153,
+  "fap_raw": 0.006896560147154214,
+  "fap_after": 0.004597249676073523
+ },
+ "P=11.6245": {
+  "power_raw": 0.1059793315562039,
+  "period_raw": 12.089092796685089,
+  "power_after_scan_angle_removal": 0.13140580223416304,
+  "power_of_scan_angle_model": 0.13528833091442985,
+  "fap_raw": 0.6596001963418529,
+  "fap_after": 0.18894412428959184
+ },
+ "strongest_raw": {
+  "period": 180.62724378513852,
+  "power": 0.2882832833193957,
+  "fap": 1.8097849075212425e-06
+ },
+ "strongest_after": {
+  "period": 10.140243067703025,
+  "power": 0.19763651572095967,
+  "fap": 0.0021141188541235084
+ },
+ "p_scan_angle_2psi_shuffle": 0.0
+}

@@ -1,0 +1,237 @@
+{
+ "changed": {
+  "nEccMimicMaxBig": [
+   "0.04\\%",
+   "0.03\\%"
+  ],
+  "nApsRate": [
+   "0.29",
+   "0.28"
+  ],
+  "nPrecRate": [
+   "0.31",
+   "0.30"
+  ],
+  "nKozaiLo": [
+   "624",
+   "637"
+  ],
+  "nKozaiHi": [
+   "778",
+   "795"
+  ],
+  "nKozaiEmaxSafe": [
+   "0.36",
+   "0.35"
+  ],
+  "nDynETVfortyfive": [
+   "2.9",
+   "2.8"
+  ],
+  "nPlenPre": [
+   "89\\%",
+   "88\\%"
+  ],
+  "nStabAout": [
+   "0.62",
+   "0.70"
+  ],
+  "nStabPout": [
+   "153",
+   "184"
+  ],
+  "nStabTout": [
+   "470",
+   "440"
+  ],
+  "nStabNlost": [
+   "58",
+   "57"
+  ],
+  "nStabLostMax": [
+   "8\\,110",
+   "17\\,880"
+  ],
+  "nStabNlate": [
+   "3",
+   "2"
+  ],
+  "nKozaiTA": [
+   "778",
+   "795"
+  ],
+  "nKozaiTB": [
+   "624",
+   "637"
+  ],
+  "nSingPhi": [
+   "153",
+   "184"
+  ],
+  "nSingSix": [
+   "15/200",
+   "25/200"
+  ],
+  "nSingSixPct": [
+   "8\\%",
+   "12\\%"
+  ],
+  "nSingSixLo": [
+   "4\\%",
+   "8\\%"
+  ],
+  "nSingSixHi": [
+   "12\\%",
+   "18\\%"
+  ],
+  "nSingSixTr": [
+   "14/582",
+   "26/519"
+  ],
+  "nSingSixTrPct": [
+   "2\\%",
+   "5\\%"
+  ],
+  "nSingEight": [
+   "65/200",
+   "57/200"
+  ],
+  "nSingEightPct": [
+   "32\\%",
+   "28\\%"
+  ],
+  "nSingEightLo": [
+   "27\\%",
+   "23\\%"
+  ],
+  "nSingEightHi": [
+   "39\\%",
+   "35\\%"
+  ],
+  "nSingEightTr": [
+   "74/530",
+   "72/474"
+  ],
+  "nSingEightTrPct": [
+   "14\\%",
+   "15\\%"
+  ],
+  "nSingTen": [
+   "135/200",
+   "123/200"
+  ],
+  "nSingTenPct": [
+   "68\\%",
+   "62\\%"
+  ],
+  "nSingTenLo": [
+   "61\\%",
+   "55\\%"
+  ],
+  "nSingTenHi": [
+   "73\\%",
+   "68\\%"
+  ],
+  "nSingTenTr": [
+   "216/504",
+   "198/463"
+  ],
+  "nSingTwelve": [
+   "186/200",
+   "169/200"
+  ],
+  "nSingTwelvePct": [
+   "93\\%",
+   "84\\%"
+  ],
+  "nSingTwelveLo": [
+   "89\\%",
+   "79\\%"
+  ],
+  "nSingTwelveHi": [
+   "96\\%",
+   "89\\%"
+  ],
+  "nSingTwelveTr": [
+   "435/538",
+   "372/468"
+  ],
+  "nSingTwelveTrPct": [
+   "81\\%",
+   "79\\%"
+  ],
+  "nSingInData": [
+   "95\\%",
+   "90\\%"
+  ],
+  "nSingTenTop": [
+   "19\\%",
+   "14\\%"
+  ],
+  "nSingTwelveTop": [
+   "70\\%",
+   "66\\%"
+  ],
+  "nPinNsurv": [
+   "9",
+   "8"
+  ],
+  "nPinAsurv": [
+   "0.052",
+   "0.048"
+  ],
+  "nPinPsurv": [
+   "3.9",
+   "3.4"
+  ],
+  "nPinAlost": [
+   "0.056",
+   "0.052"
+  ],
+  "nPinTlost": [
+   "1",
+   "622"
+  ],
+  "nPinEmaxOuter": [
+   "0.41",
+   "0.09"
+  ],
+  "nPinEmaxRest": [
+   "0.10",
+   "0.06"
+  ]
+ },
+ "added": {
+  "nStabLostLastA": "5.0",
+  "nPinAmarg": "0.052",
+  "nPinPmarg": "3.9",
+  "nPinTmarg": "622",
+  "nPinAfast": "0.056",
+  "nPinPfast": "4.3",
+  "nFixMAb": "0.107",
+  "nFixMB": "0.271",
+  "nFixMAbPct": "4\\%",
+  "nFixMBPct": "3\\%",
+  "nFixRatePct": "2\\%",
+  "nKozaiEmaxFirstM": "0.36",
+  "nKozaiTAFirstM": "778",
+  "nKozaiTBFirstM": "624",
+  "nApsRateFirstM": "0.29",
+  "nEccMimicMaxBigFirstM": "0.04\\%",
+  "nFixAflip": "0.64",
+  "nFixTflip": "8\\,110",
+  "nStabAoutFirstM": "0.62",
+  "nPinEmargFirstM": "0.41",
+  "nFixNflipw": "two",
+  "nFixNflipW": "Two",
+  "nSingPhiOld": "153",
+  "nSingTwelveOld": "186/200"
+ },
+ "removed": [
+  "nStabAextraHi",
+  "nStabAextraLo",
+  "nStabAextraN",
+  "nStabAextraNW",
+  "nStabAextraNw"
+ ]
+}

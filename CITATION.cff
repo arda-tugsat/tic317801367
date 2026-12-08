@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these data, this code or the model, please cite the paper."
+title: "TIC 317801367: data, code, dated records and 3D model"
+type: dataset
+authors:
+  - family-names: "Tuğsat"
+    given-names: "Arda"
+    orcid: "https://orcid.org/0009-0006-8631-2727"
+    affiliation: "Independent researcher, Istanbul, Türkiye"
+version: "1.0.0"
+date-released: "2026-12-08"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/arda-tugsat/tic317801367"
+url: "https://arda-tugsat.github.io/tic317801367/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24982208"
+    description: "Zenodo archive of this repository"
+keywords:
+  - TESS
+  - Gaia DR4
+  - triple star
+  - eclipsing binary
+  - low-mass star
+  - transit
+preferred-citation:
+  type: article
+  title: "A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367"
+  authors:
+    - family-names: "Tuğsat"
+      given-names: "Arda"
+      orcid: "https://orcid.org/0009-0006-8631-2727"
+      affiliation: "Independent researcher, Istanbul, Türkiye"
+  year: 2026

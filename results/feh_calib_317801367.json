@@ -1,0 +1,30 @@
+{
+ "gspphot": {
+  "source_id": 2991678303464551808,
+  "ra": 89.19579037581262,
+  "dec": -17.248902635966477,
+  "l": 222.77627703732603,
+  "b": -19.632734118102157,
+  "teff_gspphot": 6491.20361328125,
+  "teff_gspphot_lower": 6473.58447265625,
+  "teff_gspphot_upper": 6510.568359375,
+  "logg_gspphot": 4.219600200653076,
+  "mh_gspphot": -0.618399977684021,
+  "mh_gspphot_lower": -0.6279000043869019,
+  "mh_gspphot_upper": -0.6083999872207642,
+  "azero_gspphot": 0.26249998807907104,
+  "ebpminrp_gspphot": 0.1234000027179718,
+  "ag_gspphot": 0.22769999504089355,
+  "mg_gspphot": 3.6545000076293945,
+  "libname_gspphot": "A"
+ },
+ "feh_calibrated_best_library": NaN,
+ "feh_calibrated_from_mh_gspphot_lower": NaN,
+ "feh_calibrated_from_mh_gspphot_upper": NaN,
+ "feh_calibrated_marcs": -0.2688701012775495,
+ "mh_raw_marcs": -0.41100001335144043,
+ "logpost_marcs": -1294.31982421875,
+ "feh_calibrated_phoenix": NaN,
+ "mh_raw_phoenix": NaN,
+ "logpost_phoenix": NaN
+}

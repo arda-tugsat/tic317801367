@@ -1,0 +1,511 @@
+coverage: {0: (1.0, 28, 28, True), 1: (0.95, 29, 22, True), 63: (1.0, 29, 29, True), 64: (1.0, 29, 29, True), 189: (1.01, 18, 17, True), 190: (1.01, 17, 17, True), 217: (1.01, 17, 17, True), 219: (1.0, 18, 17, True), 220: (1.01, 17, 17, True), 221: (1.0, 16, 17, True), 240: (1.0, 29, 29, True), 242: (0.9, 29, 26, True), 243: (1.0, 29, 29, True), 244: (1.0, 29, 29, True), 245: (1.01, 17, 18, True), 246: (1.01, 18, 17, True), 247: (0.86, 15, 14, True), 248: (0.83, 14, 14, False)}
+  inj    6 ph 0.14 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 1.00
+  inj    6 ph 0.17 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj    6 ph 0.21 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 0.71
+  inj    6 ph 0.24 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 0.85
+  inj    6 ph 0.27 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.95
+  inj    6 ph 0.29 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.99
+  inj    6 ph 0.32 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 0.99
+  inj    6 ph 0.34 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj    6 ph 0.36 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj    6 ph 0.39 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj    6 ph 0.41 b_true 0.82: T14 4.01 h (true 3.51) ->  +29.8 min  cov 1.00
+  inj    6 ph 0.41 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj    6 ph 0.57 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj    6 ph 0.57 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj    6 ph 0.59 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj    6 ph 0.59 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj    6 ph 0.62 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj    6 ph 0.62 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj    6 ph 0.65 b_true 0.82: T14 3.80 h (true 3.51) ->  +17.3 min  cov 0.79
+  inj    6 ph 0.65 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj    6 ph 0.67 b_true 0.70: T14 3.40 h (true 4.05) ->  -38.6 min  cov 0.90
+  inj    6 ph 0.67 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 1.00
+  inj    6 ph 0.69 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.95
+  inj    6 ph 0.69 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj    6 ph 0.72 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.99
+  inj    6 ph 0.72 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.00
+  inj    6 ph 0.74 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj    6 ph 0.74 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 0.95
+  inj    6 ph 0.77 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj    6 ph 0.77 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj    6 ph 0.80 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj    6 ph 0.80 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj    6 ph 0.82 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.00
+  inj    6 ph 0.82 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj    6 ph 0.84 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj    6 ph 0.84 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj    6 ph 0.87 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj    6 ph 0.87 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 0.99
+  inj   33 ph 0.14 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.00
+  inj   33 ph 0.14 b_true 0.70: T14 4.42 h (true 4.05) ->  +22.3 min  cov 0.95
+  inj   33 ph 0.17 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   33 ph 0.17 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj   33 ph 0.19 b_true 0.70: T14 4.26 h (true 4.05) ->  +12.9 min  cov 1.00
+  inj   33 ph 0.19 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 1.00
+  inj   33 ph 0.21 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   33 ph 0.21 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.99
+  inj   33 ph 0.24 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj   33 ph 0.24 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 1.00
+  inj   33 ph 0.27 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 0.99
+  inj   33 ph 0.27 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   33 ph 0.29 b_true 0.70: T14 4.26 h (true 4.05) ->  +12.9 min  cov 1.00
+  inj   33 ph 0.29 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.00
+  inj   33 ph 0.32 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj   33 ph 0.32 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.34 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj   33 ph 0.34 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.36 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   33 ph 0.36 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.39 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.39 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj   33 ph 0.41 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj   33 ph 0.41 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj   33 ph 0.57 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj   33 ph 0.57 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj   33 ph 0.59 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj   33 ph 0.59 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj   33 ph 0.62 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   33 ph 0.65 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 0.99
+  inj   33 ph 0.65 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.67 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.67 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   33 ph 0.69 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj   33 ph 0.69 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj   33 ph 0.72 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj   33 ph 0.72 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj   33 ph 0.74 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   33 ph 0.74 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj   33 ph 0.77 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   33 ph 0.77 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.00
+  inj   33 ph 0.80 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj   33 ph 0.80 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj   33 ph 0.82 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   33 ph 0.82 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj   33 ph 0.84 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj   33 ph 0.84 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   33 ph 0.87 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj   33 ph 0.87 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.00
+  inj  107 ph 0.14 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj  107 ph 0.17 b_true 0.82: T14 3.80 h (true 3.51) ->  +17.3 min  cov 0.99
+  inj  107 ph 0.19 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 0.72
+  inj  107 ph 0.19 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj  107 ph 0.21 b_true 0.82: T14 3.80 h (true 3.51) ->  +17.3 min  cov 0.99
+  inj  107 ph 0.21 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.00
+  inj  107 ph 0.24 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 0.97
+  inj  107 ph 0.24 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 0.72
+  inj  107 ph 0.27 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.97
+  inj  107 ph 0.27 b_true 0.82: T14 3.80 h (true 3.51) ->  +17.3 min  cov 1.00
+  inj  107 ph 0.29 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 1.00
+  inj  107 ph 0.32 b_true 0.82: T14 3.93 h (true 3.51) ->  +25.0 min  cov 0.99
+  inj  107 ph 0.32 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.71
+  inj  107 ph 0.34 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj  107 ph 0.34 b_true 0.70: T14 3.66 h (true 4.05) ->  -23.2 min  cov 0.97
+  inj  107 ph 0.36 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj  107 ph 0.36 b_true 0.82: T14 3.89 h (true 3.51) ->  +22.5 min  cov 0.98
+  inj  107 ph 0.39 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 0.99
+  inj  107 ph 0.39 b_true 0.70: T14 4.50 h (true 4.05) ->  +27.5 min  cov 0.69
+  inj  107 ph 0.41 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 0.99
+  inj  107 ph 0.41 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.93
+  inj  107 ph 0.57 b_true 0.70: T14 3.71 h (true 4.05) ->  -20.4 min  cov 1.00
+  inj  107 ph 0.57 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 0.99
+  inj  107 ph 0.59 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj  107 ph 0.59 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj  107 ph 0.62 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj  107 ph 0.62 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 0.99
+  inj  107 ph 0.65 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 0.91
+  inj  107 ph 0.65 b_true 0.82: T14 4.08 h (true 3.51) ->  +34.5 min  cov 1.00
+  inj  107 ph 0.67 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 0.99
+  inj  107 ph 0.67 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj  107 ph 0.69 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.99
+  inj  107 ph 0.69 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  107 ph 0.72 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.72
+  inj  107 ph 0.72 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 1.00
+  inj  107 ph 0.74 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 0.98
+  inj  107 ph 0.74 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  107 ph 0.77 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 0.96
+  inj  107 ph 0.77 b_true 0.70: T14 4.53 h (true 4.05) ->  +29.1 min  cov 1.00
+  inj  107 ph 0.80 b_true 0.82: T14 3.04 h (true 3.51) ->  -28.0 min  cov 0.70
+  inj  107 ph 0.80 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 0.99
+  inj  107 ph 0.82 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 0.89
+  inj  107 ph 0.82 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.83
+  inj  107 ph 0.84 b_true 0.82: T14 3.11 h (true 3.51) ->  -24.1 min  cov 0.84
+  inj  107 ph 0.84 b_true 0.82: T14 3.84 h (true 3.51) ->  +19.9 min  cov 1.00
+  inj  107 ph 0.87 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 0.65
+  inj  107 ph 0.87 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj  108 ph 0.14 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 0.99
+  inj  108 ph 0.14 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj  108 ph 0.17 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 0.99
+  inj  108 ph 0.17 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  108 ph 0.19 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 0.96
+  inj  108 ph 0.19 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj  108 ph 0.21 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.98
+  inj  108 ph 0.21 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  108 ph 0.24 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 0.97
+  inj  108 ph 0.24 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj  108 ph 0.27 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 0.87
+  inj  108 ph 0.27 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 0.98
+  inj  108 ph 0.29 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 0.91
+  inj  108 ph 0.29 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj  108 ph 0.32 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.87
+  inj  108 ph 0.32 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj  108 ph 0.34 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 0.93
+  inj  108 ph 0.36 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 0.94
+  inj  108 ph 0.36 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 0.99
+  inj  108 ph 0.39 b_true 0.70: T14 5.03 h (true 4.05) ->  +58.7 min  cov 0.50
+  inj  108 ph 0.39 b_true 0.70: T14 4.39 h (true 4.05) ->  +20.5 min  cov 0.62
+  inj  108 ph 0.39 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 0.88
+  inj  108 ph 0.41 b_true 0.82: T14 3.11 h (true 3.51) ->  -24.1 min  cov 1.00
+  inj  108 ph 0.41 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.94
+  inj  108 ph 0.57 b_true 0.70: T14 4.26 h (true 4.05) ->  +12.9 min  cov 0.99
+  inj  108 ph 0.59 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  108 ph 0.62 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj  108 ph 0.62 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj  108 ph 0.65 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 0.97
+  inj  108 ph 0.65 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj  108 ph 0.67 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 0.99
+  inj  108 ph 0.69 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  108 ph 0.72 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj  108 ph 0.74 b_true 0.82: T14 3.89 h (true 3.51) ->  +22.5 min  cov 1.00
+  inj  108 ph 0.77 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 0.99
+  inj  108 ph 0.80 b_true 0.82: T14 3.84 h (true 3.51) ->  +19.9 min  cov 1.00
+  inj  108 ph 0.80 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 0.86
+  inj  108 ph 0.82 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj  108 ph 0.82 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 0.94
+  inj  108 ph 0.84 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj  108 ph 0.84 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 0.91
+  inj  108 ph 0.87 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj  108 ph 0.87 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 0.76
+  inj   87 ph 0.14 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.01
+  inj   87 ph 0.14 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 0.98
+  inj   87 ph 0.17 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   87 ph 0.17 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.00
+  inj   87 ph 0.19 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.01
+  inj   87 ph 0.19 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.01
+  inj   87 ph 0.21 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.00
+  inj   87 ph 0.21 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 1.00
+  inj   87 ph 0.21 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.00
+  inj   87 ph 0.24 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.00
+  inj   87 ph 0.24 b_true 0.70: T14 4.33 h (true 4.05) ->  +16.8 min  cov 1.01
+  inj   87 ph 0.24 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj   87 ph 0.27 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.01
+  inj   87 ph 0.27 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.97
+  inj   87 ph 0.27 b_true 0.82: T14 3.11 h (true 3.51) ->  -24.1 min  cov 1.00
+  inj   87 ph 0.29 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj   87 ph 0.29 b_true 0.70: T14 4.42 h (true 4.05) ->  +22.3 min  cov 1.00
+  inj   87 ph 0.29 b_true 0.70: T14 4.29 h (true 4.05) ->  +14.9 min  cov 1.01
+  inj   87 ph 0.32 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 1.00
+  inj   87 ph 0.32 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 1.00
+  inj   87 ph 0.34 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj   87 ph 0.34 b_true 0.70: T14 4.98 h (true 4.05) ->  +56.2 min  cov 1.00
+  inj   87 ph 0.34 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.01
+  inj   87 ph 0.36 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.01
+  inj   87 ph 0.36 b_true 0.82: T14 4.23 h (true 3.51) ->  +43.0 min  cov 1.01
+  inj   87 ph 0.36 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 0.91
+  inj   87 ph 0.39 b_true 0.70: T14 3.56 h (true 4.05) ->  -29.1 min  cov 1.00
+  inj   87 ph 0.39 b_true 0.70: T14 4.26 h (true 4.05) ->  +12.9 min  cov 1.00
+  inj   87 ph 0.39 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.84
+  inj   87 ph 0.41 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.01
+  inj   87 ph 0.41 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.01
+  inj   87 ph 0.41 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 0.73
+  inj   87 ph 0.57 b_true 0.70: T14 4.36 h (true 4.05) ->  +18.7 min  cov 1.00
+  inj   87 ph 0.57 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   87 ph 0.59 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.01
+  inj   87 ph 0.59 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.01
+  inj   87 ph 0.62 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.00
+  inj   87 ph 0.62 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   87 ph 0.65 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.01
+  inj   87 ph 0.65 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.01
+  inj   87 ph 0.67 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj   87 ph 0.67 b_true 0.70: T14 4.26 h (true 4.05) ->  +12.9 min  cov 1.00
+  inj   87 ph 0.69 b_true 0.82: T14 2.98 h (true 3.51) ->  -32.0 min  cov 1.01
+  inj   87 ph 0.69 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.01
+  inj   87 ph 0.72 b_true 0.70: T14 3.71 h (true 4.05) ->  -20.4 min  cov 1.00
+  inj   87 ph 0.74 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj   87 ph 0.74 b_true 0.82: T14 3.89 h (true 3.51) ->  +22.5 min  cov 1.01
+  inj   87 ph 0.77 b_true 0.70: T14 3.61 h (true 4.05) ->  -26.1 min  cov 1.01
+  inj   87 ph 0.77 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 0.98
+  inj   87 ph 0.80 b_true 0.82: T14 3.89 h (true 3.51) ->  +22.5 min  cov 1.00
+  inj   87 ph 0.80 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   87 ph 0.82 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.01
+  inj   87 ph 0.82 b_true 0.70: T14 4.33 h (true 4.05) ->  +16.8 min  cov 0.98
+  inj   87 ph 0.84 b_true 0.82: T14 4.58 h (true 3.51) ->  +64.4 min  cov 1.00
+  inj   87 ph 0.84 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj   87 ph 0.87 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.01
+  inj   87 ph 0.87 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.01
+  inj   98 ph 0.14 b_true 0.70: T14 3.46 h (true 4.05) ->  -35.3 min  cov 1.01
+  inj   98 ph 0.14 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 1.00
+  inj   98 ph 0.14 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   98 ph 0.14 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj   98 ph 0.17 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj   98 ph 0.17 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   98 ph 0.17 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.01
+  inj   98 ph 0.17 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.01
+  inj   98 ph 0.19 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.00
+  inj   98 ph 0.19 b_true 0.70: T14 3.71 h (true 4.05) ->  -20.4 min  cov 1.01
+  inj   98 ph 0.19 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj   98 ph 0.19 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.21 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj   98 ph 0.21 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   98 ph 0.21 b_true 0.82: T14 1.92 h (true 3.51) ->  -95.5 min  cov 1.01
+  inj   98 ph 0.21 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.01
+  inj   98 ph 0.24 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj   98 ph 0.24 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.24 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 1.01
+  inj   98 ph 0.24 b_true 0.70: T14 3.56 h (true 4.05) ->  -29.1 min  cov 1.00
+  inj   98 ph 0.27 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.00
+  inj   98 ph 0.27 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.01
+  inj   98 ph 0.27 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   98 ph 0.27 b_true 0.82: T14 3.75 h (true 3.51) ->  +14.6 min  cov 1.00
+  inj   98 ph 0.27 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.01
+  inj   98 ph 0.29 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.29 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   98 ph 0.29 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.01
+  inj   98 ph 0.29 b_true 0.70: T14 3.66 h (true 4.05) ->  -23.2 min  cov 1.00
+  inj   98 ph 0.29 b_true 0.70: T14 4.39 h (true 4.05) ->  +20.5 min  cov 1.00
+  inj   98 ph 0.32 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj   98 ph 0.32 b_true 0.82: T14 2.91 h (true 3.51) ->  -36.2 min  cov 1.01
+  inj   98 ph 0.32 b_true 0.82: T14 3.89 h (true 3.51) ->  +22.5 min  cov 1.00
+  inj   98 ph 0.32 b_true 0.82: T14 4.23 h (true 3.51) ->  +43.0 min  cov 1.00
+  inj   98 ph 0.32 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.01
+  inj   98 ph 0.34 b_true 0.70: T14 4.26 h (true 4.05) ->  +12.9 min  cov 1.01
+  inj   98 ph 0.34 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 1.00
+  inj   98 ph 0.34 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.01
+  inj   98 ph 0.34 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.01
+  inj   98 ph 0.34 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 0.97
+  inj   98 ph 0.36 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   98 ph 0.36 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.01
+  inj   98 ph 0.36 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj   98 ph 0.36 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj   98 ph 0.36 b_true 0.82: T14 2.84 h (true 3.51) ->  -40.5 min  cov 0.98
+  inj   98 ph 0.39 b_true 0.70: T14 4.48 h (true 4.05) ->  +25.8 min  cov 1.01
+  inj   98 ph 0.39 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj   98 ph 0.39 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.01
+  inj   98 ph 0.39 b_true 0.70: T14 4.53 h (true 4.05) ->  +29.1 min  cov 0.97
+  inj   98 ph 0.41 b_true 0.82: T14 3.84 h (true 3.51) ->  +19.9 min  cov 1.00
+  inj   98 ph 0.41 b_true 0.82: T14 3.56 h (true 3.51) ->   +3.1 min  cov 1.01
+  inj   98 ph 0.41 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj   98 ph 0.41 b_true 0.82: T14 3.04 h (true 3.51) ->  -28.0 min  cov 1.00
+  inj   98 ph 0.41 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 0.93
+  inj   98 ph 0.57 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 1.01
+  inj   98 ph 0.57 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.00
+  inj   98 ph 0.57 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.01
+  inj   98 ph 0.57 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.01
+  inj   98 ph 0.57 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.59 b_true 0.82: T14 3.75 h (true 3.51) ->  +14.6 min  cov 1.00
+  inj   98 ph 0.59 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.01
+  inj   98 ph 0.59 b_true 0.82: T14 2.52 h (true 3.51) ->  -59.4 min  cov 0.58
+  inj   98 ph 0.59 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.00
+  inj   98 ph 0.59 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj   98 ph 0.62 b_true 0.70: T14 3.29 h (true 4.05) ->  -45.4 min  cov 1.01
+  inj   98 ph 0.62 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 0.98
+  inj   98 ph 0.62 b_true 0.70: T14 5.03 h (true 4.05) ->  +58.7 min  cov 0.80
+  inj   98 ph 0.62 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.01
+  inj   98 ph 0.62 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.01
+  inj   98 ph 0.65 b_true 0.82: T14 3.80 h (true 3.51) ->  +17.3 min  cov 1.00
+  inj   98 ph 0.65 b_true 0.82: T14 3.89 h (true 3.51) ->  +22.5 min  cov 1.01
+  inj   98 ph 0.65 b_true 0.82: T14 3.75 h (true 3.51) ->  +14.6 min  cov 1.00
+  inj   98 ph 0.65 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.65 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   98 ph 0.67 b_true 0.70: T14 4.33 h (true 4.05) ->  +16.8 min  cov 1.01
+  inj   98 ph 0.67 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 1.00
+  inj   98 ph 0.67 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 1.00
+  inj   98 ph 0.67 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.67 b_true 0.70: T14 3.66 h (true 4.05) ->  -23.2 min  cov 1.01
+  inj   98 ph 0.69 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.00
+  inj   98 ph 0.69 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.01
+  inj   98 ph 0.69 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.01
+  inj   98 ph 0.69 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 1.00
+  inj   98 ph 0.69 b_true 0.82: T14 3.84 h (true 3.51) ->  +19.9 min  cov 1.00
+  inj   98 ph 0.72 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 1.01
+  inj   98 ph 0.72 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.72 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 1.00
+  inj   98 ph 0.72 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.01
+  inj   98 ph 0.72 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.01
+  inj   98 ph 0.74 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 1.00
+  inj   98 ph 0.74 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj   98 ph 0.74 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.01
+  inj   98 ph 0.74 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj   98 ph 0.74 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.77 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 1.00
+  inj   98 ph 0.77 b_true 0.70: T14 5.03 h (true 4.05) ->  +58.7 min  cov 1.00
+  inj   98 ph 0.77 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 1.00
+  inj   98 ph 0.77 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 1.01
+  inj   98 ph 0.80 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.80 b_true 0.82: T14 4.12 h (true 3.51) ->  +36.7 min  cov 1.00
+  inj   98 ph 0.80 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.01
+  inj   98 ph 0.80 b_true 0.82: T14 4.08 h (true 3.51) ->  +34.5 min  cov 1.00
+  inj   98 ph 0.80 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.00
+  inj   98 ph 0.82 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj   98 ph 0.82 b_true 0.70: T14 3.56 h (true 4.05) ->  -29.1 min  cov 1.01
+  inj   98 ph 0.82 b_true 0.70: T14 4.79 h (true 4.05) ->  +44.7 min  cov 1.00
+  inj   98 ph 0.82 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj   98 ph 0.82 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.00
+  inj   98 ph 0.84 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.00
+  inj   98 ph 0.84 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj   98 ph 0.84 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.01
+  inj   98 ph 0.84 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 1.01
+  inj   98 ph 0.84 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.00
+  inj   98 ph 0.87 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 1.00
+  inj   98 ph 0.87 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.01
+  inj   98 ph 0.87 b_true 0.70: T14 4.01 h (true 4.05) ->   -2.3 min  cov 1.00
+  inj   98 ph 0.87 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.00
+  inj  109 ph 0.14 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 0.56
+  inj  109 ph 0.14 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 1.00
+  inj  109 ph 0.17 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 0.81
+  inj  109 ph 0.17 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 1.01
+  inj  109 ph 0.19 b_true 0.70: T14 4.19 h (true 4.05) ->   +8.8 min  cov 1.00
+  inj  109 ph 0.19 b_true 0.70: T14 4.45 h (true 4.05) ->  +24.1 min  cov 0.97
+  inj  109 ph 0.21 b_true 0.82: T14 3.75 h (true 3.51) ->  +14.6 min  cov 1.00
+  inj  109 ph 0.21 b_true 0.82: T14 3.11 h (true 3.51) ->  -24.1 min  cov 0.88
+  inj  109 ph 0.24 b_true 0.70: T14 3.71 h (true 4.05) ->  -20.4 min  cov 1.00
+  inj  109 ph 0.24 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 0.97
+  inj  109 ph 0.27 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.01
+  inj  109 ph 0.27 b_true 0.82: T14 4.36 h (true 3.51) ->  +50.9 min  cov 1.00
+  inj  109 ph 0.29 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 1.00
+  inj  109 ph 0.32 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 1.01
+  inj  109 ph 0.32 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.00
+  inj  109 ph 0.34 b_true 0.70: T14 4.33 h (true 4.05) ->  +16.8 min  cov 1.00
+  inj  109 ph 0.34 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 1.01
+  inj  109 ph 0.36 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 0.98
+  inj  109 ph 0.36 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj  109 ph 0.39 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.00
+  inj  109 ph 0.39 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.01
+  inj  109 ph 0.41 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.01
+  inj  109 ph 0.41 b_true 0.82: T14 3.71 h (true 3.51) ->  +11.8 min  cov 1.00
+  inj  109 ph 0.57 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.00
+  inj  109 ph 0.57 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 1.01
+  inj  109 ph 0.59 b_true 0.82: T14 4.87 h (true 3.51) ->  +81.5 min  cov 1.01
+  inj  109 ph 0.59 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj  109 ph 0.62 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.01
+  inj  109 ph 0.62 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.00
+  inj  109 ph 0.62 b_true 0.70: T14 5.03 h (true 4.05) ->  +58.7 min  cov 1.01
+  inj  109 ph 0.65 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 1.00
+  inj  109 ph 0.65 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.96
+  inj  109 ph 0.65 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj  109 ph 0.67 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.01
+  inj  109 ph 0.67 b_true 0.70: T14 3.29 h (true 4.05) ->  -45.4 min  cov 0.95
+  inj  109 ph 0.67 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 1.00
+  inj  109 ph 0.69 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  109 ph 0.69 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 0.98
+  inj  109 ph 0.72 b_true 0.70: T14 4.42 h (true 4.05) ->  +22.3 min  cov 1.01
+  inj  109 ph 0.72 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 1.00
+  inj  109 ph 0.72 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.01
+  inj  109 ph 0.74 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.00
+  inj  109 ph 0.74 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 1.01
+  inj  109 ph 0.74 b_true 0.82: T14 3.66 h (true 3.51) ->   +9.0 min  cov 1.00
+  inj  109 ph 0.77 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 1.00
+  inj  109 ph 0.77 b_true 0.70: T14 3.75 h (true 4.05) ->  -17.6 min  cov 1.00
+  inj  109 ph 0.77 b_true 0.70: T14 3.80 h (true 4.05) ->  -14.9 min  cov 0.94
+  inj  109 ph 0.80 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj  109 ph 0.80 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 1.00
+  inj  109 ph 0.82 b_true 0.70: T14 4.29 h (true 4.05) ->  +14.9 min  cov 1.00
+  inj  109 ph 0.82 b_true 0.70: T14 4.58 h (true 4.05) ->  +32.3 min  cov 1.00
+  inj  109 ph 0.84 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 1.01
+  inj  109 ph 0.84 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 0.98
+  inj  109 ph 0.87 b_true 0.70: T14 4.23 h (true 4.05) ->  +10.9 min  cov 1.00
+  inj  109 ph 0.87 b_true 0.70: T14 3.46 h (true 4.05) ->  -35.3 min  cov 1.01
+  inj  110 ph 0.14 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 0.86
+  inj  110 ph 0.14 b_true 0.70: T14 1.15 h (true 4.05) -> -173.5 min  cov 0.84
+  inj  110 ph 0.17 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 0.87
+  inj  110 ph 0.17 b_true 0.82: T14 5.03 h (true 3.51) ->  +90.9 min  cov 0.86
+  inj  110 ph 0.19 b_true 0.70: T14 4.05 h (true 4.05) ->   -0.0 min  cov 0.86
+  inj  110 ph 0.19 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 0.86
+  inj  110 ph 0.21 b_true 0.82: T14 3.29 h (true 3.51) ->  -13.2 min  cov 0.86
+  inj  110 ph 0.21 b_true 0.82: T14 3.11 h (true 3.51) ->  -24.1 min  cov 0.84
+  inj  110 ph 0.24 b_true 0.70: T14 4.16 h (true 4.05) ->   +6.7 min  cov 0.84
+  inj  110 ph 0.24 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 0.84
+  inj  110 ph 0.27 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.84
+  inj  110 ph 0.27 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 0.84
+  inj  110 ph 0.29 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 0.84
+  inj  110 ph 0.29 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 0.83
+  inj  110 ph 0.32 b_true 0.82: T14 4.39 h (true 3.51) ->  +52.7 min  cov 0.83
+  inj  110 ph 0.32 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.83
+  inj  110 ph 0.34 b_true 0.70: T14 4.08 h (true 4.05) ->   +2.3 min  cov 0.83
+  inj  110 ph 0.34 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.82
+  inj  110 ph 0.36 b_true 0.82: T14 3.17 h (true 3.51) ->  -20.4 min  cov 0.79
+  inj  110 ph 0.36 b_true 0.82: T14 3.61 h (true 3.51) ->   +6.1 min  cov 0.83
+  inj  110 ph 0.39 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 0.82
+  inj  110 ph 0.41 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 0.84
+  inj  110 ph 0.41 b_true 0.82: T14 2.60 h (true 3.51) ->  -54.4 min  cov 0.83
+  inj  110 ph 0.57 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 0.96
+  inj  110 ph 0.59 b_true 0.82: T14 3.23 h (true 3.51) ->  -16.7 min  cov 0.95
+  inj  110 ph 0.62 b_true 0.70: T14 3.84 h (true 4.05) ->  -12.2 min  cov 0.96
+  inj  110 ph 0.65 b_true 0.82: T14 3.51 h (true 3.51) ->   -0.0 min  cov 0.95
+  inj  110 ph 0.67 b_true 0.70: T14 3.97 h (true 4.05) ->   -4.7 min  cov 0.96
+  inj  110 ph 0.69 b_true 0.82: T14 3.46 h (true 3.51) ->   -3.2 min  cov 0.95
+  inj  110 ph 0.72 b_true 0.70: T14 3.93 h (true 4.05) ->   -7.2 min  cov 0.95
+  inj  110 ph 0.74 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 0.94
+  inj  110 ph 0.77 b_true 0.70: T14 4.12 h (true 4.05) ->   +4.5 min  cov 0.95
+  inj  110 ph 0.80 b_true 0.82: T14 3.35 h (true 3.51) ->   -9.7 min  cov 0.94
+  inj  110 ph 0.82 b_true 0.70: T14 3.89 h (true 4.05) ->   -9.7 min  cov 0.94
+  inj  110 ph 0.84 b_true 0.82: T14 3.40 h (true 3.51) ->   -6.4 min  cov 0.94
+  inj  110 ph 0.87 b_true 0.70: T14 3.61 h (true 4.05) ->  -26.1 min  cov 0.94
+per-sector injection stats: {
+"6": {
+"n": 36,
+"bias_min": -0.5250558940996819,
+"bias_err_min": 1.673163505138235,
+"scatter_min": 10.03898103082941,
+"mad_min": 6.286257479638774
+},
+"33": {
+"n": 49,
+"bias_min": -0.9089476161065719,
+"bias_err_min": 1.1296475496893417,
+"scatter_min": 7.907532847825392,
+"mad_min": 9.238639652640964
+},
+"87": {
+"n": 55,
+"bias_min": -0.41338399617321087,
+"bias_err_min": 2.5666802027420723,
+"scatter_min": 19.035009836434146,
+"mad_min": 16.0789378803074
+},
+"98": {
+"n": 114,
+"bias_min": -2.6681839395698934,
+"bias_err_min": 1.7048309972015496,
+"scatter_min": 18.20261396360952,
+"mad_min": 13.675856954025795
+},
+"107": {
+"n": 38,
+"bias_min": 2.399954176417518,
+"bias_err_min": 2.266510110356725,
+"scatter_min": 13.971706662153753,
+"mad_min": 12.804879741520885
+},
+"108": {
+"n": 40,
+"bias_min": -1.561787017200096,
+"bias_err_min": 1.5165804233041333,
+"scatter_min": 9.59169678492673,
+"mad_min": 7.764939220630102
+},
+"109": {
+"n": 52,
+"bias_min": -0.06767724693215996,
+"bias_err_min": 2.7770128340318103,
+"scatter_min": 20.025324331446523,
+"mad_min": 14.444021275086305
+},
+"110": {
+"n": 18,
+"bias_min": -6.731127478033823,
+"bias_err_min": 1.8218180696898003,
+"scatter_min": 7.729319466995063,
+"mad_min": 6.738750769390682
+}
+}
+all transits, bias-corrected, empirical errors: n=18 slope +4.14 +- 0.86 min/yr (z +4.8); chi2 const 33.7/17 (p 9.1e-03), line 10.8/16 (p 0.82); Welch p 0.00729, Mann-Whitney p 0.0128
+full-coverage transits only: n=17 slope +3.97 +- 0.91 min/yr (z +4.4); chi2 const 29.5/16 (p 2.1e-02), line 10.4/15 (p 0.79); Welch p 0.00822, Mann-Whitney p 0.0156
+2-min apertures only (same reduction 2018 and 2026): n=8 slope +3.81 +- 1.08 min/yr (z +3.5); chi2 const 19.8/7 (p 6.0e-03), line 7.4/6 (p 0.29); Welch p 0.0153, Mann-Whitney p 0.0286
+without Sector 98: n=14 slope +4.34 +- 0.88 min/yr (z +4.9); chi2 const 33.0/13 (p 1.7e-03), line 8.6/12 (p 0.74); Welch p 0.0031, Mann-Whitney p 0.00836
+dT14/db = -273.5 min;  db/dt = {"value": -0.015147827439450751, "sigma": 0.003162646067712153}
+written
+
+real	2m10.033s
+user	0m0.030s
+sys	0m0.000s

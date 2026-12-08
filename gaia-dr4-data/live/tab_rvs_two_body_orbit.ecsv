@@ -1,0 +1,123 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Source Identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: rv_nb_combined_transits
+#   datatype: int32
+#   description: number of combined transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_nb_deblended_transits
+#   datatype: int32
+#   description: number of valid transits that have undergone deblending
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: center_of_mass_velocity
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity of the centre of mass
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt}
+# - name: center_of_mass_velocity_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of the velocity of the centre of mass
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt}
+# - name: semi_amplitude_primary
+#   unit: km / s
+#   datatype: float32
+#   description: Semi-amplitude of the centre of mass
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt}
+# - name: semi_amplitude_primary_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error on the semi-amplitude of the centre of mass
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt}
+# - name: period
+#   unit: d
+#   datatype: float64
+#   description: Orbital period
+#   meta: !!omap
+#   - {ucd: time.period}
+# - name: period_error
+#   unit: d
+#   datatype: float32
+#   description: Standard error of the orbital period
+#   meta: !!omap
+#   - {ucd: stat.error;time.period}
+# - name: t_periastron
+#   unit: d
+#   datatype: float64
+#   description: Periastron epoch
+#   meta: !!omap
+#   - {ucd: time.epoch}
+# - name: t_periastron_error
+#   unit: d
+#   datatype: float32
+#   description: Standard error on periastron epoch
+#   meta: !!omap
+#   - {ucd: stat.error;time.epoch}
+# - name: center_of_mass_vel_semi_ampl_corr
+#   datatype: float32
+#   description: Correlation between the velocity and the semi-amplitude of the centre of mass
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: max_line_integral
+#   datatype: float32
+#   description: Maximum line integral
+#   meta: !!omap
+#   - {ucd: stat.param;meta.modelled}
+# - name: max_line_integral_error
+#   datatype: float32
+#   description: Standard error of the maximum line integral
+#   meta: !!omap
+#   - {ucd: stat.error;meta.modelled}
+# - name: eccentricity
+#   datatype: float64
+#   description: Eccentricity of the orbit
+#   meta: !!omap
+#   - {ucd: src.orbital.eccentricity}
+# - name: eccentricity_error
+#   datatype: float32
+#   description: Standard error of eccentricity
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.eccentricity}
+# - name: arg_periastron
+#   unit: deg
+#   datatype: float64
+#   description: Argument of periastron
+#   meta: !!omap
+#   - {ucd: src.orbital.periastron}
+# - name: arg_periastron_error
+#   unit: deg
+#   datatype: float32
+#   description: Standard error of argument of periastron
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.periastron}
+# - name: inclination
+#   unit: deg
+#   datatype: float64
+#   description: Orbital inclination
+#   meta: !!omap
+#   - {ucd: src.orbital.inclination}
+# - name: inclination_error
+#   unit: deg
+#   datatype: float32
+#   description: Standard error of orbital inclination
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.inclination}
+# schema: astropy-2.0
+solution_id source_id rv_nb_combined_transits rv_nb_deblended_transits center_of_mass_velocity center_of_mass_velocity_error semi_amplitude_primary semi_amplitude_primary_error period period_error t_periastron t_periastron_error center_of_mass_vel_semi_ampl_corr max_line_integral max_line_integral_error eccentricity eccentricity_error arg_periastron arg_periastron_error inclination inclination_error
+5950666653732683825 2991678303464551808 69 6 52.560467 2.5900292 6.5488105 2.602517 783.7152289904473 3.1047685 17.606573684591922 19.310534 0.8948179 0.14358975 4.915354e-05 0.21703504875162238 0.03491633 68.86115846382938 9.325027 74.72203122880953 1.1068146

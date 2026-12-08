@@ -1,0 +1,115 @@
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [169.3217927  164.75888021 192.10903494 166.29857674 179.68667358
+ 177.75296942 199.70023083 174.79583147]
+{'k': 0, 'P_true': 24.84, 'Mc_true': 0.231, 'a0_true': 2.038, 'e_true': 0.7, 'P_med': 27.8, 'a0_med': 1.86, 'Mc_med': 0.313, 'u': {'P_d': 0.40302083333333333, 'a0_mas': 0.5391666666666667, 'Mc': 0.38604166666666667}, 'acc': 0.042, 'tau': 199.70023082790655, 'sec': 15}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [181.13759001 187.35395775 182.34674698 181.45458402 188.78356924
+ 171.24707656 185.19675522 157.47952025]
+{'k': 1, 'P_true': 33.21, 'Mc_true': 0.374, 'a0_true': 3.749, 'e_true': 0.12, 'P_med': 24.23, 'a0_med': 1.111, 'Mc_med': 0.216, 'u': {'P_d': 0.7814583333333334, 'a0_mas': 0.9235416666666667, 'Mc': 0.6595833333333333}, 'acc': 0.044, 'tau': 188.78356924453504, 'sec': 15}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [78.97102953 71.9970935  87.95187414 74.78475487 70.19904807 56.00659258
+ 86.63598648 54.08024965]
+{'k': 2, 'P_true': 8.64, 'Mc_true': 0.392, 'a0_true': 1.59, 'e_true': 0.53, 'P_med': 7.44, 'a0_med': 1.38, 'Mc_med': 0.374, 'u': {'P_d': 0.9472916666666666, 'a0_mas': 0.9682291666666667, 'Mc': 0.9451041666666666}, 'acc': 0.194, 'tau': 87.95187413663723, 'sec': 36}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [117.86496597 128.86217805 143.48440739 151.62995399 113.66858159
+ 110.10153402 124.34825597 107.32030953]
+{'k': 3, 'P_true': 6.47, 'Mc_true': 0.303, 'a0_true': 1.054, 'e_true': 0.14, 'P_med': 6.88, 'a0_med': 1.093, 'Mc_med': 0.299, 'u': {'P_d': 0.2575, 'a0_mas': 0.4241666666666667, 'Mc': 0.5323958333333333}, 'acc': 0.099, 'tau': 151.62995398502915, 'sec': 39}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [104.03262623 119.92352689 114.90175598 116.85992097  86.3735516
+  91.34245836  85.54574478  93.8614926 ]
+{'k': 4, 'P_true': 3.56, 'Mc_true': 0.647, 'a0_true': 1.247, 'e_true': 0.25, 'P_med': 3.56, 'a0_med': 1.267, 'Mc_med': 0.71, 'u': {'P_d': 0.48833333333333334, 'a0_mas': 0.175, 'Mc': 0.1315625}, 'acc': 0.108, 'tau': 119.92352688882505, 'sec': 30}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [82.88202024 78.03664241 77.02201854 79.62116865 60.48800758 54.87533219
+ 45.41782152 64.52756681]
+{'k': 5, 'P_true': 5.48, 'Mc_true': 1.056, 'a0_true': 0.978, 'e_true': 0.36, 'P_med': 5.25, 'a0_med': 0.982, 'Mc_med': 0.328, 'u': {'P_d': 0.8534375, 'a0_mas': 0.42875, 'Mc': 1.0}, 'acc': 0.213, 'tau': 82.88202023801297, 'sec': 38}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [168.8343501  140.41022194 126.58371019 140.90150692 186.61636925
+ 132.78328693 127.70280857 127.48352722]
+{'k': 6, 'P_true': 16.58, 'Mc_true': 0.156, 'a0_true': 1.092, 'e_true': 0.79, 'P_med': 18.15, 'a0_med': 0.119, 'Mc_med': 1.232, 'u': {'P_d': 0.46947916666666667, 'a0_mas': 0.8621875, 'Mc': 0.30333333333333334}, 'acc': 0.054, 'tau': 186.61636924711425, 'sec': 12}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [194.0573575  202.26499619 195.27791486 197.41764057 198.57134903
+ 191.19844375 175.64706749 185.4893909 ]
+{'k': 7, 'P_true': 16.45, 'Mc_true': 0.221, 'a0_true': 1.49, 'e_true': 0.64, 'P_med': 14.6, 'a0_med': 1.907, 'Mc_med': 0.323, 'u': {'P_d': 0.6286458333333333, 'a0_mas': 0.36614583333333334, 'Mc': 0.2446875}, 'acc': 0.032, 'tau': 202.26499619042025, 'sec': 25}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [150.45394039 183.75937461 170.87443413 171.3196879  169.82993852
+ 172.7991896  196.64967288 150.31342206]
+{'k': 8, 'P_true': 18.87, 'Mc_true': 0.157, 'a0_true': 1.198, 'e_true': 0.48, 'P_med': 28.46, 'a0_med': 2.508, 'Mc_med': 0.34, 'u': {'P_d': 0.16489583333333332, 'a0_mas': 0.2178125, 'Mc': 0.20645833333333333}, 'acc': 0.046, 'tau': 196.64967288120897, 'sec': 17}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [176.62664452 171.92264107 169.19614855 169.71625943 161.51306116
+ 160.35833195 165.51515112 160.22992969]
+{'k': 9, 'P_true': 11.43, 'Mc_true': 0.624, 'a0_true': 2.671, 'e_true': 0.56, 'P_med': 11.86, 'a0_med': 2.45, 'Mc_med': 0.566, 'u': {'P_d': 0.46427083333333335, 'a0_mas': 0.5834375, 'Mc': 0.590625}, 'acc': 0.063, 'tau': 176.6266445194481, 'sec': 29}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [170.42725563 196.91258097 167.56868003 171.28689933 192.88377966
+ 162.64092638 194.8061363  177.75284726]
+{'k': 10, 'P_true': 31.41, 'Mc_true': 0.776, 'a0_true': 5.45, 'e_true': 0.01, 'P_med': 25.12, 'a0_med': 1.816, 'Mc_med': 0.341, 'u': {'P_d': 0.7013541666666666, 'a0_mas': 0.9644791666666667, 'Mc': 0.6947916666666667}, 'acc': 0.041, 'tau': 196.91258097342205, 'sec': 16}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 80.03810889 107.2023658   98.97785424 106.84122963  79.62806124
+  91.11548307  82.56406764  90.2406969 ]
+{'k': 11, 'P_true': 4.79, 'Mc_true': 0.396, 'a0_true': 1.08, 'e_true': 0.28, 'P_med': 4.76, 'a0_med': 1.108, 'Mc_med': 0.409, 'u': {'P_d': 0.6405208333333333, 'a0_mas': 0.12958333333333333, 'Mc': 0.0990625}, 'acc': 0.189, 'tau': 107.2023657968622, 'sec': 37}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [189.07321518 186.29364119 176.67451537 196.89251591 175.75001441
+ 201.76993257 197.09484525 189.48024286]
+{'k': 12, 'P_true': 25.49, 'Mc_true': 1.118, 'a0_true': 1.871, 'e_true': 0.09, 'P_med': 26.01, 'a0_med': 2.812, 'Mc_med': 0.359, 'u': {'P_d': 0.476875, 'a0_mas': 0.27958333333333335, 'Mc': 0.9603125}, 'acc': 0.035, 'tau': 201.76993256861974, 'sec': 18}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [133.0765275  164.1520495  168.25908055 176.88748723 140.39721036
+ 145.72908876 111.38507502 157.54393109]
+{'k': 13, 'P_true': 3.64, 'Mc_true': 0.637, 'a0_true': 1.257, 'e_true': 0.31, 'P_med': 3.62, 'a0_med': 1.268, 'Mc_med': 0.71, 'u': {'P_d': 0.694375, 'a0_mas': 0.41052083333333333, 'Mc': 0.24916666666666668}, 'acc': 0.083, 'tau': 176.88748722837036, 'sec': 30}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [166.06014564 186.22953204 187.6173477  201.77084878 149.25104138
+ 139.71636707 164.99918741 130.38753948]
+{'k': 14, 'P_true': 9.23, 'Mc_true': 0.161, 'a0_true': 0.759, 'e_true': 0.42, 'P_med': 7.5, 'a0_med': 0.675, 'Mc_med': 0.166, 'u': {'P_d': 0.7241666666666666, 'a0_mas': 0.6241666666666666, 'Mc': 0.3975}, 'acc': 0.054, 'tau': 201.77084878132794, 'sec': 28}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [192.16922554 190.44628367 198.07519096 185.9195661  192.73993782
+ 176.83252641 187.34291391 195.60586726]
+{'k': 15, 'P_true': 33.0, 'Mc_true': 0.572, 'a0_true': 5.152, 'e_true': 0.19, 'P_med': 21.3, 'a0_med': 3.526, 'Mc_med': 0.552, 'u': {'P_d': 0.9533333333333334, 'a0_mas': 0.935625, 'Mc': 0.5178125}, 'acc': 0.031, 'tau': 198.07519096015605, 'sec': 22}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 87.7845197  104.98761172 116.18429518 117.84213831  93.78740567
+  88.55548426  92.0457657   85.64175878]
+{'k': 16, 'P_true': 4.19, 'Mc_true': 0.146, 'a0_true': 0.41, 'e_true': 0.58, 'P_med': 4.14, 'a0_med': 0.384, 'Mc_med': 0.136, 'u': {'P_d': 0.5863541666666666, 'a0_mas': 0.7841666666666667, 'Mc': 0.7620833333333333}, 'acc': 0.092, 'tau': 117.84213831262342, 'sec': 27}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [137.71859357 166.04524999 144.85243975 161.28128483 110.3429142
+ 132.88737268 138.04359206 116.68826562]
+{'k': 17, 'P_true': 3.84, 'Mc_true': 0.727, 'a0_true': 1.35, 'e_true': 0.08, 'P_med': 3.85, 'a0_med': 1.344, 'Mc_med': 0.73, 'u': {'P_d': 0.3751041666666667, 'a0_mas': 0.7548958333333333, 'Mc': 0.4788541666666667}, 'acc': 0.08, 'tau': 166.0452499888329, 'sec': 34}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [111.53307309 112.77049873 128.150396   104.47852711 181.17249611
+ 115.58027487 123.01777226 125.73389073]
+{'k': 18, 'P_true': 28.81, 'Mc_true': 1.249, 'a0_true': 0.052, 'e_true': 0.03, 'P_med': 24.45, 'a0_med': 0.214, 'Mc_med': 1.232, 'u': {'P_d': 0.6145833333333334, 'a0_mas': 0.223125, 'Mc': 0.7496875}, 'acc': 0.064, 'tau': 181.17249611264492, 'sec': 13}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [178.16848404 200.17094832 203.14127769 194.00179572 187.96165287
+ 171.43074513 207.92409318 179.82109019]
+{'k': 19, 'P_true': 26.74, 'Mc_true': 0.257, 'a0_true': 2.358, 'e_true': 0.02, 'P_med': 26.22, 'a0_med': 3.238, 'Mc_med': 0.4, 'u': {'P_d': 0.5247916666666667, 'a0_mas': 0.2959375, 'Mc': 0.23354166666666668}, 'acc': 0.033, 'tau': 207.9240931782639, 'sec': 19}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [124.25754367 156.87682853 148.3794749  152.17498274 169.44267739
+ 120.44541364 134.37723467 120.18659673]
+{'k': 20, 'P_true': 3.0, 'Mc_true': 0.513, 'a0_true': 0.968, 'e_true': 0.68, 'P_med': 3.0, 'a0_med': 1.006, 'Mc_med': 0.553, 'u': {'P_d': 0.38875, 'a0_mas': 0.37885416666666666, 'Mc': 0.361875}, 'acc': 0.091, 'tau': 169.4426773921794, 'sec': 28}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [186.97622074 194.55223791 195.68982694 195.83860303 188.7767287
+ 172.3715683  166.05708985 169.37939725]
+{'k': 21, 'P_true': 7.56, 'Mc_true': 0.446, 'a0_true': 1.614, 'e_true': 0.12, 'P_med': 6.88, 'a0_med': 1.468, 'Mc_med': 0.43, 'u': {'P_d': 0.7269791666666666, 'a0_mas': 0.6309375, 'Mc': 0.5629166666666666}, 'acc': 0.04, 'tau': 195.8386030294153, 'sec': 32}
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [147.88476602 129.35329186 150.11638834 139.72460074 188.85309047
+ 132.92136961 137.12633502 126.2968884 ]
+{'k': 22, 'P_true': 27.91, 'Mc_true': 1.223, 'a0_true': 0.348, 'e_true': 0.17, 'P_med': 26.09, 'a0_med': 0.372, 'Mc_med': 1.153, 'u': {'P_d': 0.5479166666666667, 'a0_mas': 0.48802083333333335, 'Mc': 0.5653125}, 'acc': 0.056, 'tau': 188.85309046641217, 'sec': 13}

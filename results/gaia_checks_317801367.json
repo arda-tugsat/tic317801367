@@ -1,0 +1,185 @@
+{
+ "dr3_star": {
+  "source_id": 2991678303464551808,
+  "ra": 89.19579037581262,
+  "dec": -17.248902635966477,
+  "parallax": 1.3414190288336914,
+  "parallax_error": 0.01945680007338524,
+  "pmra": 1.4886653366351728,
+  "pmra_error": 0.015348621644079685,
+  "pmdec": 6.070472639293663,
+  "pmdec_error": 0.019517268985509872,
+  "ruwe": 1.7576152086257935,
+  "astrometric_excess_noise": 0.13298600912094116,
+  "astrometric_excess_noise_sig": 22.13926887512207,
+  "astrometric_params_solved": 31,
+  "astrometric_matched_transits": 59,
+  "visibility_periods_used": 20,
+  "astrometric_n_good_obs_al": 511,
+  "astrometric_gof_al": 21.799713134765625,
+  "ipd_gof_harmonic_amplitude": 0.07245604693889618,
+  "ipd_frac_multi_peak": 0,
+  "ipd_frac_odd_win": 0,
+  "duplicated_source": true,
+  "scan_direction_strength_k1": 0.17835091054439545,
+  "scan_direction_strength_k2": 0.3084387183189392,
+  "scan_direction_mean_k1": 41.513916015625,
+  "scan_direction_mean_k2": 68.59004211425781,
+  "phot_g_mean_mag": 13.073502540588379,
+  "phot_bp_mean_mag": 13.338464736938477,
+  "phot_rp_mean_mag": 12.647509574890137,
+  "bp_rp": 0.6909551620483398,
+  "non_single_star": 0,
+  "ecl_lon": 88.98715562561281,
+  "ecl_lat": -40.68535608770582
+ },
+ "dr2_neighbourhood": [
+  {
+   "dr2_source_id": 2991678303464551808,
+   "angular_distance": 0.09016035497188568,
+   "magnitude_difference": -0.012472152709960938
+  }
+ ],
+ "dr2": {
+  "source_id": 2991678303464551808,
+  "parallax": 1.4306571368536,
+  "parallax_error": 0.0224013043341862,
+  "pmra": 2.20877510884302,
+  "pmra_error": 0.0315891746100093,
+  "pmdec": 6.41461312862764,
+  "pmdec_error": 0.0350596859506048,
+  "astrometric_excess_noise": 0.0,
+  "astrometric_excess_noise_sig": 0.0,
+  "astrometric_chi2_al": 411.6709899902344,
+  "astrometric_n_good_obs_al": 356,
+  "visibility_periods_used": 12,
+  "duplicated_source": true,
+  "phot_g_mean_mag": 13.086000442504883,
+  "ruwe": 1.0382978
+ },
+ "dr2_dr3_pm_test": {
+  "dpm_mas_yr": [
+   -0.7201097722078473,
+   -0.34414048933397723
+  ],
+  "dpm_total": 0.7981170092337758,
+  "tests": {
+   "dr2err_x1.0_plus_floor_0.0": {
+    "chi2": 493.9664940519619,
+    "p": 5.451784669561837e-108,
+    "gauss_sigma": 22.075368699760517
+   },
+   "dr2err_x1.5_plus_floor_0.05": {
+    "chi2": 125.08560488890896,
+    "p": 6.886618352430448e-28,
+    "gauss_sigma": 10.946761141956435
+   },
+   "dr2err_x2.0_plus_floor_0.1": {
+    "chi2": 44.19054241141522,
+    "p": 2.535978919987959e-10,
+    "gauss_sigma": 6.324777399634467
+   },
+   "dr2err_x3.0_plus_floor_0.1": {
+    "chi2": 32.50808975962332,
+    "p": 8.728869488350129e-08,
+    "gauss_sigma": 5.351374437319766
+   },
+   "dr2err_x3.0_plus_floor_0.2": {
+    "chi2": 12.838459437491473,
+    "p": 0.001629911241447577,
+    "gauss_sigma": 3.1505002375092093
+   }
+  },
+  "note": "DR2 = 22 months (2014.6-2016.4), DR3 = 34 months (2014.6-2017.4): different time averages of the photocentre motion"
+ },
+ "control": {
+  "selection": "VizieR I/355/gaiadr3, 4-deg cone; G 12.6-13.6; BP-RP 0.55-0.85; plx 0.9-2.0 mas; IPDfmp<=2; IPDgofha<0.1 (no resolved-double signature); target included (positive control)",
+  "N_total": 2063,
+  "N_dup": 265,
+  "dup_true": {
+   "ruwe>=1.758&sepsi>=22": {
+    "n": 265,
+    "k": 24,
+    "frac": 0.09056603773584905,
+    "lo": 0.07444152415410085,
+    "hi": 0.10976900216168861
+   },
+   "ruwe>=1.4": {
+    "n": 265,
+    "k": 32,
+    "frac": 0.12075471698113208,
+    "lo": 0.10215098803099576,
+    "hi": 0.14220991422464335
+   },
+   "median_ruwe": 1.021
+  },
+  "dup_false": {
+   "ruwe>=1.758&sepsi>=22": {
+    "n": 1798,
+    "k": 131,
+    "frac": 0.0728587319243604,
+    "lo": 0.06696385666989298,
+    "hi": 0.07922847240181354
+   },
+   "ruwe>=1.4": {
+    "n": 1798,
+    "k": 197,
+    "frac": 0.10956618464961068,
+    "lo": 0.102415850597658,
+    "hi": 0.11715057519444873
+   },
+   "median_ruwe": 1.0154999999999998
+  },
+  "nss_among_hi": {
+   "dup_true": {
+    "n": 24,
+    "k": 3,
+    "frac": 0.125,
+    "lo": 0.0721767001687473,
+    "hi": 0.20782329983125267
+   },
+   "dup_false": {
+    "n": 131,
+    "k": 30,
+    "frac": 0.22900763358778625,
+    "lo": 0.19442982363209416,
+    "hi": 0.267691388489118
+   }
+  },
+  "artefact_fraction_upper": 0.19551816833518715
+ },
+ "dpm_control": {
+  "N_matched": 2032,
+  "threshold_mas_yr": 0.7981170092337758,
+  "ruwe<1.2 & dup=F": {
+   "n": 1532,
+   "k": 0,
+   "frac": 0.0
+  },
+  "ruwe<1.2 & dup=T": {
+   "n": 215,
+   "k": 0,
+   "frac": 0.0
+  },
+  "1.2<=ruwe<1.758": {
+   "n": 133,
+   "k": 5,
+   "frac": 0.03759398496240601
+  },
+  "high & dup=F": {
+   "n": 129,
+   "k": 45,
+   "frac": 0.3488372093023256
+  },
+  "high & dup=T": {
+   "n": 23,
+   "k": 6,
+   "frac": 0.2608695652173913
+  },
+  "median_dpm": {
+   "ruwe<1.2": 0.07647957631401857,
+   "high": 0.5986786344186131
+  },
+  "target_rank_among_high": 0.6644736842105263
+ }
+}

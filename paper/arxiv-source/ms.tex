@@ -1,0 +1,2629 @@
+\documentclass[twocolumn,twocolappendix]{aastex631}
+\renewcommand{\today}{December 8, 2026}
+\usepackage{amsmath}
+\usepackage{array}
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\tess}{\textit{TESS}}
+\newcommand{\gaia}{\textit{Gaia}}
+\newcommand{\rjup}{R_{\rm J}}
+\newcommand{\mjup}{M_{\rm J}}
+\newcommand{\rearth}{R_\oplus}
+\newcommand{\rsun}{R_\odot}
+\newcommand{\msun}{M_\odot}
+\newcommand{\target}{TIC~317801367}
+\newcommand{\mdwarf}{TIC~317801371}
+\newcommand{\kms}{km\,s$^{-1}$}
+\newcommand{\dmu}{\Delta\mu}
+\newcommand{\nPval}{11.6245058}
+\newcommand{\nPerr}{0.0000114}
+\newcommand{\nTzero}{2458475.81296}
+\newcommand{\nTzeroerr}{0.00233}
+\newcommand{\ninflation}{1.74}
+\newcommand{\nrmsoc}{5.5}
+\newcommand{\nchisqeph}{48.3}
+\newcommand{\nPfourteen}{11.6245047}
+\newcommand{\nPfourteenerr}{0.0000127}
+\newcommand{\nblindres}{$+0.9$, $+1.6$, $-9.9$, $+6.0$}
+\newcommand{\nblindzmax}{1.2}
+\newcommand{\nttvdchi}{6.9}
+\newcommand{\nttvper}{7.7}
+\newcommand{\nttvamp}{6.5}
+\newcommand{\nttvfap}{0.41}
+\newcommand{\nttvul}{6}
+\newcommand{\nttvulmax}{17}
+\newcommand{\nnctl}{2\,031}
+\newcommand{\ninjbig}{135/135}
+\newcommand{\ninjmid}{56/65}
+\newcommand{\ninjsmall}{0/51}
+\newcommand{\ninjocc}{1000}
+\newcommand{\nrecnom}{0.96}
+\newcommand{\noccvlms}{248}
+\newcommand{\nntric}{48}
+\newcommand{\nMvlms}{0.112}
+\newcommand{\ncloneTr}{0.90}
+\newcommand{\ninjshort}{133/134}
+\newcommand{\ninjshortlo}{0.96}
+\newcommand{\ninjshortloOld}{0.97}
+\newcommand{\nninjphase}{4}
+\newcommand{\noccbase}{$-28$}
+\newcommand{\nreclong}{0.91}
+\newcommand{\nrecnomhi}{0.97}
+\newcommand{\nrecnomlo}{0.95}
+\newcommand{\nrecshort}{0.65}
+\newcommand{\nnclean}{1\,747}
+\newcommand{\ncleanmax}{0.49}
+\newcommand{\nMonelcs}{1.08}
+\newcommand{\nMonelcslo}{0.99}
+\newcommand{\nMonelcshi}{1.21}
+\newcommand{\nMtwolc}{0.20}
+\newcommand{\nOldPreal}{0.65}
+\newcommand{\nOldPrealLo}{0.24}
+\newcommand{\nOldPrealHi}{1}
+\newcommand{\nOldMc}{0.38}
+\newcommand{\nOldMcUp}{0.32}
+\newcommand{\nOldMcLo}{0.15}
+\newcommand{\nOldPc}{6.3}
+\newcommand{\nOldPcUp}{5.0}
+\newcommand{\nOldPcLo}{2.1}
+\newcommand{\nOldPcLowNF}{2}
+\newcommand{\nOldPcHighNF}{28}
+\newcommand{\nOldAc}{4.1}
+\newcommand{\nOldPonF}{0.97}
+\newcommand{\nOldPGP}{0.17}
+\newcommand{\nOldPBD}{0.14}
+\newcommand{\nOldPVLMS}{0.65}
+\newcommand{\nOldPSEB}{0.03}
+\newcommand{\nOldFPP}{0.03}
+\newcommand{\nOldPGPlo}{0.04}
+\newcommand{\nOldPGPhi}{0.50}
+\newcommand{\nOldPrealPct}{65\%}
+\newcommand{\nOldPrealLoPct}{24\%}
+\newcommand{\nOldPGPloPct}{4\%}
+\newcommand{\nOldPGPhiPct}{50\%}
+\newcommand{\nOldMcLoAbs}{0.23}
+\newcommand{\nOldMcHiAbs}{0.70}
+\newcommand{\nOldPcLoAbs}{4.2}
+\newcommand{\nOldPcHiAbs}{11.3}
+\newcommand{\nKrr}{0.1074^{+0.0029}_{-0.0031}}
+\newcommand{\nKrrMed}{0.1074}
+\newcommand{\nBimp}{0.772^{+0.044}_{-0.080}}
+\newcommand{\nRhoTr}{0.94^{+0.42}_{-0.22}}
+\newcommand{\nDepth}{11\,530^{+620}_{-650}}
+\newcommand{\nDepthPct}{1.15}
+\newcommand{\nTdur}{3.74^{+0.14}_{-0.16}}
+\newcommand{\nTdurMed}{3.74}
+\newcommand{\nAR}{18.9^{+2.5}_{-1.6}}
+\newcommand{\nInc}{87.65^{+0.49}_{-0.36}}
+\newcommand{\nIncMed}{87.65}
+\newcommand{\nIncAlt}{92.35}
+\newcommand{\nNtransits}{18}
+\newcommand{\nSpanYr}{7.9}
+\newcommand{\nGmag}{13.09}
+\newcommand{\nBPRP}{0.70}
+\newcommand{\nGrvs}{12.49}
+\newcommand{\nPlxCat}{1.2842}
+\newcommand{\nPlxCatErr}{0.0105}
+\newcommand{\nPlxOrb}{1.2844}
+\newcommand{\nPlxOrbErr}{0.0081}
+\newcommand{\nPlxBias}{\ensuremath{-}0.0651}
+\newcommand{\nPlxCorr}{1.3495}
+\newcommand{\nPlxSingle}{1.3141}
+\newcommand{\nPlxSingleErr}{0.0153}
+\newcommand{\nPlxDRthree}{1.3414}
+\newcommand{\nPlxDRthreeErr}{0.0195}
+\newcommand{\nDist}{741}
+\newcommand{\nDistErr}{4}
+\newcommand{\nDistRaw}{779}
+\newcommand{\nDistRawErr}{5}
+\newcommand{\nDistLy}{2\,420}
+\newcommand{\nRstar}{1.35}
+\newcommand{\nRstarErr}{0.07}
+\newcommand{\nRstarRaw}{1.42}
+\newcommand{\nMstar}{1.25}
+\newcommand{\nMstarErr}{0.08}
+\newcommand{\nRhoStar}{0.71}
+\newcommand{\nRhoStarLo}{0.61}
+\newcommand{\nRhoStarHi}{0.84}
+\newcommand{\nRhoStarRaw}{0.61}
+\newcommand{\nLstar}{3.0}
+\newcommand{\nLstarErr}{0.3}
+\newcommand{\nLoggStar}{4.27}
+\newcommand{\nRshiftTeff}{4\%}
+\newcommand{\nLstarAtTad}{2.8}
+\newcommand{\nRshiftExt}{2\%}
+\newcommand{\nColAtTspec}{0.63}
+\newcommand{\nExtFromTeff}{0.13}
+\newcommand{\nExtFromTeffLo}{0.00}
+\newcommand{\nExtFromTeffHi}{0.22}
+\newcommand{\nTeffPhot}{6535}
+\newcommand{\nTeffSpec}{6417}
+\newcommand{\nTeffSpecLo}{6170}
+\newcommand{\nTeffSpecHi}{6567}
+\newcommand{\nTeffAnn}{6204}
+\newcommand{\nTeffFlame}{6412}
+\newcommand{\nTeffFlameLo}{6112}
+\newcommand{\nTeffFlameHi}{6709}
+\newcommand{\nTeffFlameSpec}{5889}
+\newcommand{\nTeffAdopt}{6\,400}
+\newcommand{\nLoggPhot}{4.22}
+\newcommand{\nLoggSpec}{4.22}
+\newcommand{\nMHphot}{\ensuremath{-}0.13}
+\newcommand{\nMHspec}{\ensuremath{-}0.20}
+\newcommand{\nMHspecLo}{\ensuremath{-}0.34}
+\newcommand{\nMHspecHi}{\ensuremath{-}0.07}
+\newcommand{\nMHann}{\ensuremath{-}0.44}
+\newcommand{\nAG}{0.24}
+\newcommand{\nEBPRP}{0.12}
+\newcommand{\nDistPhot}{769}
+\newcommand{\nRphot}{1.40}
+\newcommand{\nMphot}{1.21}
+\newcommand{\nRflame}{1.39}
+\newcommand{\nRflameLo}{1.26}
+\newcommand{\nRflameHi}{1.52}
+\newcommand{\nMflame}{1.22}
+\newcommand{\nMflameLo}{1.13}
+\newcommand{\nMflameHi}{1.30}
+\newcommand{\nMflameSpec}{1.04}
+\newcommand{\nAgeFlameSpec}{8.4}
+\newcommand{\nAgeFlame}{2.9}
+\newcommand{\nAgeFlameLo}{1.5}
+\newcommand{\nAgeFlameHi}{5.0}
+\newcommand{\nAgePhot}{2.7}
+\newcommand{\nLflame}{3.2}
+\newcommand{\nLflameLo}{2.5}
+\newcommand{\nLflameHi}{3.9}
+\newcommand{\nRVcat}{53.4}
+\newcommand{\nRVcatErr}{1.0}
+\newcommand{\nRVdrthree}{55.6}
+\newcommand{\nRVdrthreeErr}{2.1}
+\newcommand{\nRuwe}{1.74}
+\newcommand{\nAen}{0.17}
+\newcommand{\nRuweDRthree}{1.76}
+\newcommand{\nPmra}{\ensuremath{+}1.475}
+\newcommand{\nPmdec}{\ensuremath{+}6.128}
+\newcommand{\nUlsr}{\ensuremath{-}40}
+\newcommand{\nVlsr}{\ensuremath{-}11}
+\newcommand{\nWlsr}{\ensuremath{+}2}
+\newcommand{\nVtot}{42}
+\newcommand{\nZpc}{249}
+\newcommand{\nVtan}{22}
+\newcommand{\nTemplVsini}{13}
+\newcommand{\nVarClass}{solarlike}
+\newcommand{\nVarScore}{0.90}
+\newcommand{\nNbDist}{0.18}
+\newcommand{\nNbDG}{0.015}
+\newcommand{\nNccd}{1\,095}
+\newcommand{\nNastTr}{125}
+\newcommand{\nNrv}{69}
+\newcommand{\nNrvGood}{64}
+\newcommand{\nRVmedErr}{7.1}
+\newcommand{\nRVspanYr}{5.3}
+\newcommand{\nNphotG}{129}
+\newcommand{\nNctlAst}{600}
+\newcommand{\nNctlRV}{120}
+\newcommand{\nNspec}{69}
+\newcommand{\nSpecSNR}{2.8}
+\newcommand{\nSpecStackSNR}{24}
+\newcommand{\nAstSpanYr}{5.2}
+\newcommand{\nHashPre}{e6874813fa6a061b}
+\newcommand{\nHashMan}{de747bd8f38a9098}
+\newcommand{\nHashRun}{31e3d745c0f2d23f}
+\newcommand{\nHashPreA}{e6874813fa6a061b1d90c8f8ca49c0b1}
+\newcommand{\nHashPreB}{e11737ced0c6296a0c58e733eec03dc9}
+\newcommand{\nHashManA}{de747bd8f38a90983714ca34f8254287}
+\newcommand{\nHashManB}{bc8b97fe93120eb0c04ff55ac57bfaeb}
+\newcommand{\nHashRunA}{31e3d745c0f2d23f82fe7987a85d21bb}
+\newcommand{\nHashRunB}{0a70325a21d54b95d3373454fd1548d7}
+\newcommand{\nHashDlAA}{78986b8c1fc0f8dc0f2064df25c96312}
+\newcommand{\nHashDlAB}{fd614389404433c58e890fd3a8d12270}
+\newcommand{\nHashDlBA}{883eb621f945b8be19cde240b870c7b7}
+\newcommand{\nHashDlBB}{c6ea7e6d2c14dbd30862ff2011935977}
+\newcommand{\nHashDlCA}{6abca3c5cc5d757abc537cb2d8ee6202}
+\newcommand{\nHashDlCB}{8a0020bdb00f64e42867bc8e2ef6b515}
+\newcommand{\nHashDlDA}{7bdbc5ae84438338937c4f0142f6ddce}
+\newcommand{\nHashDlDB}{438ff4448056dc4b9737b1638c18b2e4}
+\newcommand{\nPriReal}{65\%}
+\newcommand{\nPriGP}{17.3\%}
+\newcommand{\nPriBD}{14.3\%}
+\newcommand{\nPriStar}{65.5\%}
+\newcommand{\nPriSEB}{2.9\%}
+\newcommand{\nPriOddsPair}{0.044}
+\newcommand{\nPriTriple}{48\%}
+\newcommand{\nPriOnF}{97.1\%}
+\newcommand{\nPdetArt}{5\%}
+\newcommand{\nPdetReal}{99.0\%}
+\newcommand{\nPreDetect}{0.66}
+\newcommand{\nPreNrv}{74}
+\newcommand{\nPreNrvErr}{10}
+\newcommand{\nPreRVerr}{12.6}
+\newcommand{\nPreK}{8.4}
+\newcommand{\nPreKerr}{2.2}
+\newcommand{\nPreLnLR}{3}
+\newcommand{\nPreRVstar}{0.60}
+\newcommand{\nPreFlat}{12.6}
+\newcommand{\nPreFlatMax}{14}
+\newcommand{\nPreEgLo}{4}
+\newcommand{\nPreEgHi}{9}
+\newcommand{\nPreWobble}{12.0}
+\newcommand{\nPreMratio}{3.4}
+\newcommand{\nPrePreal}{0.98}
+\newcommand{\nPrePstar}{0.98}
+\newcommand{\nPrePtriple}{0.96}
+\newcommand{\nPreUWE}{3.4}
+\newcommand{\nPreUWElo}{1.6}
+\newcommand{\nPreUWEhi}{6.8}
+\newcommand{\nPreDBIC}{1\,700}
+\newcommand{\nPreCtlFrac}{5\%}
+\newcommand{\nPreKsdTol}{0.2}
+\newcommand{\nAddDBIC}{655}
+\newcommand{\nAddDBIClo}{304}
+\newcommand{\nAddDBIChi}{763}
+\newcommand{\nAddDBICpess}{365}
+\newcommand{\nAddDBICpessLo}{48}
+\newcommand{\nAddDBICpessHi}{494}
+\newcommand{\nDBICkep}{344.7}
+\newcommand{\nDBICjerk}{348}
+\newcommand{\nDBICscan}{362}
+\newcommand{\nUWE}{2.09}
+\newcommand{\nCtlMax}{290.7}
+\newcommand{\nCtlPnn}{235.5}
+\newcommand{\nCtlNgt}{38}
+\newcommand{\nCtlFracGt}{6.3\%}
+\newcommand{\nCtlMedian}{\ensuremath{-}14.8}
+\newcommand{\nFapKep}{0.0017}
+\newcommand{\nFapKepPct}{0.17\%}
+\newcommand{\nCtlPolishN}{4}
+\newcommand{\nCtlPolishMax}{11}
+\newcommand{\nCtlPassPlo}{42}
+\newcommand{\nCtlPassPhi}{3\,050}
+\newcommand{\nCtlPassNshort}{6}
+\newcommand{\nCtlPassNshortw}{six}
+\newcommand{\nCtlPassNshortW}{Six}
+\newcommand{\nCtlPassCubic}{32}
+\newcommand{\nCtlFailScan}{24}
+\newcommand{\nCtlPassAll}{10}
+\newcommand{\nCtlPassAllFrac}{1.7\%}
+\newcommand{\nCtlPassAllMax}{236}
+\newcommand{\nCtlUWEmax}{1.56}
+\newcommand{\nPoutInt}{790}
+\newcommand{\nPout}{790.4}
+\newcommand{\nPoutErr}{3.8}
+\newcommand{\nPoutYr}{2.16}
+\newcommand{\nAphot}{0.432}
+\newcommand{\nAphotErr}{0.010}
+\newcommand{\nEout}{0.055}
+\newcommand{\nEoutErr}{0.042}
+\newcommand{\nOmOut}{54.0}
+\newcommand{\nWout}{332}
+\newcommand{\nIout}{73.5}
+\newcommand{\nIoutErr}{1.3}
+\newcommand{\nIoutLo}{71.1}
+\newcommand{\nIoutHi}{76.4}
+\newcommand{\nDlnZ}{150}
+\newcommand{\nReplayUWEtwo}{1.12}
+\newcommand{\nReplayUWEthree}{1.98}
+\newcommand{\nReplayNtwo}{37}
+\newcommand{\nReplayNthree}{56}
+\newcommand{\nReplayDmu}{0.74}
+\newcommand{\nCatDmu}{0.80}
+\newcommand{\nReplayAngle}{6}
+\newcommand{\nReplayCtlUWE}{1.03}
+\newcommand{\nReplayCtlDmu}{0.032}
+\newcommand{\nKpre}{9.39}
+\newcommand{\nKpreErr}{1.36}
+\newcommand{\nKpreDchi}{47.9}
+\newcommand{\nKpreDof}{60}
+\newcommand{\nLnLR}{23.7}
+\newcommand{\nKprePhase}{\ensuremath{-}8.1}
+\newcommand{\nCtlJit}{2.85}
+\newcommand{\nTgtJit}{2.97}
+\newcommand{\nKpreZ}{6.9}
+\newcommand{\nKtj}{9.39}
+\newcommand{\nKtjErr}{1.37}
+\newcommand{\nKrob}{9.15}
+\newcommand{\nKrobErr}{1.83}
+\newcommand{\nPgBest}{11.617}
+\newcommand{\nPgDchi}{53.4}
+\newcommand{\nPgAtP}{46.9}
+\newcommand{\nPgAtTwoP}{13.3}
+\newcommand{\nCtlKsd}{1.58}
+\newcommand{\nMbPre}{0.126}
+\newcommand{\nNflagRV}{2}
+\newcommand{\nGTG}{\ensuremath{+}13.3}
+\newcommand{\nGTGz}{9.7}
+\newcommand{\nGTGlate}{\ensuremath{-}0.8}
+\newcommand{\nGTBP}{\ensuremath{+}10.9}
+\newcommand{\nGTBPz}{3.5}
+\newcommand{\nGTBPlate}{\ensuremath{+}1.3}
+\newcommand{\nGTRP}{\ensuremath{+}12.0}
+\newcommand{\nGTRPz}{5.2}
+\newcommand{\nGTRPlate}{\ensuremath{+}1.4}
+\newcommand{\nGTGdmag}{13.3}
+\newcommand{\nGTsd}{1.4}
+\newcommand{\nGTdt}{0.12}
+\newcommand{\nGTdtLate}{1.66}
+\newcommand{\nGTexp}{12.6}
+\newcommand{\nGTegressNoChange}{\ensuremath{+}4.2}
+\newcommand{\nGTegressTrend}{\ensuremath{+}1.2}
+\newcommand{\nGTltRel}{5.7}
+\newcommand{\nGTltRelMean}{2.3}
+\newcommand{\nGTegressZ}{1.8}
+\newcommand{\nGTegressZtyp}{3.5}
+\newcommand{\nGTegressTrendVtwoLo}{\ensuremath{+}0.1}
+\newcommand{\nGTegressTrendVtwoHi}{\ensuremath{+}0.7}
+\newcommand{\nGTlateErrCat}{2.3}
+\newcommand{\nGTlateErrOwn}{2.6}
+\newcommand{\nGTlateErrRank}{97\%}
+\newcommand{\nGTmedErr}{0.7}
+\newcommand{\nGTfloor}{1.1}
+\newcommand{\nGTccdN}{8}
+\newcommand{\nGTccdNw}{eight}
+\newcommand{\nGTccdNW}{Eight}
+\newcommand{\nGTccdRestw}{seven}
+\newcommand{\nGTccdRestW}{Seven}
+\newcommand{\nGTccdDev}{17}
+\newcommand{\nGTccdSeven}{\ensuremath{+}1.4}
+\newcommand{\nGTccdSevenErr}{0.9}
+\newcommand{\nGTccdScat}{6.5}
+\newcommand{\nGTccdScatMed}{1.9}
+\newcommand{\nGTccdScatRank}{97\%}
+\newcommand{\nGTmidErrCat}{0.5}
+\newcommand{\nGTmidCcdScat}{1.2}
+\newcommand{\nGTegressNoChangeVtwoLo}{\ensuremath{+}3.1}
+\newcommand{\nGTegressNoChangeVtwoHi}{\ensuremath{+}3.3}
+\newcommand{\nGTegressTrendLo}{\ensuremath{+}0.6}
+\newcommand{\nGTegressTrendHi}{\ensuremath{+}1.2}
+\newcommand{\nGTegressNoChangeLo}{\ensuremath{+}3.9}
+\newcommand{\nGTegressNoChangeHi}{\ensuremath{+}4.2}
+\newcommand{\nPostReal}{98.2\%}
+\newcommand{\nPostRealLo}{93.2\%}
+\newcommand{\nPostRealHi}{99.6\%}
+\newcommand{\nPostStar}{99.95\%}
+\newcommand{\nPostBD}{0.05\%}
+\newcommand{\nPostGP}{\ensuremath{6\times10^{-11}}}
+\newcommand{\nPostTriple}{98.2\%}
+\newcommand{\nPostAstOnlyReal}{97.3\%}
+\newcommand{\nPostRVonlyStar}{99.95\%}
+\newcommand{\nWobble}{18}
+\newcommand{\nWobbleErr}{16}
+\newcommand{\nWobbleExp}{12}
+\newcommand{\nShat}{\ensuremath{+}0.22}
+\newcommand{\nShatErr}{1.16}
+\newcommand{\nMratio}{4.7}
+\newcommand{\nGsbP}{11.6136}
+\newcommand{\nGsbPerr}{0.0055}
+\newcommand{\nGsbK}{10.1}
+\newcommand{\nGsbKerr}{1.6}
+\newcommand{\nGsbE}{0.14}
+\newcommand{\nGsbEerr}{0.16}
+\newcommand{\nGsbSig}{6.5}
+\newcommand{\nGsbN}{62}
+\newcommand{\nGsbGamma}{52.3}
+\newcommand{\nGsbGammaErr}{1.1}
+\newcommand{\nGsbDP}{2.0}
+\newcommand{\nGorbP}{791.0}
+\newcommand{\nGorbPerr}{4.0}
+\newcommand{\nGorbA}{0.433}
+\newcommand{\nGorbAerr}{0.010}
+\newcommand{\nGorbE}{0.064}
+\newcommand{\nGorbEerr}{0.042}
+\newcommand{\nGorbI}{73.9}
+\newcommand{\nGorbIerr}{1.3}
+\newcommand{\nGorbSig}{43}
+\newcommand{\nGorbOm}{53.5}
+\newcommand{\nGorbOmErr}{1.3}
+\newcommand{\nGorbGof}{2.3}
+\newcommand{\nGorbNal}{1\,045}
+\newcommand{\nGmOne}{1.35}
+\newcommand{\nGmOneLo}{1.25}
+\newcommand{\nGmOneHi}{1.44}
+\newcommand{\nGmTwoLo}{0.251}
+\newcommand{\nGmTwoHi}{0.277}
+\newcommand{\nGmSBone}{1.22}
+\newcommand{\nGmSBtwoLo}{0.107}
+\newcommand{\nGrtbP}{783.7}
+\newcommand{\nGrtbPerr}{3.1}
+\newcommand{\nGrtbK}{6.5}
+\newcommand{\nGrtbKerr}{2.6}
+\newcommand{\nGrtbE}{0.22}
+\newcommand{\nGrtbEerr}{0.03}
+\newcommand{\nGrtbI}{74.7}
+\newcommand{\nGrtbIerr}{1.1}
+\newcommand{\nGrtbGamma}{52.6}
+\newcommand{\nGrtbGammaErr}{2.6}
+\newcommand{\nGrtbNdebl}{6}
+\newcommand{\nKouterShift}{0.3}
+\newcommand{\nSpecInjK}{8.2}
+\newcommand{\nKjoint}{8.16}
+\newcommand{\nKjointErr}{1.38}
+\newcommand{\nSfree}{\ensuremath{-}0.69}
+\newcommand{\nSfreeErr}{0.35}
+\newcommand{\nGamma}{52.2}
+\newcommand{\nGammaErr}{0.9}
+\newcommand{\nJitJoint}{2.7}
+\newcommand{\nKoutMeas}{3.1}
+\newcommand{\nKoutMeasErr}{1.5}
+\newcommand{\nDBICb}{22.9}
+\newcommand{\nSfreeAbs}{0.73}
+\newcommand{\nSfreeAbsErr}{0.36}
+\newcommand{\nKownOrbit}{7.89}
+\newcommand{\nPhaseOff}{\ensuremath{-}7}
+\newcommand{\nPhaseOffErr}{9}
+\newcommand{\nHtwo}{1.2}
+\newcommand{\nHtwoErr}{1.3}
+\newcommand{\nPgExp}{11.616}
+\newcommand{\nPgExpLo}{11.611}
+\newcommand{\nPgExpHi}{11.621}
+\newcommand{\nMassFn}{6.5}
+\newcommand{\nNdraftRev}{eleven}
+\newcommand{\nNdraftRounds}{five}
+\newcommand{\nKadoptZ}{5.9}
+\newcommand{\nKplanetSig}{5.2}
+\newcommand{\nKref}{8.6}
+\newcommand{\nKrefHBL}{5.8}
+\newcommand{\nKrefThirteen}{1.00}
+\newcommand{\nKrefFrozen}{8.4}
+\newcommand{\nMstarFrozen}{1.29}
+\newcommand{\nKjackLo}{7.3}
+\newcommand{\nKjackHi}{8.6}
+\newcommand{\nKhalfA}{8.4}
+\newcommand{\nKhalfAerr}{1.9}
+\newcommand{\nKhalfB}{7.7}
+\newcommand{\nKhalfBerr}{2.0}
+\newcommand{\nKtee}{8.0}
+\newcommand{\nKteeErr}{1.8}
+\newcommand{\nKwrongN}{2\,000}
+\newcommand{\nKwrongSD}{2.2}
+\newcommand{\nKwrongSDz}{1.6}
+\newcommand{\nKwrongMax}{7.7}
+\newcommand{\nKwrongMaxP}{8.2}
+\newcommand{\nKwrongSDres}{1.3}
+\newcommand{\nKwrongSDresZ}{1.0}
+\newcommand{\nKwrongMaxRes}{4.3}
+\newcommand{\nPermN}{200\,000}
+\newcommand{\nPermGE}{0}
+\newcommand{\nPermP}{\ensuremath{5\times10^{-6}}}
+\newcommand{\nPermMax}{7.3}
+\newcommand{\nKbiasInj}{1.0}
+\newcommand{\nKnoOuter}{9.0}
+\newcommand{\nKnoOuterData}{8.95}
+\newcommand{\nTrialMin}{\ensuremath{-}5.7}
+\newcommand{\nTrialMinP}{95}
+\newcommand{\nTrialMaxSigned}{\ensuremath{+}4.4}
+\newcommand{\nTrialAbsRes}{3.0}
+\newcommand{\nTrialN}{200}
+\newcommand{\nTrialSD}{2.0}
+\newcommand{\nTrialMax}{4.4}
+\newcommand{\nTrialSDres}{1.2}
+\newcommand{\nTrialMaxRes}{3.0}
+\newcommand{\nRVCnSigned}{0}
+\newcommand{\nRVCfapSigned}{0.83\%}
+\newcommand{\nRVCnRule}{3}
+\newcommand{\nRVCnRulew}{three}
+\newcommand{\nRVCnRuleW}{Three}
+\newcommand{\nRVCruleFrac}{2.5\%}
+\newcommand{\nRVClnLRmax}{10.6}
+\newcommand{\nRVCbigK}{\ensuremath{-}11.8}
+\newcommand{\nRVCbigZ}{\ensuremath{-}11.8}
+\newcommand{\nRVCbigJit}{20}
+\newcommand{\nGaussTail}{\ensuremath{2\times10^{-12}}}
+\newcommand{\nKfixPipe}{7.86}
+\newcommand{\nKfixPipeErr}{1.32}
+\newcommand{\nMbPipe}{0.102}
+\newcommand{\nMbPipeErr}{0.019}
+\newcommand{\nMbPipeUp}{0.019}
+\newcommand{\nMbPipeDn}{0.018}
+\newcommand{\nMbPipeMJ}{107}
+\newcommand{\nPhblPipe}{6.8\%}
+\newcommand{\nBICfixPipe}{346.3}
+\newcommand{\nBICfreePipe}{349.9}
+\newcommand{\nBICquadPipe}{355.8}
+\newcommand{\nNodePipe}{21.9}
+\newcommand{\nNPipe}{64}
+\newcommand{\nKfixCaT}{8.57}
+\newcommand{\nKfixCaTErr}{1.45}
+\newcommand{\nMbCaT}{0.112}
+\newcommand{\nMbCaTErr}{0.020}
+\newcommand{\nMbCaTMJ}{117}
+\newcommand{\nPhblCaT}{3.2\%}
+\newcommand{\nBICfixCaT}{376.6}
+\newcommand{\nBICfreeCaT}{380.5}
+\newcommand{\nBICquadCaT}{387.4}
+\newcommand{\nNodeCaT}{19.2}
+\newcommand{\nNCaT}{69}
+\newcommand{\nKfixLoo}{8.32}
+\newcommand{\nKfixLooErr}{1.60}
+\newcommand{\nMbLoo}{0.108}
+\newcommand{\nMbLooErr}{0.022}
+\newcommand{\nMbLooMJ}{114}
+\newcommand{\nPhblLoo}{6.4\%}
+\newcommand{\nBICfixLoo}{401.0}
+\newcommand{\nBICfreeLoo}{405.0}
+\newcommand{\nBICquadLoo}{411.7}
+\newcommand{\nNodeLoo}{16.6}
+\newcommand{\nNLoo}{69}
+\newcommand{\nMbPreMC}{0.123}
+\newcommand{\nMbPreMCErr}{0.020}
+\newcommand{\nPhblPre}{0.5\%}
+\newcommand{\nKoutPred}{4.2}
+\newcommand{\nKoutPredRaw}{4.3}
+\newcommand{\nKfixPipeRaw}{7.80}
+\newcommand{\nKA}{8.5}
+\newcommand{\nKAerr}{1.6}
+\newcommand{\nKB}{8.9}
+\newcommand{\nKBerr}{1.5}
+\newcommand{\nStackDv}{11.6}
+\newcommand{\nStackDvErr}{2.5}
+\newcommand{\nStackExp}{11.5}
+\newcommand{\nStackZ}{4.6}
+\newcommand{\nStackNull}{400}
+\newcommand{\nSpecPermN}{100\,000}
+\newcommand{\nSpecCorr}{0.93}
+\newcommand{\nSpecInjN}{10}
+\newcommand{\nSpecInjRecA}{7.6}
+\newcommand{\nSpecInjSDA}{1.2}
+\newcommand{\nSpecInjNullA}{\ensuremath{-}0.5}
+\newcommand{\nSpecInjNullSDA}{2.5}
+\newcommand{\nSpecInjRec}{8.5}
+\newcommand{\nSpecInjSD}{1.4}
+\newcommand{\nSpecInjNull}{0.1}
+\newcommand{\nSpecInjNullSD}{1.2}
+\newcommand{\nRVCsdFrozen}{1.58}
+\newcommand{\nRVCsdOwn}{0.97}
+\newcommand{\nRVCmaxOwn}{3.5}
+\newcommand{\nRVCnHigh}{37}
+\newcommand{\nRVCsdQuiet}{0.84}
+\newcommand{\nRVCsdSim}{0.83}
+\newcommand{\nRVCnSim}{33}
+\newcommand{\nRVCnGE}{1}
+\newcommand{\nRVCnGEw}{one}
+\newcommand{\nRVCnGEW}{One}
+\newcommand{\nRVCnGEplus}{2}
+\newcommand{\nNctlRVplus}{121}
+\newcommand{\nRVCfap}{1.7\%}
+\newcommand{\nRVCtargetZ}{6.9}
+\newcommand{\nRVCjitMax}{50}
+\newcommand{\nRVCnKge}{6}
+\newcommand{\nRb}{0.145}
+\newcommand{\nRbErr}{0.008}
+\newcommand{\nRbJ}{1.41}
+\newcommand{\nRbJErr}{0.08}
+\newcommand{\nRbRaw}{0.152}
+\newcommand{\nRbJRaw}{1.48}
+\newcommand{\nAin}{0.111}
+\newcommand{\nAinErr}{0.002}
+\newcommand{\nARkep}{17.7}
+\newcommand{\nARkepErr}{1.0}
+\newcommand{\nMbRadNoInfl}{0.120}
+\newcommand{\nMbRad}{0.115}
+\newcommand{\nMbRadLo}{0.106}
+\newcommand{\nMbRadHi}{0.126}
+\newcommand{\nMbComb}{0.112}
+\newcommand{\nMbCombLo}{0.104}
+\newcommand{\nMbCombHi}{0.121}
+\newcommand{\nMbCombErr}{0.009}
+\newcommand{\nMbCombMJ}{118}
+\newcommand{\nPriStarR}{54\%}
+\newcommand{\nPriGPR}{21\%}
+\newcommand{\nPriBDR}{25\%}
+\newcommand{\nAgeStarUnifSys}{98.7\%}
+\newcommand{\nAgeStarLogSys}{95.1\%}
+\newcommand{\nAgeStarFlameSys}{99.1\%}
+\newcommand{\nAgeSysDelta}{0.5}
+\newcommand{\nAgeStarUnifOld}{99.4\%}
+\newcommand{\nAgeStarLogOld}{97.8\%}
+\newcommand{\nMbMedLo}{0.112}
+\newcommand{\nMbMedHi}{0.122}
+\newcommand{\nNcomb}{36}
+\newcommand{\nClsKonlyBD}{2.7\%}
+\newcommand{\nClsKonlyStar}{97.3\%}
+\newcommand{\nClsKonlyGP}{\ensuremath{1\times10^{-7}}}
+\newcommand{\nClsKonlyBDlo}{0.2\%}
+\newcommand{\nClsKonlyBDhi}{7.6\%}
+\newcommand{\nClsKonlyBDOld}{1.3\%}
+\newcommand{\nAgeStarFlame}{99.3\%}
+\newcommand{\nAgeGPFlame}{0.69\%}
+\newcommand{\nAgeBDFlame}{$<$0.01\%}
+\newcommand{\nAgeStarAdFlame}{$>$99.99\%}
+\newcommand{\nAgeGPAdFlame}{\ensuremath{<10^{-6}}}
+\newcommand{\nAgeBDAdFlame}{\ensuremath{8\times10^{-6}}}
+\newcommand{\nAgeYoungPriFlame}{0.05\%}
+\newcommand{\nAgeStarUnif}{99.0\%}
+\newcommand{\nAgeGPUnif}{0.69\%}
+\newcommand{\nAgeBDUnif}{0.30\%}
+\newcommand{\nAgeStarAdUnif}{99.88\%}
+\newcommand{\nAgeGPAdUnif}{\ensuremath{<10^{-6}}}
+\newcommand{\nAgeBDAdUnif}{0.12\%}
+\newcommand{\nAgeYoungPriUnif}{4.2\%}
+\newcommand{\nAgeStarLog}{95.6\%}
+\newcommand{\nAgeGPLog}{0.78\%}
+\newcommand{\nAgeBDLog}{3.58\%}
+\newcommand{\nAgeStarAdLog}{98.85\%}
+\newcommand{\nAgeGPAdLog}{\ensuremath{<10^{-6}}}
+\newcommand{\nAgeBDAdLog}{1.15\%}
+\newcommand{\nAgeYoungPriLog}{37.4\%}
+\newcommand{\nBHRbd}{0.091}
+\newcommand{\nBHRhbl}{0.092}
+\newcommand{\nBHRten}{0.124}
+\newcommand{\nBHReleven}{0.135}
+\newcommand{\nBHRtwelve}{0.145}
+\newcommand{\nBHTeleven}{2\,900}
+\newcommand{\nBHTB}{3\,400}
+\newcommand{\nLightAb}{0.01\%}
+\newcommand{\nLightB}{0.10\%}
+\newcommand{\nLightBoth}{0.1\%}
+\newcommand{\nLightAbRP}{0.02\%}
+\newcommand{\nRhoB}{47}
+\newcommand{\nEBLMn}{65}
+\newcommand{\nEBLMnear}{3}
+\newcommand{\nEBLMnearw}{three}
+\newcommand{\nEBLMnearW}{Three}
+\newcommand{\nEBLMmLo}{0.100}
+\newcommand{\nEBLMmHi}{0.108}
+\newcommand{\nEBLMrLo}{0.128}
+\newcommand{\nEBLMrHi}{0.138}
+\newcommand{\nPeccLo}{17\%}
+\newcommand{\nPeccHi}{38\%}
+\newcommand{\nPeccPriLo}{28\%}
+\newcommand{\nPeccPriHi}{50\%}
+\newcommand{\nPeccLoOld}{11\%}
+\newcommand{\nPeccHiOld}{34\%}
+\newcommand{\nPeccTwLo}{18\%}
+\newcommand{\nPeccTwHi}{41\%}
+\newcommand{\nPeccLoCoarse}{15\%}
+\newcommand{\nPeccHiCoarse}{37\%}
+\newcommand{\nEccMimicMaxCoarse}{0.6\%}
+\newcommand{\nGobs}{1.07}
+\newcommand{\nGobsUp}{0.14}
+\newcommand{\nGobsDn}{0.11}
+\newcommand{\nGobsRaw}{1.13}
+\newcommand{\nGobsRawUp}{0.15}
+\newcommand{\nGobsRawDn}{0.12}
+\newcommand{\nGobsErrOld}{0.07}
+\newcommand{\nEccMimicMax}{0.5\%}
+\newcommand{\nEccMimicMaxOld}{0.09\%}
+\newcommand{\nEccMimicMaxBig}{0.03\%}
+\newcommand{\nAcorrLo}{26}
+\newcommand{\nAcorrHi}{61}
+\newcommand{\nApsRate}{0.28}
+\newcommand{\nTGR}{88\,000}
+\newcommand{\nMB}{0.263}
+\newcommand{\nMBerr}{0.012}
+\newcommand{\nMBlo}{0.24}
+\newcommand{\nMBhi}{0.29}
+\newcommand{\nMBraw}{0.28}
+\newcommand{\nMBlum}{0.265}
+\newcommand{\nMBOld}{0.264}
+\newcommand{\nMBerrOld}{0.013}
+\newcommand{\nAoutOld}{1.97}
+\newcommand{\nMbOldBlock}{0.106}
+\newcommand{\nKOldBlock}{8.16}
+\newcommand{\nAout}{1.96}
+\newcommand{\nAoutErr}{0.04}
+\newcommand{\nAoutMas}{2.65}
+\newcommand{\nAratio}{17.7}
+\newcommand{\nPratio}{68}
+\newcommand{\nMtot}{1.62}
+\newcommand{\nQout}{0.20}
+\newcommand{\nStabMargin}{5.4}
+\newcommand{\nTKL}{190}
+\newcommand{\nPeriB}{1.86}
+\newcommand{\nMBprereg}{0.27}
+\newcommand{\nMBheavyPrereg}{1.11}
+\newcommand{\nForecastQuant}{87\%}
+\newcommand{\nOutAmp}{3.0}
+\newcommand{\nOutAmpErr}{1.5}
+\newcommand{\nOutPhase}{2}
+\newcommand{\nExtNbN}{107}
+\newcommand{\nExtNbMed}{0.11}
+\newcommand{\nExtNbErr}{0.01}
+\newcommand{\nExtNbLo}{0.05}
+\newcommand{\nExtNbHi}{0.20}
+\newcommand{\nExtNbRaw}{0.15}
+\newcommand{\nExtNear}{0.03}
+\newcommand{\nExtBinA}{0.09}
+\newcommand{\nExtBinAerr}{0.01}
+\newcommand{\nExtBinB}{0.17}
+\newcommand{\nExtBinBerr}{0.01}
+\newcommand{\nExtFar}{0.19}
+\newcommand{\nExtFracAbove}{12\%}
+\newcommand{\nExtNtot}{2\,320}
+\newcommand{\nExtRadius}{1}
+\newcommand{\nAphotAU}{0.320}
+\newcommand{\nRootFaint}{0.265}
+\newcommand{\nRootBrightNaive}{1.08}
+\newcommand{\nRootBrightExcess}{0.39}
+\newcommand{\nRootBright}{1.00}
+\newcommand{\nHoneMA}{1.17}
+\newcommand{\nRootBrightLight}{29\%}
+\newcommand{\nDiluHone}{30\%}
+\newcommand{\nMbHone}{0.14}
+\newcommand{\nHoneRA}{1.16}
+\newcommand{\nRootBrightAF}{0.96}
+\newcommand{\nRootFaintAF}{0.32}
+\newcommand{\nArelBright}{2.2}
+\newcommand{\nHoneTA}{6\,100}
+\newcommand{\nHoneTB}{5\,700}
+\newcommand{\nLTs}{\ensuremath{+}0.23}
+\newcommand{\nLTsErr}{1.54}
+\newcommand{\nLTsErrFormal}{1.23}
+\newcommand{\nLThalf}{2.5}
+\newcommand{\nLThalfEp}{2.1}
+\newcommand{\nLTchi}{15.9}
+\newcommand{\nLTdof}{15}
+\newcommand{\nLTpredHzero}{\ensuremath{+}1.00}
+\newcommand{\nLTzHzero}{0.5}
+\newcommand{\nLTLRHzero}{1.00}
+\newcommand{\nLTpredHone}{\ensuremath{+}3.00}
+\newcommand{\nLTzHone}{1.8}
+\newcommand{\nLTLRHone}{0.22}
+\newcommand{\nLTpredHtwo}{\ensuremath{-}3.46}
+\newcommand{\nLTzHtwo}{2.4}
+\newcommand{\nLTLRHtwo}{0.06}
+\newcommand{\nHoneLRtime}{0.40}
+\newcommand{\nHoneLRtimeLT}{0.22}
+\newcommand{\nHtwoLRtime}{0.030}
+\newcommand{\nHtwoLRtimeLT}{0.06}
+\newcommand{\nDynHzeroLo}{0.5}
+\newcommand{\nDynHzeroHi}{1.5}
+\newcommand{\nDynHoneLo}{1.5}
+\newcommand{\nDynHoneHi}{3.8}
+\newcommand{\nLTresHzero}{1.6}
+\newcommand{\nLTresHone}{4.7}
+\newcommand{\nNbChiHzero}{9.9}
+\newcommand{\nNbChiLin}{10.2}
+\newcommand{\nNbNnode}{20}
+\newcommand{\nHoneLRdata}{1.00}
+\newcommand{\nHoneLRdataRaw}{1.7}
+\newcommand{\nHoneLRKk}{0.90}
+\newcommand{\nHoneRho}{1.19}
+\newcommand{\nHoneLRrho}{1.2}
+\newcommand{\nHoneTLk}{0.127}
+\newcommand{\nHoneTLb}{0.72}
+\newcommand{\nHoneTLaR}{20.5}
+\newcommand{\nHoneTLfac}{1.28}
+\newcommand{\nHoneTLrho}{1.20}
+\newcommand{\nHoneTLfacCT}{1.31}
+\newcommand{\nHoneLRdataVfour}{1.00}
+\newcommand{\nPbrightVfour}{0.87\%}
+\newcommand{\nPbrightRawVfour}{3.1\%}
+\newcommand{\nBrightPriorOddsRawVfour}{0.35}
+\newcommand{\nPbrightTwo}{0.88\%}
+\newcommand{\nHoneLRdataOld}{1.25}
+\newcommand{\nHoneLRdataRawOld}{2.9}
+\newcommand{\nHoneLRdataWrong}{1.28}
+\newcommand{\nTimInflTwo}{1.25}
+\newcommand{\nTimInflTot}{2.2}
+\newcommand{\nHoneLRtimeOne}{0.29}
+\newcommand{\nHtwoLRtimeOne}{0.007}
+\newcommand{\nNbChiLinOne}{16}
+\newcommand{\nLTpredHoneOld}{\ensuremath{+}3.10}
+\newcommand{\nCmdN}{20\,184}
+\newcommand{\nCmdColTarget}{0.64}
+\newcommand{\nCmdColSingle}{0.67}
+\newcommand{\nCmdColPair}{0.76}
+\newcommand{\nCmdMG}{3.61}
+\newcommand{\nCmdAGat}{0.11}
+\newcommand{\nCmdLRnb}{0.06}
+\newcommand{\nCmdLRnbRaw}{0.14}
+\newcommand{\nCmdLRnbB}{0.09}
+\newcommand{\nCmdLRnbBRaw}{0.20}
+\newcommand{\nCmdLRunk}{0.06}
+\newcommand{\nCmdLRunkRaw}{0.15}
+\newcommand{\nCmdLRzero}{0.35}
+\newcommand{\nCmdLRzeroRaw}{0.93}
+\newcommand{\nCmdLRown}{0.006}
+\newcommand{\nCmdLRmapOld}{0.007}
+\newcommand{\nPbrightMapOld}{0.1\%}
+\newcommand{\nCmdLRnbInd}{0.02}
+\newcommand{\nCmdLRnbCor}{0.06}
+\newcommand{\nCSAdF}{0.06}
+\newcommand{\nCSAdFraw}{0.14}
+\newcommand{\nCSAdP}{0.9\%}
+\newcommand{\nCSAdPraw}{3.4\%}
+\newcommand{\nCSAdN}{20\,184}
+\newcommand{\nCSAdPB}{1.3\%}
+\newcommand{\nCSAdPBraw}{4.8\%}
+\newcommand{\nCSKnF}{0.03}
+\newcommand{\nCSKnFraw}{0.10}
+\newcommand{\nCSKnP}{0.5\%}
+\newcommand{\nCSKnPraw}{2.5\%}
+\newcommand{\nCSKnN}{20\,184}
+\newcommand{\nCSKnPB}{0.8\%}
+\newcommand{\nCSKnPBraw}{3.7\%}
+\newcommand{\nCSKwF}{0.12}
+\newcommand{\nCSKwFraw}{0.21}
+\newcommand{\nCSKwP}{1.7\%}
+\newcommand{\nCSKwPraw}{4.9\%}
+\newcommand{\nCSKwN}{20\,184}
+\newcommand{\nCSKwPB}{2.3\%}
+\newcommand{\nCSKwPBraw}{6.5\%}
+\newcommand{\nCSWinF}{0.08}
+\newcommand{\nCSWinFraw}{0.17}
+\newcommand{\nCSWinP}{1.2\%}
+\newcommand{\nCSWinPraw}{4.2\%}
+\newcommand{\nCSWinN}{20\,184}
+\newcommand{\nCSWinPB}{1.8\%}
+\newcommand{\nCSWinPBraw}{5.6\%}
+\newcommand{\nCSDfourF}{0.09}
+\newcommand{\nCSDfourFraw}{0.20}
+\newcommand{\nCSDfourP}{1.3\%}
+\newcommand{\nCSDfourPraw}{4.7\%}
+\newcommand{\nCSDfourN}{20\,184}
+\newcommand{\nCSDfourPB}{2.0\%}
+\newcommand{\nCSDfourPBraw}{6.5\%}
+\newcommand{\nCSMHaF}{0.04}
+\newcommand{\nCSMHaFraw}{0.14}
+\newcommand{\nCSMHaP}{0.6\%}
+\newcommand{\nCSMHaPraw}{3.3\%}
+\newcommand{\nCSMHaN}{8\,481}
+\newcommand{\nCSMHaPB}{1.0\%}
+\newcommand{\nCSMHaPBraw}{4.8\%}
+\newcommand{\nCSMHbF}{0.08}
+\newcommand{\nCSMHbFraw}{0.22}
+\newcommand{\nCSMHbP}{1.1\%}
+\newcommand{\nCSMHbPraw}{5.2\%}
+\newcommand{\nCSMHbN}{5\,415}
+\newcommand{\nCSMHbPB}{1.8\%}
+\newcommand{\nCSMHbPBraw}{7.5\%}
+\newcommand{\nCSMHcF}{0.15}
+\newcommand{\nCSMHcFraw}{0.31}
+\newcommand{\nCSMHcP}{2.1\%}
+\newcommand{\nCSMHcPraw}{7.1\%}
+\newcommand{\nCSMHcN}{3\,908}
+\newcommand{\nCSMHcPB}{3.3\%}
+\newcommand{\nCSMHcPBraw}{10.0\%}
+\newcommand{\nCSSHF}{0.02}
+\newcommand{\nCSSHFraw}{0.03}
+\newcommand{\nCSSHP}{0.3\%}
+\newcommand{\nCSSHPraw}{0.8\%}
+\newcommand{\nCSSHN}{20\,184}
+\newcommand{\nCSZeroF}{0.35}
+\newcommand{\nCSZeroFraw}{0.93}
+\newcommand{\nCSZeroP}{4.9\%}
+\newcommand{\nCSZeroPraw}{18.9\%}
+\newcommand{\nCSZeroN}{20\,184}
+\newcommand{\nPbrightLo}{0.3\%}
+\newcommand{\nPbrightHi}{3.3\%}
+\newcommand{\nPbrightRawLo}{0.8\%}
+\newcommand{\nPbrightRawHi}{10\%}
+\newcommand{\nPbrightZero}{5\%}
+\newcommand{\nPbrightZeroRaw}{19\%}
+\newcommand{\nPbrightHiR}{3\%}
+\newcommand{\nPfaintLoR}{97\%}
+\newcommand{\nPfaintRawLoR}{90\%}
+\newcommand{\nPbrightLoVfour}{0.3\%}
+\newcommand{\nPbrightHiVfour}{3.3\%}
+\newcommand{\nPbrightOneLo}{0.3\%}
+\newcommand{\nPbrightOneHi}{2.1\%}
+\newcommand{\nPbrightOneRawLo}{0.8\%}
+\newcommand{\nPbrightOneRawHi}{7\%}
+\newcommand{\nPbrightTwoHi}{3.3\%}
+\newcommand{\nPbrightTwoRawHi}{10\%}
+\newcommand{\nCSCbAF}{0.23}
+\newcommand{\nCSCbAP}{3.4\%}
+\newcommand{\nCSCbAPraw}{8.6\%}
+\newcommand{\nCSCbAPB}{4.7\%}
+\newcommand{\nCSCbAPBraw}{11.2\%}
+\newcommand{\nCSCbAN}{3\,908}
+\newcommand{\nCSCbBF}{0.31}
+\newcommand{\nCSCbBP}{4.5\%}
+\newcommand{\nCSCbBPraw}{10.6\%}
+\newcommand{\nCSCbBPB}{6.2\%}
+\newcommand{\nCSCbBPBraw}{13.5\%}
+\newcommand{\nCSCbBN}{3\,908}
+\newcommand{\nCSCbCF}{0.36}
+\newcommand{\nCSCbCP}{5.1\%}
+\newcommand{\nCSCbCPraw}{11.0\%}
+\newcommand{\nCSCbCPB}{6.8\%}
+\newcommand{\nCSCbCPBraw}{13.7\%}
+\newcommand{\nCSCbCN}{3\,908}
+\newcommand{\nPbrightAllHi}{7\%}
+\newcommand{\nPbrightAllRawHi}{14\%}
+\newcommand{\nPbrightCbLo}{3.4\%}
+\newcommand{\nPbrightCbHi}{6.8\%}
+\newcommand{\nPfaintAllLo}{93\%}
+\newcommand{\nPfaintAllRawLo}{86\%}
+\newcommand{\nPfaintAllLoFloor}{93\%}
+\newcommand{\nPbrightFacUp}{8}
+\newcommand{\nPbrightFacDown}{3}
+\newcommand{\nCmdMHmed}{\ensuremath{-}0.12}
+\newcommand{\nCmdMHn}{18\,154}
+\newcommand{\nCmdDcol}{0.009}
+\newcommand{\nCmdDcolFac}{1.5}
+\newcommand{\nCmdGdrThree}{13.07}
+\newcommand{\nCmdColDrThree}{0.691}
+\newcommand{\nCmdGdrFour}{13.09}
+\newcommand{\nCmdColDrFour}{0.700}
+\newcommand{\nSHn}{106}
+\newcommand{\nSHmed}{0.23}
+\newcommand{\nSHlo}{0.15}
+\newcommand{\nSHhi}{0.32}
+\newcommand{\nSHfrac}{46\%}
+\newcommand{\nSHrank}{0.5}
+\newcommand{\nDustEBV}{0.095}
+\newcommand{\nDustAG}{0.26}
+\newcommand{\nCmdCalN}{1\,500}
+\newcommand{\nCmdCalPairLow}{0.3\%}
+\newcommand{\nCmdCalPairBelowOne}{5\%}
+\newcommand{\nCmdCalPairBelowOneInd}{1\%}
+\newcommand{\nCmdCalSingleAbove}{36\%}
+\newcommand{\nCmdCalSingleLow}{41\%}
+\newcommand{\nCmdCalWrongN}{400}
+\newcommand{\nCmdCalWrongPairLow}{0.5\%}
+\newcommand{\nCmdCalWrongPairBelowOneLo}{23\%}
+\newcommand{\nCmdCalWrongPairBelowOneHi}{29\%}
+\newcommand{\nCmdCalWrongSingleLow}{53\%}
+\newcommand{\nCmdCalPairBelowOneOld}{2\%}
+\newcommand{\nBrightPriorOdds}{0.37}
+\newcommand{\nBrightPriorOddsFall}{0.19}
+\newcommand{\nBrightPriorOddsRaw}{0.36}
+\newcommand{\nHoneLRtimeRaw}{0.41}
+\newcommand{\nBrightPostOdds}{0.009}
+\newcommand{\nPbright}{0.9\%}
+\newcommand{\nPbrightB}{1.3\%}
+\newcommand{\nPbrightUnk}{0.8\%}
+\newcommand{\nPbrightRaw}{3.4\%}
+\newcommand{\nPbrightRawB}{4.8\%}
+\newcommand{\nPbrightNoCol}{13\%}
+\newcommand{\nPbrightNoColLo}{7\%}
+\newcommand{\nPbrightNoColHi}{20\%}
+\newcommand{\nPfaintRawHi}{97\%}
+\newcommand{\nPfaint}{99\%}
+\newcommand{\nPfaintNoCol}{87\%}
+\newcommand{\nPbrightFall}{0.4\%}
+\newcommand{\nPbrightVthree}{1.1\%}
+\newcommand{\nPbrightMaxVthree}{7.8\%}
+\newcommand{\nPbrightNoColVthree}{16\%}
+\newcommand{\nPbrightNoColHiVthree}{29\%}
+\newcommand{\nPbrightOld}{2.7\%}
+\newcommand{\nLRampHoneOld}{0.61}
+\newcommand{\nLRmrHoneOld}{0.47}
+\newcommand{\nLTLRHoneOld}{0.20}
+\newcommand{\nBrightPriorOddsOld}{0.50}
+\newcommand{\nHtwoPrim}{1.14}
+\newcommand{\nHtwoLight}{38\%}
+\newcommand{\nHtwoLightRP}{38\%}
+\newcommand{\nHtwoKtrue}{15}
+\newcommand{\nKpredHzero}{8.6}
+\newcommand{\nKpredHone}{6.9}
+\newcommand{\nKpredHtwo}{5.9}
+\newcommand{\nKpredHtwoErr}{1.1}
+\newcommand{\nLRampHtwo}{0.56}
+\newcommand{\nKpredBlend}{5.0}
+\newcommand{\nKpredBlendErr}{1.6}
+\newcommand{\nLRampBlend}{0.35}
+\newcommand{\nHthreeDGlo}{0.3}
+\newcommand{\nHthreeDGmed}{0.9}
+\newcommand{\nHthreeDGhi}{1.6}
+\newcommand{\nHthreeFound}{98.8\%}
+\newcommand{\nHthreeEsc}{1.2\%}
+\newcommand{\nHthreeSep}{64}
+\newcommand{\nHthreeN}{270\,433}
+\newcommand{\nHtwoLRcol}{0.03}
+\newcommand{\nHthreeLRcol}{0.05}
+\newcommand{\nHaltColFactor}{12}
+\newcommand{\nPHtwo}{0.07\%}
+\newcommand{\nPHthree}{0.02\%}
+\newcommand{\nPnotF}{0.09\%}
+\newcommand{\nPonFnew}{99.9\%}
+\newcommand{\nHtwoExcess}{0.52}
+\newcommand{\nHtwoLCm}{1.06}
+\newcommand{\nHtwoLCmb}{0.25}
+\newcommand{\nHtwoLCother}{1.14}
+\newcommand{\nHtwoLClight}{39\%}
+\newcommand{\nHtwoLCthird}{60\%}
+\newcommand{\nHtwoLCprior}{0.25}
+\newcommand{\nHtwoLCtime}{0.04}
+\newcommand{\nHtwoLCdata}{0.2}
+\newcommand{\nHtwoLCK}{0.9}
+\newcommand{\nHtwoLCP}{0.2\%}
+\newcommand{\nHtwoLCPK}{0.9\%}
+\newcommand{\nHaltColNoExtLo}{3}
+\newcommand{\nHaltColNoExtHi}{5}
+\newcommand{\nHtwoPriOddsMass}{0.47}
+\newcommand{\nPHtwoMass}{0.8\%}
+\newcommand{\nPHtwoMassCol}{0.03\%}
+\newcommand{\nPonFmass}{99\%}
+\newcommand{\nPHtwoOld}{0.10\%}
+\newcommand{\nLRampHtwoOld}{0.35}
+\newcommand{\nPHtwoVtwo}{0.15\%}
+\newcommand{\nLTLRHtwoOld}{0.06}
+\newcommand{\nWDmassAtP}{0.45}
+\newcommand{\nWDperAtM}{19}
+\newcommand{\nWDTlo}{16\,000}
+\newcommand{\nWDThi}{18\,000}
+\newcommand{\nImutMin}{14.1}
+\newcommand{\nImutMinAlt}{18.8}
+\newcommand{\nImutMinLo}{11}
+\newcommand{\nImutMinHi}{17}
+\newcommand{\nImutMinErr}{1.3}
+\newcommand{\nPrecRate}{0.30}
+\newcommand{\nNodLo}{1\,130}
+\newcommand{\nNodHi}{1\,410}
+\newcommand{\nFracEclLo}{13\%}
+\newcommand{\nFracEclHi}{28\%}
+\newcommand{\nNodMedLo}{1\,250}
+\newcommand{\nNodMedHi}{1\,280}
+\newcommand{\nFracEclLoOld}{15\%}
+\newcommand{\nFracEclHiOld}{33\%}
+\newcommand{\nNodLoOld}{1\,110}
+\newcommand{\nNodHiOld}{1\,420}
+\newcommand{\nCycOneOnly}{6}
+\newcommand{\nCycBeforeSixty}{5}
+\newcommand{\nCycRejFrac}{62\%}
+\newcommand{\nCycARsd}{1.7}
+\newcommand{\nCycBsd}{0.05}
+\newcommand{\nCycInfl}{1.7}
+\newcommand{\nCycInflPre}{2.7}
+\newcommand{\nTthirtyDrOld}{4.04}
+\newcommand{\nTthirtyNdOld}{3.82}
+\newcommand{\nSeasEndEarliestOld}{2051}
+\newcommand{\nEinMax}{0.0075}
+\newcommand{\nNcycle}{480}
+\newcommand{\nEinMaxOld}{0.007}
+\newcommand{\nEinAboveOld}{186}
+\newcommand{\nDTlimLoOld}{5.4}
+\newcommand{\nDTlimHiOld}{6.7}
+\newcommand{\nDTlimLo}{4.7}
+\newcommand{\nDTlimHi}{7.7}
+\newcommand{\nImutUpLo}{22}
+\newcommand{\nImutUpHi}{27}
+\newcommand{\nImutRetLo}{153}
+\newcommand{\nImutRetHi}{166}
+\newcommand{\nKozaiLo}{637}
+\newcommand{\nKozaiHi}{795}
+\newcommand{\nKozaiEmaxSafe}{0.35}
+\newcommand{\nDynETVfortyfive}{2.8}
+\newcommand{\nBdotHarm}{\ensuremath{-}0.0106}
+\newcommand{\nBdotHarmErr}{0.0041}
+\newcommand{\nBdotHarmZ}{2.6}
+\newcommand{\nBdotHarmK}{0}
+\newcommand{\nBdotHarmKw}{none}
+\newcommand{\nBdotHarmKW}{None}
+\newcommand{\nBdotHarmRank}{0.030}
+\newcommand{\nBdotHarmInj}{\ensuremath{-}0.0114}
+\newcommand{\nBdotHarmInjSD}{0.0030}
+\newcommand{\nSlopeHarm}{\ensuremath{+}3.32}
+\newcommand{\nSlopeHarmErr}{0.71}
+\newcommand{\nSlopeHarmZ}{4.1}
+\newcommand{\nARfitHarm}{18.3}
+\newcommand{\nBzeroHarm}{0.77}
+\newcommand{\nBdotPre}{\ensuremath{-}0.0138}
+\newcommand{\nBdotPreErr}{0.0088}
+\newcommand{\nBdotPreZ}{1.6}
+\newcommand{\nBdotPreK}{1}
+\newcommand{\nBdotPreKw}{one}
+\newcommand{\nBdotPreKW}{One}
+\newcommand{\nBdotPreRank}{0.061}
+\newcommand{\nBdotPreInj}{\ensuremath{-}0.0117}
+\newcommand{\nBdotPreInjSD}{0.0067}
+\newcommand{\nSlopePre}{\ensuremath{+}3.19}
+\newcommand{\nSlopePreErr}{1.19}
+\newcommand{\nSlopePreZ}{2.4}
+\newcommand{\nARfitPre}{19.4}
+\newcommand{\nBzeroPre}{0.74}
+\newcommand{\nNtrain}{32}
+\newcommand{\nNtrainEff}{10}
+\newcommand{\nBdotInj}{\ensuremath{-}0.011}
+\newcommand{\nTrainPfloor}{0.03}
+\newcommand{\nTrainPfloorEff}{0.09}
+\newcommand{\nSlopeHarmCal}{\ensuremath{+}3.6}
+\newcommand{\nSlopeHarmCalErr}{0.9}
+\newcommand{\nSlopePreCal}{\ensuremath{+}3.7}
+\newcommand{\nSlopePreCalErr}{1.5}
+\newcommand{\nBdotHarmZraw}{2.3}
+\newcommand{\nBdotPreZraw}{1.3}
+\newcommand{\nScatterUnc}{24\%}
+\newcommand{\nBdotHarmZlo}{2.1}
+\newcommand{\nBdotHarmZhi}{3.4}
+\newcommand{\nBdotPreZlo}{1.3}
+\newcommand{\nBdotPreZhi}{2.1}
+\newcommand{\nSlopeLoR}{3}
+\newcommand{\nSlopeHiR}{4}
+\newcommand{\nSlopeJointHarm}{\ensuremath{+}2.9}
+\newcommand{\nSlopeJointHarmErr}{1.1}
+\newcommand{\nSlopeJointPre}{\ensuremath{+}3.8}
+\newcommand{\nSlopeJointPreErr}{2.4}
+\newcommand{\nPlenHarm}{97\%}
+\newcommand{\nPlenPre}{88\%}
+\newcommand{\nPlenPreHi}{90\%}
+\newcommand{\nPshortHarm}{0.05\%}
+\newcommand{\nPshortPre}{3\%}
+\newcommand{\nDriftThresh}{0.8}
+\newcommand{\nSlopeRaw}{\ensuremath{+}2.99}
+\newcommand{\nSlopeRawErr}{0.88}
+\newcommand{\nSlopeGrown}{\ensuremath{+}2.52}
+\newcommand{\nSlopeGrownErr}{0.95}
+\newcommand{\nSlopeStored}{\ensuremath{+}4.14}
+\newcommand{\nSlopeStoredErr}{0.86}
+\newcommand{\nDTdb}{273}
+\newcommand{\nTearly}{3.59}
+\newcommand{\nTlate}{4.00}
+\newcommand{\nTearlyN}{4}
+\newcommand{\nTlateN}{8}
+\newcommand{\nGTdur}{3.63}
+\newcommand{\nGTdurLo}{3.38}
+\newcommand{\nGTdurHi}{3.87}
+\newcommand{\nGTb}{0.82}
+\newcommand{\nGTbLo}{0.77}
+\newcommand{\nGTbHi}{0.86}
+\newcommand{\nGTdurConstLo}{3.73}
+\newcommand{\nGTdurConstHi}{3.86}
+\newcommand{\nGTdurDriftLo}{3.26}
+\newcommand{\nGTdurDriftHi}{3.47}
+\newcommand{\nGToddsAvgLo}{1.6}
+\newcommand{\nGToddsAvgHi}{1.8}
+\newcommand{\nGToddsLo}{1.0}
+\newcommand{\nGToddsHi}{2.5}
+\newcommand{\nGToddsTypLo}{3.2}
+\newcommand{\nGToddsTypHi}{4.7}
+\newcommand{\nGToddsSevenLo}{1.1}
+\newcommand{\nGToddsSevenHi}{1.4}
+\newcommand{\nGToddsNoEgLo}{1.0}
+\newcommand{\nGToddsNoEgHi}{1.0}
+\newcommand{\nGToddsVthreeLo}{3.3}
+\newcommand{\nGToddsVthreeHi}{4.7}
+\newcommand{\nGTdurVthree}{3.49}
+\newcommand{\nGTdurVthreeLo}{3.28}
+\newcommand{\nGTdurVthreeHi}{3.72}
+\newcommand{\nGTtref}{2024.9}
+\newcommand{\nGTegressTrendOld}{\ensuremath{+}0.3}
+\newcommand{\nGToddsOld}{3.7}
+\newcommand{\nGToddsVtwo}{3.7}
+\newcommand{\nGToddsVtwoAvg}{3.1}
+\newcommand{\nGTltRelVtwo}{2.3}
+\newcommand{\nSeasStartDr}{1992}
+\newcommand{\nSeasStartDrLo}{1812}
+\newcommand{\nSeasStartDrHi}{2001}
+\newcommand{\nSeasEndDr}{2167}
+\newcommand{\nSeasEndDrLo}{2130}
+\newcommand{\nSeasEndDrHi}{2249}
+\newcommand{\nSeasEndMinDr}{2107}
+\newcommand{\nBthirtyDr}{0.73}
+\newcommand{\nBthirtyDrLo}{0.70}
+\newcommand{\nBthirtyDrHi}{0.78}
+\newcommand{\nOpenEndDr}{0\%}
+\newcommand{\nTthirtyDr}{4.12}
+\newcommand{\nTthirtyDrLo}{4.00}
+\newcommand{\nTthirtyDrHi}{4.25}
+\newcommand{\nTfortyDr}{4.49}
+\newcommand{\nPnoNinetyDr}{56\%}
+\newcommand{\nSeasStartNd}{1883}
+\newcommand{\nSeasStartNdLo}{1839}
+\newcommand{\nSeasStartNdHi}{1963}
+\newcommand{\nSeasEndNd}{2161}
+\newcommand{\nSeasEndNdLo}{2083}
+\newcommand{\nSeasEndNdHi}{2207}
+\newcommand{\nSeasEndMinNd}{2049}
+\newcommand{\nBthirtyNd}{0.79}
+\newcommand{\nBthirtyNdLo}{0.76}
+\newcommand{\nBthirtyNdHi}{0.82}
+\newcommand{\nOpenEndNd}{0\%}
+\newcommand{\nTthirtyNd}{3.89}
+\newcommand{\nTthirtyNdLo}{3.76}
+\newcommand{\nTthirtyNdHi}{4.02}
+\newcommand{\nTfortyNd}{3.89}
+\newcommand{\nPnoNinetyNd}{2\%}
+\newcommand{\nSeasEndAllLo}{2080}
+\newcommand{\nSeasEndAllHi}{2280}
+\newcommand{\nSeasEndEarliest}{2048}
+\newcommand{\nFracEclAllLo}{8\%}
+\newcommand{\nFracEclAllHi}{32\%}
+\newcommand{\nNodAllLo}{1\,000}
+\newcommand{\nNodAllHi}{1\,550}
+\newcommand{\nNdBdotSD}{0.004}
+\newcommand{\nTdiffThirty}{14}
+\newcommand{\nSeasEndDq}{2160}
+\newcommand{\nSeasEndDqLo}{2115}
+\newcommand{\nSeasEndDqHi}{2276}
+\newcommand{\nSeasStartDq}{1998}
+\newcommand{\nSeasStartLatest}{2013}
+\newcommand{\nAccLim}{0.024}
+\newcommand{\nAccChi}{3.6}
+\newcommand{\nAccMten}{0.06}
+\newcommand{\nAccMtwenty}{0.23}
+\newcommand{\nAccMthirty}{0.5}
+\newcommand{\nWidP}{0.77}
+\newcommand{\nWidDGthirty}{2.3}
+\newcommand{\nWidDGsixty}{3.7}
+\newcommand{\nImgN}{961}
+\newcommand{\nImgNsm}{115}
+\newcommand{\nImgMninety}{0.53}
+\newcommand{\nImgMtwoh}{0.35}
+\newcommand{\nImgSepLo}{67}
+\newcommand{\nImgSepHi}{1\,480}
+\newcommand{\nImgDGninety}{5.2}
+\newcommand{\nImgMfar}{0.19}
+\newcommand{\nFourthLoOld}{4.3\%}
+\newcommand{\nFourthHiOld}{7.9\%}
+\newcommand{\nFourthLoVone}{4\%}
+\newcommand{\nFourthHiVone}{27\%}
+\newcommand{\nFourthCompl}{75\%}
+\newcommand{\nFourthComplFall}{51\%}
+\newcommand{\nFourthComplImf}{39\%}
+\newcommand{\nFourthN}{270\,678}
+\newcommand{\nFourthLo}{4\%}
+\newcommand{\nFourthHi}{28\%}
+\newcommand{\nFourthFracHi}{38\%}
+\newcommand{\nImgMfarLo}{0.17}
+\newcommand{\nImgMfarHi}{0.37}
+\newcommand{\nIpdCtl}{16.5\%}
+\newcommand{\nIpdAmp}{0.14}
+\newcommand{\nScanCtl}{10\%}
+\newcommand{\nScanSig}{5.6}
+\newcommand{\nRotP}{32.6}
+\newcommand{\nRotFapAfter}{0.48}
+\newcommand{\nRotFapRaw}{0.002}
+\newcommand{\nStabAin}{0.22}
+\newcommand{\nStabAout}{0.70}
+\newcommand{\nStabBout}{0.30}
+\newcommand{\nStabCin}{5.2}
+\newcommand{\nStabN}{133}
+\newcommand{\nStabCextraN}{3}
+\newcommand{\nStabCextraNw}{three}
+\newcommand{\nStabCextraNW}{Three}
+\newcommand{\nStabCextraLo}{4.4}
+\newcommand{\nStabCextraHi}{4.8}
+\newcommand{\nStabYr}{20\,000}
+\newcommand{\nStabOrbits}{9\,240}
+\newcommand{\nHWa}{0.21}
+\newcommand{\nHWb}{0.73}
+\newcommand{\nHWc}{0.27}
+\newcommand{\nHWd}{4.7}
+\newcommand{\nStabImut}{17}
+\newcommand{\nStabPin}{32}
+\newcommand{\nStabPout}{184}
+\newcommand{\nUnstabPmax}{30}
+\newcommand{\nStabLostLastA}{5.0}
+\newcommand{\nStabTin}{780}
+\newcommand{\nStabTout}{440}
+\newcommand{\nHZau}{1.7}
+\newcommand{\nBeamExp}{85}
+\newcommand{\nBeamNull}{2\,570}
+\newcommand{\nBeamZ}{0.5}
+\newcommand{\nZtfNr}{3}
+\newcommand{\nZtfNrw}{three}
+\newcommand{\nZtfNrW}{Three}
+\newcommand{\nZtfNallr}{388}
+\newcommand{\nZtfDr}{10}
+\newcommand{\nZtfEr}{7}
+\newcommand{\nZtfNg}{2}
+\newcommand{\nZtfNgw}{two}
+\newcommand{\nZtfNgW}{Two}
+\newcommand{\nZtfNallg}{350}
+\newcommand{\nZtfDg}{16}
+\newcommand{\nZtfEg}{8}
+\newcommand{\nTflat}{2.11}
+\newcommand{\nKbias}{1.5}
+\newcommand{\nKbroken}{0.8}
+\newcommand{\nMassEcc}{2\%}
+\newcommand{\nKoutBright}{13}
+\newcommand{\nSepBright}{29}
+\newcommand{\nDTdbHund}{2.7}
+\newcommand{\nCoplanarSigma}{11}
+\newcommand{\nHtwoSec}{0.20}
+\newcommand{\nHtwoKone}{15}
+\newcommand{\nStabNlost}{57}
+\newcommand{\nStabLostMed}{10}
+\newcommand{\nStabLostMax}{17\,880}
+\newcommand{\nStabNlate}{2}
+\newcommand{\nGTBPsd}{3.2}
+\newcommand{\nGTRPsd}{2.3}
+\newcommand{\nXrayName}{1RXS J055646.6$-$171507}
+\newcommand{\nXraySepF}{12}
+\newcommand{\nXraySepMd}{10}
+\newcommand{\nMdG}{14.68}
+\newcommand{\nMdPlx}{14.99}
+\newcommand{\nMdDist}{66.7}
+\newcommand{\nMdSep}{21.9}
+\newcommand{\nMbPipeRelErr}{19\%}
+\newcommand{\nPermThreeSize}{1.6\%}
+\newcommand{\nPermSizeLo}{4.8\%}
+\newcommand{\nPermSizeHi}{5.3\%}
+\newcommand{\nPermSizeN}{3\,000}
+\newcommand{\nPermThreeN}{101}
+\newcommand{\nPermThreeTot}{1\,200\,000}
+\newcommand{\nPermThreeP}{\ensuremath{8\times10^{-5}}}
+\newcommand{\nOmOutAsc}{234.0}
+\newcommand{\nPriCompStar}{74\%}
+\newcommand{\nPriCompPlanet}{24\%}
+\newcommand{\nPostAstroLowPrior}{86\%}
+\newcommand{\nPostAstroLowPriorWorst}{61\%}
+\newcommand{\nVNumpy}{1.26.4}
+\newcommand{\nVScipy}{1.13.1}
+\newcommand{\nVAstropy}{7.2.4}
+\newcommand{\nVAstroquery}{0.4.11}
+\newcommand{\nVBatman}{2.5.3}
+\newcommand{\nVEmcee}{3.1.6}
+\newcommand{\nVRebound}{5.2.3}
+\newcommand{\nVLightkurve}{2.6.0}
+\newcommand{\nVWotan}{2.1.1}
+\newcommand{\nVMatplotlib}{3.11.2}
+\newcommand{\nVPandas}{2.3.3}
+\newcommand{\nVPyvo}{1.10.0}
+\newcommand{\nVTessPoint}{0.9.5}
+\newcommand{\nVDynesty}{3.2.0}
+\newcommand{\nVPython}{3.12}
+\newcommand{\nVTorch}{2.14.1}
+\newcommand{\nPreIngFlat}{1.4}
+\newcommand{\nPreIngFlatPct}{12\%}
+\newcommand{\nPreIngWin}{2.5}
+\newcommand{\nPreIngPostFlat}{\ensuremath{-}0.2}
+\newcommand{\nPreIngFlatNposw}{seven}
+\newcommand{\nPreIngFlatNposW}{Seven}
+\newcommand{\nPreIngHarm}{\ensuremath{+}6}
+\newcommand{\nPreIngHarmErr}{2}
+\newcommand{\nPreIngFFIHarm}{\ensuremath{-}3}
+\newcommand{\nPreIngFFIHarmErr}{4}
+\newcommand{\nPreIngAttHarm}{0.5}
+\newcommand{\nPreIngAllHarm}{\ensuremath{+}1}
+\newcommand{\nPreIngAllHarmErr}{2}
+\newcommand{\nPostFFIHarm}{\ensuremath{+}7}
+\newcommand{\nPostFFIHarmErr}{2}
+\newcommand{\nPostFFIHarmNposw}{nine}
+\newcommand{\nPostFFIHarmNposW}{Nine}
+\newcommand{\nPreIngHarmZ}{2.2}
+\newcommand{\nPostFFIHarmZ}{1.4}
+\newcommand{\nPreIngAllHarmZ}{0.4}
+\newcommand{\nDepChkHarm}{1.06}
+\newcommand{\nDepChkHarmErr}{0.04}
+\newcommand{\nDepChkHarmErrReal}{0.05}
+\newcommand{\nDepRecHarm}{1.00}
+\newcommand{\nDepRawHarm}{1.06}
+\newcommand{\nRefKHarm}{0.114}
+\newcommand{\nRefKHarmErr}{0.003}
+\newcommand{\nRefTHarm}{4.05}
+\newcommand{\nRefTHarmErr}{0.15}
+\newcommand{\nRefARHarm}{15.4}
+\newcommand{\nRefARHarmErr}{2.4}
+\newcommand{\nRefBHarm}{0.88}
+\newcommand{\nRefBHarmErr}{0.13}
+\newcommand{\nRefZKHarm}{2.1}
+\newcommand{\nRefZTHarm}{2.1}
+\newcommand{\nRefNtrHarm}{46}
+\newcommand{\nRefBiasKHarm}{2\%}
+\newcommand{\nRefBiasTHarm}{5}
+\newcommand{\nPreIngPre}{\ensuremath{+}9}
+\newcommand{\nPreIngPreErr}{4}
+\newcommand{\nPreIngFFIPre}{\ensuremath{+}1}
+\newcommand{\nPreIngFFIPreErr}{7}
+\newcommand{\nPreIngAttPre}{0.7}
+\newcommand{\nPreIngAllPre}{\ensuremath{+}4}
+\newcommand{\nPreIngAllPreErr}{4}
+\newcommand{\nPostFFIPre}{\ensuremath{+}4}
+\newcommand{\nPostFFIPreErr}{4}
+\newcommand{\nPostFFIPreNposw}{six}
+\newcommand{\nPostFFIPreNposW}{Six}
+\newcommand{\nPreIngPreZ}{1.5}
+\newcommand{\nPostFFIPreZ}{0.5}
+\newcommand{\nPreIngAllPreZ}{0.6}
+\newcommand{\nDepChkPre}{0.99}
+\newcommand{\nDepChkPreErr}{0.05}
+\newcommand{\nDepChkPreErrReal}{0.07}
+\newcommand{\nDepRecPre}{0.89}
+\newcommand{\nDepRawPre}{0.89}
+\newcommand{\nRefKPre}{0.109}
+\newcommand{\nRefKPreErr}{0.004}
+\newcommand{\nRefTPre}{3.90}
+\newcommand{\nRefTPreErr}{0.16}
+\newcommand{\nRefARPre}{16.6}
+\newcommand{\nRefARPreErr}{2.6}
+\newcommand{\nRefBPre}{0.85}
+\newcommand{\nRefBPreErr}{0.13}
+\newcommand{\nRefZKPre}{0.4}
+\newcommand{\nRefZTPre}{1.0}
+\newcommand{\nRefNtrPre}{44}
+\newcommand{\nRefBiasKPre}{5\%}
+\newcommand{\nRefBiasTPre}{5}
+\newcommand{\nDepChkN}{221}
+\newcommand{\nDepSysPct}{6\%}
+\newcommand{\nKchkPct}{3\%}
+\newcommand{\nDepSecLo}{0.89}
+\newcommand{\nDepSecHi}{1.22}
+\newcommand{\nRefKpctLo}{1\%}
+\newcommand{\nRefKpctHi}{6\%}
+\newcommand{\nRefDTLo}{9}
+\newcommand{\nRefDTHi}{18}
+\newcommand{\nRefNtrLo}{44}
+\newcommand{\nKsysPct}{6\%}
+\newcommand{\nKdilPct}{5\%}
+\newcommand{\nKtotPct}{8\%}
+\newcommand{\nRefZmax}{2.1}
+\newcommand{\nFlatMaskH}{3.6}
+\newcommand{\nSpotLeftLo}{0.7}
+\newcommand{\nSpotLeftHi}{1.8}
+\newcommand{\nFlatWinInside}{71\%}
+\newcommand{\nPreIngInside}{1.5}
+\newcommand{\nPreIngOutside}{1.1}
+\newcommand{\nExcNullN}{60}
+\newcommand{\nExcNullSD}{0.6}
+\newcommand{\nExcNullZ}{2.2}
+\newcommand{\nExcNullNgew}{two}
+\newcommand{\nExcNullNgeW}{Two}
+\newcommand{\nExcNullNunf}{64}
+\newcommand{\nGTdepthRatio}{1.06}
+\newcommand{\nGTdepthRatioErr}{0.11}
+\newcommand{\nPeccRefLo}{20\%}
+\newcommand{\nPeccRefHi}{42\%}
+\newcommand{\nCtlYrPassw}{two}
+\newcommand{\nCtlYrPassW}{Two}
+\newcommand{\nCtlYrMaxDBIC}{235}
+\newcommand{\nCtlPassNprecw}{two}
+\newcommand{\nCtlPassNprecW}{Two}
+\newcommand{\nCtlPassDouble}{128}
+\newcommand{\nRadRawPct}{5\%}
+\newcommand{\nKerrPct}{2.8\%}
+\newcommand{\nRbStatPct}{6\%}
+\newcommand{\nRbTotPct}{10\%}
+\newcommand{\nRbJsys}{0.12}
+\newcommand{\nRbSys}{0.012}
+\newcommand{\nMuIn}{0.076}
+\newcommand{\nBmed}{0.77}
+\newcommand{\nFlatMaskHOld}{3.7}
+\newcommand{\nConstDTLo}{\ensuremath{-}1}
+\newcommand{\nConstDTHi}{\ensuremath{+}7}
+\newcommand{\nDepSecThreeLo}{1.20}
+\newcommand{\nDepSecThreeHi}{1.22}
+\newcommand{\nPbrightOldSpread}{27}
+\newcommand{\nPhaseGrid}{0.28}
+\newcommand{\nOccFlatTwoMin}{0.75}
+\newcommand{\nOccFlatWeight}{59\%}
+\newcommand{\nOccRecOne}{0.82}
+\newcommand{\nOccRecLong}{0.71}
+\newcommand{\nOccRecShort}{0.56}
+\newcommand{\nOccFlatSecLo}{0.46}
+\newcommand{\nOccFlatSecHi}{0.97}
+\newcommand{\nPriSEBcorr}{3.8\%}
+\newcommand{\nPriStarCorr}{65.8\%}
+\newcommand{\nPriGPcorr}{16.6\%}
+\newcommand{\nPriBDcorr}{13.8\%}
+\newcommand{\nSecFacOld}{0.22}
+\newcommand{\nSecFacNew}{0.30}
+\newcommand{\nPriOddsPairCorr}{0.057}
+\newcommand{\nPriOddsCorrFac}{1.3}
+\newcommand{\nPHtwoCorr}{0.10\%}
+\newcommand{\nPHthreeCorr}{0.02\%}
+\newcommand{\nPonFcorr}{99.8\%}
+\newcommand{\nPonFnewX}{99.91\%}
+\newcommand{\nPonFcorrX}{99.88\%}
+\newcommand{\nHthreeMoneCorr}{1.06}
+\newcommand{\nHthreeMoneCorrLo}{0.96}
+\newcommand{\nHthreeMoneCorrHi}{1.19}
+\newcommand{\nHthreeFoundCorr}{98.6\%}
+\newcommand{\nHthreeEscCorr}{1.4\%}
+\newcommand{\nKpredBlendCorr}{4.8}
+\newcommand{\nKpredBlendCorrErr}{1.6}
+\newcommand{\nLRampBlendCorr}{0.31}
+\newcommand{\nPbrightNoColVfour}{13\%}
+\newcommand{\ninjshortloExact}{0.965}
+\newcommand{\nPrecPerOld}{1\,200}
+\newcommand{\nLratio}{0.09}
+\newcommand{\nLoutJ}{0.92}
+\newcommand{\nPrecPer}{1\,130}
+\newcommand{\nPrecPerNoL}{1\,240}
+\newcommand{\nSlopeBug}{\ensuremath{+}2.3}
+\newcommand{\nSlopeBugErr}{0.7}
+\newcommand{\nSlopeFix}{\ensuremath{+}4.1}
+\newcommand{\nSlopeFixErr}{0.9}
+\newcommand{\nRJconv}{2\%}
+\newcommand{\nScoreEgOld}{1.4}
+\newcommand{\nMaskOffMax}{13}
+\newcommand{\nKozaiTiltA}{85}
+\newcommand{\nKozaiTiltB}{100}
+\newcommand{\nKozaiTA}{795}
+\newcommand{\nKozaiTB}{637}
+\newcommand{\nKozaiYr}{1\,200}
+\newcommand{\nAoutInt}{2}
+\newcommand{\nNrvLowSig}{1}
+\newcommand{\nVTriceratops}{1.1.0}
+\newcommand{\nOldPrealHiPct}{100\%}
+\newcommand{\nPredFirst}{2026 December 19}
+\newcommand{\nPredFirstE}{251}
+\newcommand{\nToday}{2026 December 8}
+\newcommand{\nSaaoFirst}{2027 January 22}
+\newcommand{\nSaaoFirstE}{254}
+\newcommand{\nSaaoFirstUT}{22:23}
+\newcommand{\nSaaoN}{4}
+\newcommand{\nSaaoNw}{four}
+\newcommand{\nSaaoNW}{Four}
+\newcommand{\nTugMaxAlt}{35.9}
+\newcommand{\nTugHours}{3.7}
+\newcommand{\nFiltNseg}{nine}
+\newcommand{\nFiltNlong}{eight}
+\newcommand{\nFiltPerLo}{3}
+\newcommand{\nFiltPerHi}{5}
+\newcommand{\nFiltPowLow}{0.095}
+\newcommand{\nExcNullNbig}{300}
+\newcommand{\nExcNullZbig}{1.8}
+\newcommand{\nExcNullNgeBig}{12}
+\newcommand{\nExcNullPctBig}{4\%}
+\newcommand{\nExcNullSDbig}{0.7}
+\newcommand{\nExcNullEightN}{101}
+\newcommand{\nExcNullEightPct}{5\%}
+\newcommand{\nRefKpctHarm}{6\%}
+\newcommand{\nRefKpctPre}{1\%}
+\newcommand{\nRefDTHarm}{18}
+\newcommand{\nRefDTPre}{9}
+\newcommand{\nOccRecPhLo}{0.78}
+\newcommand{\nOccRecPhHi}{0.88}
+\newcommand{\nOccNph}{four}
+\newcommand{\nOccErrScale}{1.24}
+\newcommand{\nOccBaseNum}{-28}
+\newcommand{\nOccBaseErr}{270}
+\newcommand{\nOccMaxSnr}{3.0}
+\newcommand{\nOccStarTrue}{250}
+\newcommand{\nOccRecLowDepth}{0.79}
+\newcommand{\nOccRecLowDepthOne}{0.8}
+\newcommand{\nOccStarSeen}{200}
+\newcommand{\nOccStarSigma}{0.7}
+\newcommand{\nGTegressZHi}{1.9}
+\newcommand{\nGTegressZtypHi}{3.7}
+\newcommand{\nIncMedInt}{88}
+\newcommand{\nLinDof}{16}
+\newcommand{\nRbJone}{1.4}
+\newcommand{\nKintroPlanet}{1}
+\newcommand{\nKintroStar}{8}
+\newcommand{\nKfixPipeInt}{8}
+\newcommand{\nVlmsOccOld}{0.85}
+\newcommand{\nVlmsOccNew}{0.88}
+\newcommand{\nSecRateFall}{2\%}
+\newcommand{\nSecFacPhLo}{0.27}
+\newcommand{\nSecFacPhHi}{0.32}
+\newcommand{\nPriSEBcorrLo}{3.5\%}
+\newcommand{\nPriSEBcorrHi}{4.0\%}
+\newcommand{\nPriSEBcorrVone}{3.8\%}
+\newcommand{\nPriStarCorrVone}{65.7\%}
+\newcommand{\nPriOddsPairCorrVone}{0.058}
+\newcommand{\nPriStarRcorr}{55\%}
+\newcommand{\nPriGPRcorr}{21\%}
+\newcommand{\nPriBDRcorr}{25\%}
+\newcommand{\nAgeStarUnifPC}{99.0\%}
+\newcommand{\nAgeStarLogPC}{95.8\%}
+\newcommand{\nAgeStarUnifSysPC}{98.8\%}
+\newcommand{\nAgeStarLogSysPC}{95.3\%}
+\newcommand{\nAgePCdelta}{0.2}
+\newcommand{\nAgeStarUnifShift}{99.2\%}
+\newcommand{\nAgeStarLogShift}{96.4\%}
+\newcommand{\nInjRawBig}{125/135}
+\newcommand{\nInjRawMid}{33/65}
+\newcommand{\nInjRawSmall}{0/51}
+\newcommand{\nInjRawShort}{121/134}
+\newcommand{\nInjRawShortLo}{0.85}
+\newcommand{\nInjRawTenN}{69}
+\newcommand{\nInjRawTenLo}{0.95}
+\newcommand{\nInjRawEightShort}{112/113}
+\newcommand{\nInjRawEightShortLo}{0.95}
+\newcommand{\nInjRawGap}{5 of 14}
+\newcommand{\nInjKept}{0.65}
+\newcommand{\nInjKeptLo}{0.56}
+\newcommand{\nInjKeptHi}{0.73}
+\newcommand{\nInjKeptShort}{0.77}
+\newcommand{\nInjKeptLong}{0.51}
+\newcommand{\nInjKeptTwoMin}{0.56}
+\newcommand{\nInjKeptFFI}{0.79}
+\newcommand{\nInjRawLost}{42}
+\newcommand{\nInjRawGainedw}{one}
+\newcommand{\nInjRawGainedW}{One}
+\newcommand{\nInjRawMiss}{137}
+\newcommand{\nInjRawMissPeak}{128}
+\newcommand{\nInjRawMissSdeLo}{5.7}
+\newcommand{\nInjRawMissSdeHi}{7.7}
+\newcommand{\nInjRawFour}{5/49}
+\newcommand{\nInjOldFour}{13/49}
+\newcommand{\nInjRawOwnPeakw}{one}
+\newcommand{\nInjRawOwnPeakW}{One}
+\newcommand{\nInjRawOwnP}{15.6}
+\newcommand{\nInjRawOwnSDE}{7.0}
+\newcommand{\nInjOldRstar}{1.30}
+\newcommand{\nInjOldRho}{0.83}
+\newcommand{\nInjShare}{0.80}
+\newcommand{\nInjOldRadPct}{4\%}
+\newcommand{\nInjRawTenLong}{8}
+\newcommand{\nMapN}{600}
+\newcommand{\nMapNcell}{24}
+\newcommand{\nMapRstar}{1.35}
+\newcommand{\nMapRho}{0.71}
+\newcommand{\nMapRec}{388}
+\newcommand{\nMapOwnw}{two}
+\newcommand{\nMapOwnW}{Two}
+\newcommand{\nMapPeakP}{31.5}
+\newcommand{\nMapPeakSDE}{6.9}
+\newcommand{\nShareLo}{0.64}
+\newcommand{\nShareHi}{0.87}
+\newcommand{\nMapUa}{96/96}
+\newcommand{\nMapUaLo}{0.96}
+\newcommand{\nMapUaN}{96}
+\newcommand{\nMapUaPct}{100\%}
+\newcommand{\nMapUb}{144/144}
+\newcommand{\nMapUbLo}{0.97}
+\newcommand{\nMapUbN}{144}
+\newcommand{\nMapUbPct}{100\%}
+\newcommand{\nMapUc}{190/192}
+\newcommand{\nMapUcLo}{0.96}
+\newcommand{\nMapUcN}{192}
+\newcommand{\nMapUcPct}{99\%}
+\newcommand{\nMapUd}{43/48}
+\newcommand{\nMapUdLo}{0.79}
+\newcommand{\nMapUdN}{48}
+\newcommand{\nMapUdPct}{90\%}
+\newcommand{\nMapUe}{33/96}
+\newcommand{\nMapUeLo}{0.26}
+\newcommand{\nMapUeN}{96}
+\newcommand{\nMapUePct}{34\%}
+\newcommand{\nMapUf}{31/48}
+\newcommand{\nMapUfLo}{0.51}
+\newcommand{\nMapUfN}{48}
+\newcommand{\nMapUfPct}{65\%}
+\newcommand{\nMapKeptLo}{0.46}
+\newcommand{\nMapKeptHi}{0.71}
+\newcommand{\nSingN}{800}
+\newcommand{\nSingNcell}{200}
+\newcommand{\nSingPlo}{32}
+\newcommand{\nSingPhi}{184}
+\newcommand{\nSingSix}{25/200}
+\newcommand{\nSingSixPct}{12\%}
+\newcommand{\nSingSixLo}{8\%}
+\newcommand{\nSingSixHi}{18\%}
+\newcommand{\nSingSixTr}{26/519}
+\newcommand{\nSingSixTrPct}{5\%}
+\newcommand{\nSingEight}{57/200}
+\newcommand{\nSingEightPct}{28\%}
+\newcommand{\nSingEightLo}{23\%}
+\newcommand{\nSingEightHi}{35\%}
+\newcommand{\nSingEightTr}{72/474}
+\newcommand{\nSingEightTrPct}{15\%}
+\newcommand{\nSingTen}{123/200}
+\newcommand{\nSingTenPct}{62\%}
+\newcommand{\nSingTenLo}{55\%}
+\newcommand{\nSingTenHi}{68\%}
+\newcommand{\nSingTenTr}{198/463}
+\newcommand{\nSingTenTrPct}{43\%}
+\newcommand{\nSingTwelve}{169/200}
+\newcommand{\nSingTwelvePct}{84\%}
+\newcommand{\nSingTwelveLo}{79\%}
+\newcommand{\nSingTwelveHi}{89\%}
+\newcommand{\nSingTwelveTr}{372/468}
+\newcommand{\nSingTwelveTrPct}{79\%}
+\newcommand{\nSingInData}{90\%}
+\newcommand{\nSingZreal}{7.7}
+\newcommand{\nSingNreal}{12}
+\newcommand{\nSingTenTop}{14\%}
+\newcommand{\nSingTwelveTop}{66\%}
+\newcommand{\nPinN}{21}
+\newcommand{\nPinNsurv}{8}
+\newcommand{\nPinYr}{3\,000}
+\newcommand{\nPinOrbits}{94\,000}
+\newcommand{\nPinAlo}{0.020}
+\newcommand{\nPinAhi}{0.100}
+\newcommand{\nPinAsurv}{0.048}
+\newcommand{\nPinPsurv}{3.4}
+\newcommand{\nPinAlost}{0.052}
+\newcommand{\nPinTlost}{622}
+\newcommand{\nPinAmarg}{0.052}
+\newcommand{\nPinPmarg}{3.9}
+\newcommand{\nPinTmarg}{622}
+\newcommand{\nPinAfast}{0.056}
+\newcommand{\nPinPfast}{4.3}
+\newcommand{\nPinEmaxOuter}{0.09}
+\newcommand{\nPinEmaxRest}{0.06}
+\newcommand{\nPinHWa}{0.048}
+\newcommand{\nPinHWp}{3.5}
+\newcommand{\nStabCinPyr}{9}
+\newcommand{\nTessSpanYr}{7.9}
+\newcommand{\nStabInA}{0.18}
+\newcommand{\nStabInB}{0.20}
+\newcommand{\nStabInPA}{24}
+\newcommand{\nStabInPB}{28}
+\newcommand{\nStabInT}{10}
+\newcommand{\nFixMAb}{0.107}
+\newcommand{\nFixMB}{0.271}
+\newcommand{\nFixMAbPct}{4\%}
+\newcommand{\nFixMBPct}{3\%}
+\newcommand{\nFixRatePct}{2\%}
+\newcommand{\nKozaiEmaxFirstM}{0.36}
+\newcommand{\nKozaiTAFirstM}{778}
+\newcommand{\nKozaiTBFirstM}{624}
+\newcommand{\nApsRateFirstM}{0.29}
+\newcommand{\nEccMimicMaxBigFirstM}{0.04\%}
+\newcommand{\nFixAflip}{0.64}
+\newcommand{\nFixTflip}{8\,110}
+\newcommand{\nStabAoutFirstM}{0.62}
+\newcommand{\nPinEmargFirstM}{0.41}
+\newcommand{\nFixNflipw}{two}
+\newcommand{\nFixNflipW}{Two}
+\newcommand{\nSingPhiOld}{153}
+\newcommand{\nSingTwelveOld}{186/200}
+\newcommand{\nCmdCalSingleLowOld}{48\%}
+\newcommand{\nCmdCalSingleAboveOld}{33\%}
+\newcommand{\nFvPriStarR}{54.6\%}
+\newcommand{\nFvPriGPR}{20.9\%}
+\newcommand{\nFvPriBDR}{24.5\%}
+\newcommand{\nFvKonlyBD}{2.5\%}
+\newcommand{\nFvKonlyBDlo}{0.2\%}
+\newcommand{\nFvKonlyBDhi}{7.3\%}
+\newcommand{\nFvStarFlame}{99.3\%}
+\newcommand{\nFvAgeGPFlame}{0.68\%}
+\newcommand{\nFvAgeBDFlame}{0.01\%}
+\newcommand{\nFvStarFlameSys}{99.1\%}
+\newcommand{\nFvStarFlameShift}{99.5\%}
+\newcommand{\nFvAgeStarAdFlame}{$>$99.99\%}
+\newcommand{\nFvAgeGPAdFlame}{$<$0.0001\%}
+\newcommand{\nFvAgeBDAdFlame}{0.001\%}
+\newcommand{\nFvStarUnif}{99.0\%}
+\newcommand{\nFvAgeGPUnif}{0.67\%}
+\newcommand{\nFvAgeBDUnif}{0.31\%}
+\newcommand{\nFvStarUnifSys}{98.8\%}
+\newcommand{\nFvStarUnifShift}{99.3\%}
+\newcommand{\nFvAgeStarAdUnif}{99.88\%}
+\newcommand{\nFvAgeGPAdUnif}{$<$0.0001\%}
+\newcommand{\nFvAgeBDAdUnif}{0.12\%}
+\newcommand{\nFvStarLog}{95.7\%}
+\newcommand{\nFvAgeGPLog}{0.76\%}
+\newcommand{\nFvAgeBDLog}{3.48\%}
+\newcommand{\nFvStarLogSys}{95.3\%}
+\newcommand{\nFvStarLogShift}{96.5\%}
+\newcommand{\nFvAgeStarAdLog}{98.9\%}
+\newcommand{\nFvAgeGPAdLog}{$<$0.0001\%}
+\newcommand{\nFvAgeBDAdLog}{1.1\%}
+\newcommand{\nFvAgeSysDelta}{0.5}
+\newcommand{\nFvMcSeedsLogw}{four}
+\newcommand{\nFvMcSeedsLogW}{Four}
+\newcommand{\nFvMcSeedsw}{six}
+\newcommand{\nFvMcSeedsW}{Six}
+\newcommand{\nFvMcErr}{0.02}
+\newcommand{\nFvIsoLogMax}{2.1\%}
+\newcommand{\nFvIsoLinMax}{4.7\%}
+\newcommand{\nFvIsoLinShift}{0.07}
+\newcommand{\nFvBHRthirteen}{0.156}
+\newcommand{\nFvMbRadAbout}{0.12}
+\newcommand{\nFvYoungPriLog}{37.4\%}
+\newcommand{\nFvHthreeDGlo}{0.3}
+\newcommand{\nFvHthreeDGmed}{1.0}
+\newcommand{\nFvHthreeDGhi}{1.8}
+\newcommand{\nFvHthreeN}{271\,299}
+\newcommand{\nFvHthreeMtwo}{0.20}
+\newcommand{\nFvPonFmass}{99\%}
+\newcommand{\nFvHaltColFactor}{10}
+\newcommand{\nFvHaltColNoExtLo}{2}
+\newcommand{\nFvHaltColNoExtHi}{5}
+\newcommand{\nFvPostEven}{95.2\%}
+\newcommand{\nFvJitAd}{2.8}
+\newcommand{\nFvMtic}{1.31}
+\newcommand{\nFvMticErr}{0.22}
+\newcommand{\nFvPfaintZero}{95\%}
+\newcommand{\nFvPfaintZeroRaw}{81\%}
+\newcommand{\nFvPhN}{eight}
+\newcommand{\nFvInAall}{0.048}
+\newcommand{\nFvInPall}{3.43}
+\newcommand{\nFvInAmix}{0.052}
+\newcommand{\nFvInKmixw}{two}
+\newcommand{\nFvInPmix}{3.9}
+\newcommand{\nFvInLostYr}{3}
+\newcommand{\nFvAAlo}{0.24}
+\newcommand{\nFvAAhi}{0.70}
+\newcommand{\nFvAPlo}{37}
+\newcommand{\nFvAPhi}{184}
+\newcommand{\nFvAOther}{at 0.20, 0.22 and 0.72\,au two, seven and one of the eight survive}
+\newcommand{\nFvATin}{750}
+\newcommand{\nFvATout}{440}
+\newcommand{\nFvAInZero}{0.18}
+\newcommand{\nFvAInZeroP}{24}
+\newcommand{\nFvAInLostYr}{10}
+\newcommand{\nFvAInMixA}{0.20 and 0.22}
+\newcommand{\nFvAInMixP}{28 and 32}
+\newcommand{\nFvAInMixK}{two and seven}
+\newcommand{\nFvInAlost}{0.056}
+\newcommand{\nFvInPlost}{4.3}
+\newcommand{\nFvBAhi}{0.28}
+\newcommand{\nFvBOther}{at 0.30 and 0.32\,au four and one of the eight survive}
+\newcommand{\nFvCAlo}{5.2}
+\newcommand{\nFvCAmax}{12}
+\newcommand{\nFvCOther}{on the five orbits from 4.2 to 5.0\,au between one and all eight survive}
+\newcommand{\nFvCPallYr}{9}
+\newcommand{\nFvCPanyYr}{6}
+\newcommand{\nFvCAany}{4.2}
+\newcommand{\nFvHWpct}{15\%}
+\newcommand{\nFvLostAll}{454}
+\newcommand{\nFvRunsAll}{1\,064}
+\newcommand{\nFvLostEarly}{310}
+\newcommand{\nFvLostLatew}{six}
+\newcommand{\nFvLostLateW}{Six}
+\newcommand{\nFvLostEarlyPct}{68\%}
+\newcommand{\nFvResA}{0.64}
+\newcommand{\nFvResEmax}{0.33}
+\newcommand{\nFvResNeigh}{0.15}
+\newcommand{\nFvResRatio}{4.9}
+\newcommand{\nFvNinthN}{144}
+\newcommand{\nFvTtvN}{96}
+\newcommand{\nFvTtvLo}{0.96}
+\newcommand{\nFvTtvSix}{20/24}
+\newcommand{\nFvTtvSixLin}{20/24}
+\newcommand{\nFvTtvSplit}{2.5}
+\newcommand{\nFvTtvRmsHi}{50}
+\newcommand{\nFvTtvMaxHi}{111}
+\newcommand{\nFvTtvMaxLow}{18}
+\newcommand{\nFvTtvEmax}{0.12}
+\newcommand{\nFvTtvSdeLower}{70}
+\newcommand{\nFvTtvSdeMed}{13.4}
+\newcommand{\nFvTtvSdeMedLin}{13.6}
+\newcommand{\nFvTtvNedgew}{six}
+\newcommand{\nFvTtvNedgeW}{Six}
+\newcommand{\nFvTtvNall}{120}
+\newcommand{\nFvTtvSdeDrop}{0.6}
+\newcommand{\nFvTtvSdeDropMax}{2.8}
+\newcommand{\nFvSdeSearch}{7.2}
+\newcommand{\nFvSdeInj}{6.9}
+\newcommand{\nFvBlsP}{31.53}
+\newcommand{\nFvBlsNbins}{12\,015}
+\newcommand{\nFvBlsBase}{99.6}
+\newcommand{\nFvSingSixPct}{12.5\%}
+\newcommand{\nFvSingEightPct}{28.5\%}
+\newcommand{\nFvSingTenPct}{61.5\%}
+\newcommand{\nFvSingTwelvePct}{84.5\%}
+\newcommand{\nFvSingDurLo}{11\%}
+\newcommand{\nFvSingDurHi}{19\%}
+\newcommand{\nFvSingLongPct}{40\%}
+\newcommand{\nFvSingDurMed}{9.5}
+\newcommand{\nFvQueryDate}{2026 December 4}
+\newcommand{\nFvPGPaltLo}{4\%}
+\newcommand{\nFvPGPaltHi}{49\%}
+\newcommand{\nFvPdetN}{240}
+\newcommand{\nFvNgNvalw}{seven}
+\newcommand{\nFvNgNvalW}{Seven}
+\newcommand{\nFvNgStep}{5}
+\newcommand{\nFvNgLo}{0.0003}
+\newcommand{\nFvNgHi}{5}
+\newcommand{\nFvNgTarget}{348.6}
+\newcommand{\nFvNgCtlMax}{183.6}
+\newcommand{\nFvNgAllAbove}{35}
+\newcommand{\nFvNgAllAbovePct}{5.8\%}
+\newcommand{\nFvNgPnn}{160.6}
+\newcommand{\nFvNgFell}{37}
+\newcommand{\nFvNgFallMed}{50}
+\newcommand{\nFvNgAbove}{33}
+\newcommand{\nFvNgRose}{2}
+\newcommand{\nFvNgBetween}{35}
+\newcommand{\nFvNgGridA}{0.039}
+\newcommand{\nFvNgGridB}{0.196}
+\newcommand{\nFvNgCostSingle}{66}
+\newcommand{\nFvNgCostOrbit}{5}
+\newcommand{\nFvNgClNw}{four}
+\newcommand{\nFvNgClNW}{Four}
+\newcommand{\nFvNgClLo}{234.6}
+\newcommand{\nFvNgClHi}{236.1}
+\newcommand{\nFvNgClNewLo}{123}
+\newcommand{\nFvNgClNewHi}{158}
+\newcommand{\nFvNgPassAll}{11}
+\newcommand{\nFvNgTgtCubic}{349}
+\newcommand{\nFvNgTgtScan}{365}
+\newcommand{\nFvTwoObsSix}{2.32}
+\newcommand{\nFvTwoErrSix}{0.38}
+\newcommand{\nFvTwoFSix}{2.28}
+\newcommand{\nFvTwoMSix}{0.16}
+\newcommand{\nFvTwoZSix}{5.6}
+\newcommand{\nFvTwoObsThirtyThree}{1.65}
+\newcommand{\nFvTwoErrThirtyThree}{0.14}
+\newcommand{\nFvTwoFThirtyThree}{1.85}
+\newcommand{\nFvTwoMThirtyThree}{0.34}
+\newcommand{\nFvTwoZThirtyThree}{9.3}
+\newcommand{\nFvTwoObsOneOhSeven}{1.19}
+\newcommand{\nFvTwoErrOneOhSeven}{0.11}
+\newcommand{\nFvTwoFOneOhSeven}{4.27}
+\newcommand{\nFvTwoMOneOhSeven}{0.36}
+\newcommand{\nFvTwoZOneOhSeven}{7.2}
+\newcommand{\nFvTwoObsOneOhEight}{1.81}
+\newcommand{\nFvTwoErrOneOhEight}{0.17}
+\newcommand{\nFvTwoFOneOhEight}{1.63}
+\newcommand{\nFvTwoMOneOhEight}{0.32}
+\newcommand{\nFvTwoZOneOhEight}{8.7}
+\newcommand{\nFvTwoFzMax}{1.5}
+\newcommand{\nFvTwoFzBad}{27}
+\newcommand{\nFvOccTwoMin}{0.72}
+\newcommand{\nFvOccFFI}{0.96}
+\newcommand{\nFvLDfac}{0.999}
+\newcommand{\nFvDepthMid}{11\,510}
+\newcommand{\nFvGTGtwo}{\ensuremath{+}13.34}
+\newcommand{\nFvGTsdTwo}{1.37}
+\newcommand{\nFvTnowNd}{3.89}
+\newcommand{\nFvTnowNdLo}{3.80}
+\newcommand{\nFvTnowNdHi}{3.99}
+\newcommand{\nFvTnowNdDiff}{9}
+\newcommand{\nFvTconstHarm}{3.86}
+\newcommand{\nFvDTgroundLo}{8}
+\newcommand{\nFvDTgroundHi}{10}
+\newcommand{\nFvTessCovD}{231}
+\newcommand{\nFvTessCovPct}{8\%}
+\newcommand{\nFvSecNinetyEight}{57}
+\newcommand{\nFvLostInner}{102}
+\newcommand{\nFvLostSixteen}{556}
+\newcommand{\nFvResNabovew}{five}
+\newcommand{\nFvResNaboveW}{Five}
+\newcommand{\nFvHWanyPct}{18\%}
+\newcommand{\nFvHWanyA}{0.32}
+\newcommand{\nFvHWstepPct}{10\%}
+\newcommand{\nFvInPup}{3.5}
+\newcommand{\nFvTtvDPlo}{2.8\%}
+\newcommand{\nFvTtvDPhi}{2.5\%}
+\newcommand{\nFvTtvSixMap}{18/24}
+\newcommand{\nFvTtvSixDiffw}{four}
+\newcommand{\nFvTtvSixDiffW}{Four}
+\newcommand{\nFvTtvSixDP}{2.2\%}
+\newcommand{\nFvTtvEreach}{0.11}
+\newcommand{\nFvTtvDurShort}{11\%}
+\newcommand{\nFvTtvDurLong}{12\%}
+\newcommand{\nFvTtvNlow}{79}
+\newcommand{\nFvTtvNhigh}{41}
+\newcommand{\nFvTtvBcopLo}{0.14}
+\newcommand{\nFvTtvBcopHi}{0.31}
+\newcommand{\nFvYoungPriUnif}{4.2\%}
+\newcommand{\nFvTessDurSpread}{19}
+\newcommand{\nFvTessDurMin}{3.73}
+\newcommand{\nFvTessDurMax}{4.05}
+\newcommand{\nFvDepSecThreeHarm}{1.22}
+\newcommand{\nFvDepSecThreePre}{1.20}
+\newcommand{\nFvGToddsTypHarm}{4.7}
+\newcommand{\nFvGToddsTypPre}{3.2}
+\newcommand{\nFvGTdurConstHarm}{3.86}
+\newcommand{\nFvGTdurConstPre}{3.73}
+\newcommand{\nFvGTdurDriftHarm}{3.47}
+\newcommand{\nFvGTdurDriftPre}{3.26}
+\newcommand{\nFvGToddsAvgHarm}{1.8}
+\newcommand{\nFvGToddsAvgPre}{1.6}
+\newcommand{\nFvPermSizeTog}{5.3\%}
+\newcommand{\nFvPermSizeRes}{4.8\%}
+\newcommand{\nFvDepOneOhSevenHarm}{1.08}
+\newcommand{\nFvDepOneOhSevenPre}{0.89}
+\newcommand{\nFvDepOthLo}{0.91}
+\newcommand{\nFvDepOthHi}{1.22}
+\newcommand{\nFvFAOneOhSeven}{0.65}
+\newcommand{\nFvPdetJerkN}{225}
+\newcommand{\nFvPdetJerkPct}{94\%}
+\newcommand{\nFvPostAstJerk}{97.2\%}
+\newcommand{\nFvPostRealJerk}{98.1\%}
+\newcommand{\nFvPriCompStarOne}{73.6\%}
+\newcommand{\nFvPriCompPlanetOne}{23.8\%}
+\newcommand{\nFvRVCtargetOwn}{6.9}
+\newcommand{\nFvPreGmid}{12.6}
+\newcommand{\nFvPreGegLo}{4}
+\newcommand{\nFvPreGegHi}{9}
+\newcommand{\nFvSaaoListw}{five}
+\newcommand{\nFvSaaoListW}{Five}
+\newcommand{\nFvSaaoLast}{2031 February}
+\newcommand{\nFvNinjPhasew}{four}
+\newcommand{\nFvNinjPhaseW}{Four}
+\newcommand{\nFvGTGlateTwo}{\ensuremath{-}0.83}
+\newcommand{\nSBdP}{0.011}
+\newcommand{\nSBpNarrow}{$4\times10^{-4}$}
+\newcommand{\nSBpWide}{$2\times10^{-4}$}
+\newcommand{\nRhoPredHzero}{0.77}
+\newcommand{\nLDFreeK}{0.1061^{+0.0042}_{-0.0054}}
+\newcommand{\nLDFreeB}{0.72^{+0.09}_{-0.15}}
+\newcommand{\nLDFreeRho}{1.12^{+0.66}_{-0.34}}
+\newcommand{\nLDFreeTdur}{3.73^{+0.15}_{-0.16}}
+\newcommand{\nLDFreeUone}{0.46^{+0.39}_{-0.32}}
+\newcommand{\nLDFreeUtwo}{0.15^{+0.40}_{-0.36}}
+\newcommand{\nLDFreeKpct}{$-1.2$\%}
+\newcommand{\nLDPriorK}{0.1070^{+0.0030}_{-0.0036}}
+\newcommand{\nLDPriorB}{0.76^{+0.05}_{-0.10}}
+\newcommand{\nLDPriorRho}{0.97^{+0.49}_{-0.24}}
+\newcommand{\nLDPriorTdur}{3.74^{+0.14}_{-0.16}}
+\newcommand{\nLDPriorUone}{0.24^{+0.10}_{-0.10}}
+\newcommand{\nLDPriorUtwo}{0.32^{+0.10}_{-0.10}}
+\newcommand{\nLDPriorKpct}{$-0.3$\%}
+\newcommand{\nLDChainMin}{54}
+\newcommand{\nLDFreeLRhone}{0.97}
+\newcommand{\nLDPriorLRhone}{0.99}
+\newcommand{\nLDFreePbright}{0.8\%}
+\newcommand{\nLDFreePbrightRaw}{3.1\%}
+\newcommand{\nHtwoLCPfix}{0.2\%}
+\newcommand{\nTglcScale}{1.34}
+\newcommand{\nTglcScaleErr}{0.25}
+\newcommand{\nTglcZ}{1.4}
+\newcommand{\nTglcKprec}{12\%}
+\newcommand{\nPrfKpct}{1.5\%}
+\newcommand{\nPrfGaussKpct}{2.5\%}
+\newcommand{\nPrfChiNew}{2.6}
+\newcommand{\nPrfChiOld}{13.2}
+\newcommand{\nPrfSsrLo}{2}
+\newcommand{\nPrfSsrHi}{8}
+\newcommand{\nPrfRatioLo}{0.4}
+\newcommand{\nPrfRatioHi}{0.8}
+\newcommand{\nPrfRatioCat}{0.56}
+\AtBeginDocument{\expandafter\let\csname internallinenumbers\endcsname\relax}
+\makeatletter
+\def\endacknowledgments{\egroup\unvbox\ackbox\vskip6pt}
+\makeatother
+
+\makeatletter\def\raggedcolumn@sw#1#2{#1}\makeatother
+\AtBeginDocument{\raggedbottom}
+\usepackage{etoolbox}
+\patchcmd{\enddeluxetable}{\null}{}{}{\errmessage{patch of enddeluxetable failed}}
+\patchcmd{\enddeluxetable}{\vspace*{24pt}}{\vspace*{6pt}}{}{\errmessage{patch of the space below tables failed}}
+\expandafter\patchcmd\csname enddeluxetable*\endcsname{\null}{}{}{\errmessage{patch of enddeluxetable* failed}}
+
+\relpenalty=10000 \binoppenalty=10000 \exhyphenpenalty=10000 \finalhyphendemerits=10000
+\AtBeginDocument{\relpenalty=10000 \binoppenalty=10000 \exhyphenpenalty=10000 \finalhyphendemerits=10000}
+\medmuskip=3mu \AtBeginDocument{\medmuskip=3mu}
+
+\newcommand{\headroom}[1]{\par\penalty0\relax\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\baselineskip \newpage\fi}
+\AtBeginDocument{\let\origsection\section \let\origsubsection\subsection
+  \renewcommand{\section}{\headroom{7}\origsection}\renewcommand{\subsection}{\headroom{5}\origsubsection}}
+
+\shorttitle{A Star Disguised as a Planet}
+\shortauthors{Tu\u{g}sat}
+\journalinfo{\today}
+\hypersetup{pdftitle={A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367},
+  pdfauthor={Arda Tu\u{g}sat}, pdfsubject={TESS, Gaia DR4, hierarchical triple star},
+  pdfkeywords={Trinary stars, Eclipsing binary stars, Astrometric binary stars, Spectroscopic binary stars, Low mass stars,
+  Transit photometry, F stars}}
+
+\begin{document}
+
+\title{A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of~the~Triple~TIC~317801367}
+
+\correspondingauthor{Arda Tu\u{g}sat}
+\author[0009-0006-8631-2727]{Arda Tu\u{g}sat}
+\affiliation{Independent researcher, Istanbul, T\"urkiye}
+\email{ardatugsat@gmail.com}
+
+\begin{abstract}
+The F-type star \target\ ($G=\nGmag$) dims by \nDepthPct\% for \nTdurMed\,h every 11.62\,d in eight \tess\ sectors from 2018 to 2026. The transiting body, Ab, has a radius of $\nRbJ\pm\nRbJErr\,\rjup$ (plus a systematic \nKtotPct), possible for a giant planet, a brown dwarf or a very-low-mass star. I weigh it with the epoch data of \gaia\ Data Release~4. The \nNrvGood\ epoch radial velocities vary with the period and phase of the transits with a semi-amplitude of $\nKfixPipe\pm\nKfixPipeErr$\,\kms\ (false-alarm probability at most \nRVCfap\ against \nNctlRV\ control stars), which gives Ab $\nMbPipe\pm\nMbPipeErr\,\msun$ for a circular orbit; the catalogue's spectroscopic orbit, found without the transits, has a period within \nGsbDP\ standard deviations of the \tess\ period. With its radius, Ab is a star with a probability above 95\% under every age prior tried. The epoch astrometry shows a \nPoutInt-day orbit of the photocentre, stronger than in any of \nNctlAst\ control stars: a third body, B, most probably an M dwarf of $\nMB\pm\nMBerr\,\msun$ at \nAout\,au. \gaia\ also observed a transit in 2017. The orbits are inclined to each other by at least $\nImutMin\pm\nImutMinErr^\circ$, so the inner orbit precesses with a period of \nNodLo--\nNodHi\,yr in three-body integrations, and the transits are a passing phase. This case shows how \gaia\ DR4 epoch velocities, with the period and phase fixed by the transits, can tell stellar companions from planets among Jupiter-sized transiting bodies of stars as faint as $G\approx13$.
+\end{abstract}
+
+\keywords{Trinary stars (1714) --- Eclipsing binary stars (444) --- Astrometric binary stars (79) --- Spectroscopic binary stars (1557) --- Low mass stars (2050) --- Transit photometry (1709) --- F stars (519)}
+
+\section{Introduction} \label{sec:intro}
+
+A transit gives the radius of the transiting body relative to its star, but not its mass. Giant planets, brown dwarfs and stars of about a tenth of a solar mass have nearly the same radius \citep{chen2017,chabrier2023}, so a Jupiter-sized transiting candidate can be any of the three. Among 129 giant-planet candidates of \emph{Kepler} with periods below 400\,d that were followed with radial velocities, $54.6\pm6.5$\% were not planets \citep{santerne2016}. To tell the classes apart the body has to be weighed, usually with velocities obtained for that purpose. Where \gaia\ DR3 already held a spectroscopic orbit at the transit period, it answered the question without new observations: such catalogue orbits exposed about 130 candidates of \tess\ and K2 as eclipsing binaries \citep{tarrants2023} and gave the masses of transiting brown dwarfs and very-low-mass stars \citep{schmidt2023}. A catalogue orbit exists, however, only where the pipeline detected the motion without knowing the period.
+
+On 2026 December 2 the \gaia\ mission \citep{prusti2016} published its fourth data release \citep[DR4;][]{gaia2026}, which contains, for all sources, the epoch data behind the catalogue: the individual positions \citep{hernandez2026}, the radial velocities and spectra of the Radial Velocity Spectrometer \citep[RVS;][]{blomme2026}, and the photometry. At $G\approx13$ a single RVS velocity is uncertain by several \kms. That is too coarse for a planet, which moves a star of $1.25\,\msun$ by at most \nKintroPlanet\,\kms\ on an 11.6-day orbit, but a star of a tenth of a solar mass moves it by about \nKintroStar\,\kms, which several dozen epochs can detect.
+
+This paper applies these data to \target, an F star with an 11.62-day transit that I found in \tess\ data. The epoch velocities weigh the transiting body and show that it is a star (Section~\ref{sec:ab}), and the epoch astrometry shows a third body, most probably a star, on a 2.2-year orbit (Section~\ref{sec:orbit}). Data of this kind offer many models and thresholds to choose from, so both detections are judged against control stars that pass through the same analysis, with the test, its threshold and the selection of the controls fixed before the release; the rest of the analysis was designed with the data in hand (Section~\ref{sec:limits}). Table~\ref{tab:system} summarises the result.
+
+\begin{deluxetable*}{R{5.9cm}R{7.6cm}R{3.2cm}}[t!]
+\tabletypesize{\small}
+\tablecaption{The components and orbits of \target\label{tab:system}}
+\tablehead{\colhead{Parameter} & \colhead{Value} & \colhead{Source}}
+\startdata
+\multicolumn{3}{c}{\textit{Aa: the F star}} \\
+\gaia\ DR3/DR4 source; 2MASS & 2991678303464551808; J05564698$-$1714561 & \gaia; 2MASS \\
+$\alpha$, $\delta$ (J2000) & 05:56:46.99, $-$17:14:56.2 & 2MASS \\
+$G$; $G_{\rm BP}-G_{\rm RP}$; $G_{\rm RVS}$; $T$ & \nGmag; \nBPRP; \nGrvs; 12.720 & \gaia; TIC \\
+$T_{\rm eff}$ (K) & \nTeffAdopt\ adopted (GSP-Phot \nTeffPhot, GSP-Spec \nTeffSpec, FLAME \nTeffFlame) & \gaia; Section~\ref{sec:star} \\
+$[{\rm M/H}]$ & \nMHphot\ (GSP-Phot); \nMHspec\ (GSP-Spec) & \gaia \\
+Parallax (mas); distance (pc) & \nPlxCorr; $\nDist\pm\nDistErr$ (uncorrected: $\nDistRaw\pm\nDistRawErr$) & Section~\ref{sec:star} \\
+$R_\star$ ($\rsun$); $M_\star$ ($\msun$) & $\nRstar\pm\nRstarErr$; $\nMstar\pm\nMstarErr$ & Section~\ref{sec:star} \\
+Mean density (g\,cm$^{-3}$); $L_\star$ ($L_\odot$) & \nRhoStar; $\nLstar\pm\nLstarErr$ (at \nTeffPhot\,K) & Section~\ref{sec:star} \\
+Age (Gyr) & \nAgeFlame\ (\nAgeFlameLo--\nAgeFlameHi), poorly constrained & \gaia\ FLAME \\
+Systemic velocity $\gamma$ (\kms) & $\nGamma\pm\nGammaErr$ & Section~\ref{sec:kexp} \\
+RUWE of the single-star fit, DR3; DR4 & \nRuweDRthree; \nRuwe & \gaia \\
+\multicolumn{3}{c}{\textit{Inner orbit (Aa--Ab)}} \\
+Period $P$ (d) & $\nPval\pm\nPerr$ & Section~\ref{sec:ttv} \\
+Mid-transit time $T_0$ (BJD$_{\rm TDB}$) & $\nTzero\pm\nTzeroerr$ & Section~\ref{sec:ttv} \\
+Inclination $i_{\rm in}$ (deg) & $\nInc$, or $180^\circ$ minus this & Section~\ref{sec:fit} \\
+Semi-amplitude of Aa, $K$ (\kms) & $\nKfixPipe\pm\nKfixPipeErr$ & Section~\ref{sec:kexp} \\
+Semi-major axis $a_{\rm in}$ (au) & $\nAin\pm\nAinErr$ & Kepler's third law \\
+Eccentricity & not measured; \nPeccLo--\nPeccHi\ probability of $e>0.2$ & Section~\ref{sec:nature} \\
+\multicolumn{3}{c}{\textit{Ab: the transiting star}} \\
+Mass $M_{\rm Ab}$ ($\msun$) & $\nMbPipe\pm\nMbPipeErr$ (dynamical); $\nMbComb\pm\nMbCombErr$ (with radius and models) & Section~\ref{sec:nature} \\
+Radius $R_{\rm Ab}$ & $\nRb\pm\nRbErr\,\rsun=\nRbJ\pm\nRbJErr\,\rjup$, plus a systematic \nKtotPct & Section~\ref{sec:nature} \\
+Probability of being a star & $\geq$\nFvStarUnif\ (uniform age prior), $\geq$\nFvStarLog\ (least favourable) & Table~\ref{tab:class} \\
+\multicolumn{3}{c}{\textit{Outer orbit (A--B) and B}} \\
+Period $P_{\rm out}$ (d) & $\nPout\pm\nPoutErr$ & Section~\ref{sec:orbit} \\
+Photocentre semi-major axis $a_0$ (mas) & $\nAphot\pm\nAphotErr$ & Section~\ref{sec:orbit} \\
+Eccentricity $e_{\rm out}$; inclination $i_{\rm out}$ (deg) & $\nEout\pm\nEoutErr$; $\nIout\pm\nIoutErr$ & Section~\ref{sec:orbit} \\
+Ascending node $\Omega_{\rm out}$ (deg) & \nOmOutAsc\ (the velocities exclude \nOmOut) & Section~\ref{sec:kexp} \\
+Semi-major axis $a_{\rm out}$ (au); $a_{\rm out}/a_{\rm in}$ & $\nAout\pm\nAoutErr$; \nAratio & Section~\ref{sec:mb} \\
+Mass $M_{\rm B}$ ($\msun$) & $\nMB\pm\nMBerr$ if B is faint & Section~\ref{sec:mb} \\
+Probability that B is a bright star instead & \nPbright\ (\nPbrightOneLo--\nPbrightOneHi\ with one choice changed) & Section~\ref{sec:hone} \\
+\multicolumn{3}{c}{\textit{Geometry and dynamics}} \\
+Mutual inclination $i_{\rm mut}$ (deg) & $\geq\nImutMin\pm\nImutMinErr$ & Section~\ref{sec:imut} \\
+Nodal precession period (yr); share with transits & \nNodLo--\nNodHi; \nFracEclLo--\nFracEclHi & Section~\ref{sec:prec} \\
+\enddata
+\tablecomments{Errors are 68\% intervals. The parallax is that of the orbital fit with the tentative bias of the catalogue subtracted; every result is also computed without that correction. The two ranges from three-body integrations are envelopes of the 68\% intervals of three sets of integrations.}
+\end{deluxetable*}
+
+\headroom{7.5}
+\section{Observations} \label{sec:data}
+
+\subsection{\tess} \label{sec:tessdata}
+
+I found the signal in a box-least-squares search \citep{kovacs2002} of the 2-min light curves of the Transiting Exoplanet Survey Satellite \citep[\tess;][]{ricker2015} from its Science Processing Operations Center \citep[SPOC;][]{jenkins2016}, corrected for instrumental systematics (PDCSAP), of 4\,575 dwarf stars observed in at least two of Sectors~105--108. The light curves were detrended with a 0.5-d biweight filter \citep{hippke2019wotan}, cleaned of fast rotational modulation and flares, and binned to 10\,min; the search covered periods from 0.3\,d to the smaller of 40\,d and half the baseline and recovered 171 of the 196 known hosts of \tess\ Objects of Interest \citep[TOIs;][]{guerrero2021} in the sample. It flagged the red dwarf \mdwarf\ in Sectors~107 and 108 at $P=11.6218$\,d with a diluted depth of 6945\,ppm and a signal-to-noise ratio of 12.3. The search ephemeris predicted dips in the 2018 and 2020 data of the same star (Sectors~6 and 33), which played no part in the detection, and both sectors show them.
+
+The dips are on the F star \target, which was never a 2-min target and lies $\nMdSep''$ (about one \tess\ pixel) from the red dwarf. \tess\ observed the field in eight sectors (Table~\ref{tab:obs}), and the transit is seen in each of them (Figure~\ref{fig:sectors}). For Sectors~6, 33, 107 and 108 I extracted photometry with custom apertures on the F star from the SPOC target pixel files of the red dwarf, and for Sectors~87, 98, 109 and 110 from $11\times11$-pixel cutouts of the full-frame images (FFIs) made with TESScut \citep{brasseur2019}, at a cadence of 200\,s. The FFI light curves of the F star from QLP \citep{huang2020}, GSFC-ELEANOR-LITE \citep{powell2022} and TGLC \citep{han2023} served as checks. All data were accessed with Lightkurve \citep{lightkurve2018}. Every aperture contains light from the red dwarf, whose starspot modulation ($P_{\rm rot}=0.452$\,d) remains in the light curves of the transit fit with a half-amplitude of \nSpotLeftLo--\nSpotLeftHi\ parts per thousand (ppt) of the flux of the F star. I clipped flares and isolated points more than $8\sigma$ below the median.
+
+\begingroup\setlength{\tabcolsep}{2.0pt}
+\begin{deluxetable*}{lccc@{\hspace{8pt}}ccc}[t!]
+\tablecaption{\tess\ data used for \target\label{tab:obs}}
+\tablehead{\colhead{Sector} & \colhead{Data span (UT)} & \colhead{Cadence} & \colhead{Source} & \colhead{Points} & \colhead{Scatter (ppm)\tablenotemark{a}} & \colhead{Transits}}
+\startdata
+6   & 2018-12-15 -- 2019-01-06 & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,582 & 3961 & 2 \\
+33  & 2020-12-18 -- 2021-01-13 & 2 min & SPOC TPF of \mdwarf, custom aperture & 17\,454 & 5394 & 2 \\
+87  & 2024-12-18 -- 2025-01-14 & 200 s & TESScut FFI, 3-pixel aperture & 11\,168 & 4051 & 2 \\
+98  & 2025-11-09 -- 2026-01-05 & 200 s & TESScut FFI, 3-pixel aperture & 23\,824 & 4632 & 4 \\
+107 & 2026-08-12 -- 2026-09-07\tablenotemark{b} & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,680 & 4712 & 2 \\
+108 & 2026-09-07 -- 2026-10-04 & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,416 & 4385 & 2 \\
+109 & 2026-10-05 -- 2026-10-31 & 200 s & TESScut FFI, 4-pixel aperture & 11\,173 & 3958 & 2 \\
+110 & 2026-11-01 -- 2026-11-19 & 200 s & TESScut FFI, 2-pixel aperture & 6\,919 & 4297 & 2 \\
+\enddata
+\tablenotetext{a}{Robust scatter ($1.4826\times$ the median absolute deviation) at native cadence after detrending; the points are counted before detrending.}
+\tablenotetext{b}{Sector~107 began on 2026 August 9; the 2-min light curve used here starts at BTJD 4264.8 (BTJD is BJD$_{\rm TDB}-2\,457\,000$).}
+\tablecomments{Sector~98 lasted \nFvSecNinetyEight\,d, twice the usual length, and holds four transits.}
+\end{deluxetable*}
+\endgroup
+
+\subsection{\gaia\ DR4} \label{sec:dr4data}
+
+For \target\ DR4 contains \nNccd\ along-scan positions from \nNastTr\ crossings of the focal plane over \nAstSpanYr\,yr \citep{hernandez2026}; \nNrv\ RVS velocities over \nRVspanYr\,yr, of which \nNrvGood\ are valid and not marked as outliers (median uncertainty \nRVmedErr\,\kms), and the \nNspec\ epoch spectra behind them, each with a signal-to-noise ratio of about \nSpecSNR\ per sample \citep{blomme2026}; \nNphotG\ measurements in $G$, most of them with blue and red photometry; and the one-dimensional images of \nImgN\ CCD crossings. For comparison I took the same products for two sets of control stars, in the order of the random index of the catalogue. For the astrometry these are \nNctlAst\ stars within $6^\circ$ whose $G$ and $G_{\rm BP}-G_{\rm RP}$ lie within 0.15\,mag of the target's, with parallaxes of 0.8--2.0\,mas and a renormalised unit weight error \citep[RUWE;][]{lindegren2021} below 1.4; for the velocities, \nNctlRV\ stars within $10^\circ$ and 0.3\,mag in $G$ with at least ten RVS epochs.
+
+The DR4 catalogue reaches a verdict of its own, without knowledge of the transits \citep{gaia2026}. It lists two orbits for \target: an astrometric orbit with $P=\nGorbP\pm\nGorbPerr$\,d, a photocentre semi-major axis of $\nGorbA\pm\nGorbAerr$\,mas, $e=\nGorbE\pm\nGorbEerr$ and $i=\nGorbI\pm\nGorbIerr^\circ$ (significance \nGorbSig), and a single-lined spectroscopic orbit with $P=\nGsbP\pm\nGsbPerr$\,d, a semi-amplitude of $\nGsbK\pm\nGsbKerr$\,\kms\ and $e=\nGsbE\pm\nGsbEerr$ (significance \nGsbSig). A combined astrometric and spectroscopic solution of the outer orbit has $P=\nGrtbP\pm\nGrtbPerr$\,d and $e=\nGrtbE\pm\nGrtbEerr$. The uncertainties of these solutions were rescaled after the fits, and spurious spectroscopic orbits are still expected in DR4 \citep{fabricius2026}. I use the catalogue orbits as checks of my analysis by an independent pipeline, on the same data.
+
+\section{The F star and its transit} \label{sec:transit}
+
+\subsection{Which star is dimmed} \label{sec:host}
+
+\mdwarf\ is a foreground red dwarf ($G=\nMdG$, \nMdDist\,pc) that rotates in 0.452\,d; the F star lies inside every aperture centred on it. Four tests place the dimming on the F star (Figures~\ref{fig:sectors} and \ref{fig:pixel}). (i) In the four 2-min sectors the per-pixel regression of the flux on the rotation signal peaks on the red dwarf, whereas the flux-weighted centroid of the out-of-transit minus in-transit image \citep[cf.][]{bryson2013} lies 0.02--0.22 pixels from the F star and about one pixel from the red dwarf. (ii) A Gaussian point-spread function (PSF) fitted to the difference image with a free position lands $1.2$--$3.6''$ from the F star, and placing the flux loss on any other catalogued star within $2'$ worsens the fit by $\Delta\chi^2\geq1405$ (summed over the four sectors). (iii) The ratio of the transit depths in two apertures that weight the two stars differently agrees with the prediction for the F star in Sectors~6, 33 and 108 (within \nFvTwoFzMax\ times its error) and lies \nFvTwoZSix--\nFvTwoZThirtyThree\ errors from that for the red dwarf; in Sector~107 the model of the scene fails, and I draw no conclusion from it, but the share of the F star in that aperture from the same model, $f_A=\nFvFAOneOhSeven$ (Section~\ref{sec:fit}), is not wrong by a comparable factor: after the correction for it the depth of Sector~107 is \nFvDepOneOhSevenHarm\ and \nFvDepOneOhSevenPre\ times the adopted depth in two reductions, against \nFvDepOthLo--\nFvDepOthHi\ in the other three sectors. (iv) The QLP light curves of the F star show 1.0--1.2\% dips at the predicted times.
+
+The transit shape (Section~\ref{sec:fit}) also measures a density, $3\pi(a/R_\star)^3/(GP^2)=\nRhoTr$\,g\,cm$^{-3}$ \citep{seager2003}. For a circular orbit this is $(M_\star+M_{\rm Ab})/(\frac{4}{3}\pi R_\star^3)$, for which the F star and Ab predict \nRhoPredHzero\,g\,cm$^{-3}$, whereas a transit of the red dwarf would give about 10\,g\,cm$^{-3}$. These tests confine the source to within about $3''$ of the F star. A bound companion closer than that is the subject of Section~\ref{sec:alt}.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures/fig_sectors.pdf}
+\caption{The transit of \target\ in all eight \tess\ sectors, folded on the ephemeris of Table~\ref{tab:transit}. Grey: native cadence; black: 20-min bins. The apertures contain different amounts of light from the red dwarf, so the depths differ between panels. The shaded band marks the fitted transit duration. The transits of Sectors~109 and 110 were held out of the test ephemeris of Section~\ref{sec:ttv}.\label{fig:sectors}}
+\end{figure*}
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures/fig_pixel.pdf}
+\caption{Pixel maps of the four 2-min sectors, from the target pixel files of \mdwarf. Top row: per-pixel regression coefficient of the flux on the 0.452-d rotation template (signed, normalised to the maximum). Bottom row: per-pixel transit signal-to-noise ratio (out of transit minus in transit). Red $\times$: \mdwarf; white $+$: \target; magenta square: flux-weighted centroid of the transit signal. Each panel shows $6\times6$ \tess\ pixels of $21''$; the axes are detector columns and rows, so the orientation on the sky differs between sectors. The starspot signal is centred on the red dwarf and the transit on the F star.\label{fig:pixel}}
+\end{figure*}
+
+\subsection{The F star} \label{sec:star}
+
+No ground-based spectrum of \target\ exists, so its parameters come from \gaia\ DR4 (Table~\ref{tab:system}). The three temperatures of DR4, \nTeffPhot\,K from the low-resolution spectrophotometry \citep[GSP-Phot;][]{creevey2026ap}, \nTeffSpec\,K (\nTeffSpecLo--\nTeffSpecHi) from the RVS spectrum \citep[GSP-Spec;][]{palicio2026} and \nTeffFlame\,K from the evolutionary fit \citep[FLAME;][]{creevey2026}, agree within their errors; I adopt \nTeffAdopt\,K, an F5--F6 dwarf \citep{pecaut2013}. The parallax of a star on an orbit has to be fitted together with the orbit: my fit gives $\nPlxOrb\pm\nPlxOrbErr$\,mas and the catalogue orbit $\nPlxCat\pm\nPlxCatErr$\,mas, against $\nPlxSingle\pm\nPlxSingleErr$\,mas from the single-star solution. Subtracting the tentative bias of the catalogue for this source, \nPlxBias\,mas, as \citet{fabricius2026} recommend, gives \nPlxCorr\,mas and $\nDist\pm\nDistErr$\,pc. Because the correction is tentative, every result is also computed without it ($\nDistRaw\pm\nDistRawErr$\,pc, all radii \nRadRawPct\ larger), and both are given where they differ. Scaled to the adopted distance, the GSP-Phot radius is $R_\star=\nRstar\pm\nRstarErr\,\rsun$. I adopt $M_\star=\nMstar\pm\nMstarErr\,\msun$, which covers the FLAME (\nMflame), GSP-Phot (\nMphot) and \tess\ Input Catalog \citep[\nFvMtic;][]{stassun2019} values, and gives a mean density of \nRhoStar\,g\,cm$^{-3}$. The luminosity is $\nLstar\pm\nLstarErr\,L_\odot$ at the GSP-Phot temperature. The age is poorly constrained: FLAME gives \nAgeFlame\,Gyr (\nAgeFlameLo--\nAgeFlameHi), and a second FLAME fit from the spectroscopic parameters, flagged as poor, gives \nAgeFlameSpec\,Gyr. All these fits assume a single star; if B is faint, the two companions add about \nLightBoth\ of the light.
+
+The extinction matters only for the colour test of Section~\ref{sec:hone}. GSP-Phot gives the star $A_G=\nAG$\,mag, close to the whole line of sight in the dust map of \citet{schlafly2011}. The \nExtNbN\ F and G stars within $\nExtRadius^\circ$ on the sky and 75\,pc in distance have a lower median, $\nExtNbMed\pm\nExtNbErr$\,mag, and the GSP-Spec temperature, which does not depend on the extinction, implies $A_G=\nExtFromTeff$ (\nExtFromTeffLo--\nExtFromTeffHi) for a single star.
+
+\subsection{Transit model} \label{sec:fit}
+
+I fitted the four 2-min sectors after removing the light of the other stars from each aperture. If $f_A$ is the share of the aperture flux that comes from the F star, from a Gaussian PSF model of the scene, a measured relative flux $f_{\rm obs}$ corresponds to
+\begin{equation}
+f_{\rm true}=1-\frac{1-f_{\rm obs}}{f_A} \label{eq:dil}
+\end{equation}
+on the F star alone. The model is batman \citep{kreidberg2015}, supersampled three times over the 2-min exposure, with a circular orbit and quadratic limb darkening fixed at $(u_1,u_2)=(0.22,0.31)$ for a 6500\,K dwarf in the \tess\ band \citep{claret2017}. The free parameters are the mid-transit time, $P$, the radius ratio $k=R_{\rm Ab}/R_\star$, the impact parameter $b$, $\log_{10}$ of the density and a white-noise term, all with uniform priors, sampled with emcee \citep{foremanmackey2013} (40 walkers, 8000 steps, the first 3000 discarded; the kept chain is \nAcorrLo--\nAcorrHi\ autocorrelation times long). Table~\ref{tab:transit} and Figure~\ref{fig:fit} give the result. The transit is flat-bottomed and not grazing: no posterior sample has $b>1-k$. Its $a/R_\star=\nAR$ agrees with $\nARkep\pm\nARkepErr$ from Kepler's third law and the masses and radius of Table~\ref{tab:system}.
+
+Because limb darkening was fixed, I repeated the fit with it free. With $q_1$ and $q_2$ uniform between 0 and 1 \citep{kipping2013}, which allows every physical quadratic law, the fit gives $k=\nLDFreeK$, $b=\nLDFreeB$ and a density of $\nLDFreeRho$\,g\,cm$^{-3}$ (with $u_1=\nLDFreeUone$ and $u_2=\nLDFreeUtwo$); with Gaussian priors of width 0.1 on $u_1$ and $u_2$ around the fixed values it gives $k=\nLDPriorK$, $b=\nLDPriorB$ and $\nLDPriorRho$\,g\,cm$^{-3}$. The radius ratio changes by \nLDFreeKpct\ and \nLDPriorKpct, within its quoted error, and the duration not at all ($\nLDFreeTdur$ and $\nLDPriorTdur$\,h); the chains are at least \nLDChainMin\ autocorrelation times long. Section~\ref{sec:hone} uses the free fit as a check.
+
+The light curves of this fit were flattened with a 0.75-d filter that masked the transits, and they still contain the modulation of the red dwarf. The residuals are not flat: in the \nPreIngWin\,h before ingress they average $+\nPreIngFlat$\,ppt, \nPreIngFlatPct\ of the depth, and \nPreIngFlatNposw\ of the eight transits show the excess, in a window that I chose after seeing the residuals. With the mask of the filter moved to other orbital phases, the same window reaches this excess at \nExcNullNgew\ of \nExcNullN\ phases and at \nExcNullNgeBig\ of \nExcNullNbig\ (\nExcNullPctBig), although neighbouring phases share data through the filter. In photometry of the same pixels that was never flattened, with the baseline fitted together with each transit, the excess before ingress is $\nPreIngHarm$\% and $\nPreIngPre$\% of the depth in the eight 2-min transits in two reductions (\nPreIngHarmZ\ and \nPreIngPreZ\ standard deviations of copies of the transit injected at other phases), and the ten 200-s transits do not show it. I attribute it to the variability of the red dwarf, although the data do not exclude a real feature of a few per cent of the depth. In the same photometry, with the modulation subtracted beforehand or fitted together with the transit, fits with $k$, $b$ and $a/R_\star$ free, their biases measured with injected transits, give radius ratios larger by \nRefKpctPre\ and \nRefKpctHarm\ and durations longer by \nRefDTPre\ and \nRefDTHarm\,min, within \nRefZmax\ standard deviations of the adopted fit. The single \gaia\ measurement at mid-transit (Section~\ref{sec:gtransit}), which contains no light from the red dwarf, gives $\nGTdepthRatio\pm\nGTdepthRatioErr$ times the model depth; that is, it tests the correction of Equation~(\ref{eq:dil}) to \nKdilPct\ in $k$. The TGLC light curve of Sector~6, which removes the light of the \gaia\ neighbours with an effective PSF \citep{han2023}, gives $\nTglcScale\pm\nTglcScaleErr$ times the model depth (shape fixed, depth scaled), consistent at \nTglcZ\ standard deviations, but from two transits at a cadence of 30\,min it tests the dilution only to about \nTglcKprec\ in $k$. A model of the scene with the PRF of the mission \citep{vanderspek2018} in place of the Gaussian and with every star of the TIC within the pixel stamp, their fluxes fixed by their $T$ magnitudes, fits the out-of-transit images better (sums of squared residuals \nPrfSsrLo--\nPrfSsrHi\ times smaller), gives the red dwarf \nPrfRatioLo--\nPrfRatioHi\ times the flux of the F star, where the TIC gives \nPrfRatioCat, and makes the corrected depths of the four sectors agree ($\chi^2=\nPrfChiNew$ for three degrees of freedom, against \nPrfChiOld\ with the adopted shares, which correct Sector~6 too little). With its shares the transit fit gives a radius ratio larger by \nPrfKpct\ (\nPrfGaussKpct\ with a Gaussian and the same neighbours); I keep the adopted fit, on which the later sections build, and count the difference in the systematic. I carry the larger departure of the refits, \nKsysPct, and the precision of the \gaia\ test, \nKdilPct, as a further systematic uncertainty of \nKtotPct\ in $k$, about three times its quoted error.
+
+\begin{deluxetable}{lc}[t]
+\tablecaption{The 11.62-day transit in the \tess\ data\label{tab:transit}}
+\tablehead{\colhead{Parameter} & \colhead{Value}}
+\startdata
+\multicolumn{2}{c}{\textit{Ephemeris (18 transit times, Table~\ref{tab:ttimes})}} \\
+$P$ (d) & $\nPval\pm\nPerr$ \\
+$T_0$ (BJD$_{\rm TDB}$, epoch 0) & $\nTzero\pm\nTzeroerr$ \\
+\multicolumn{2}{c}{\textit{Fitted (MCMC, 2-min data, Equation~\ref{eq:dil})}} \\
+$k=R_{\rm Ab}/R_\star$ & $\nKrr$ \\
+$b$ & $\nBimp$ \\
+$3\pi(a/R_\star)^3/(GP^2)$ (g\,cm$^{-3}$) & $\nRhoTr$ \\
+\multicolumn{2}{c}{\textit{Derived}} \\
+Depth $k^2$ (ppm) & $\nDepth$ \\
+Duration $T_{14}$ (h) & $\nTdur$ \\
+$a/R_\star$ (transit) & $\nAR$ \\
+$a/R_\star$ (Kepler's law)\tablenotemark{a} & $\nARkep\pm\nARkepErr$ \\
+$i_{\rm in}$ (deg)\tablenotemark{b} & $\nInc$ \\
+\enddata
+\tablenotetext{a}{From $P$, the masses of Table~\ref{tab:system} and $R_\star$.}
+\tablenotetext{b}{The mirror value $180^\circ-i_{\rm in}=\nIncAlt^\circ$ gives the same light curve.}
+\tablecomments{The ephemeris is a weighted linear fit to the transit times, with errors inflated by \ninflation. $T_{14}$ is the time from first to fourth contact. Limb darkening fixed; Section~\ref{sec:fit} gives fits with it free.}
+\end{deluxetable}
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures/fig_fit.pdf}
+\caption{Transit of \target\ in the four 2-min sectors after removing the light of the other stars (Equation~\ref{eq:dil}). Grey: 2-min points; black: 12-min bins; red: median-posterior model. The lower panel shows the residuals in parts per thousand.\label{fig:fit}}
+\end{figure}
+
+\subsection{Ephemeris and what the light curve excludes} \label{sec:ttv}
+
+Each mid-transit time was measured by fitting the transit template with only the mid-time and depth free (Appendix~\ref{sec:ttimes}). A weighted linear ephemeris through all 18 times gives $P=\nPval\pm\nPerr$\,d; the residuals have an rms of \nrmsoc\,min and $\chi^2=\nchisqeph$ for 16 degrees of freedom, so I inflated the timing errors by \ninflation, which I attribute to the correlated noise of the red dwarf. An ephemeris fitted to the 14 transits of Sectors~6--108 predicts the four of Sectors~109 and 110 to within \nblindzmax\ times the combined uncertainty. A sinusoid added to the ephemeris, with any period between 5 and 300 orbits, improves the fit by at most $\Delta\chi^2=\nttvdchi$, which simulated data without a signal reach in a fraction \nttvfap\ of cases; the 95\% upper limit on its amplitude is typically \nttvul\,min.
+
+Odd and even transits have depths of 8090 and 7110\,ppm in the diluted aperture, equal within $1.2\sigma$, which excludes an eclipsing binary of two similar stars at twice the period. At phase 0.5 the depth of a secondary eclipse, measured relative to the simultaneously fitted transit with errors scaled to the scatter at other phases, is $\nOccBaseNum\pm\nOccBaseErr$\,ppm; injected eclipses are recovered at \nOccRecOne\ of their depth. A $0.11\,\msun$ star would produce about \nOccStarTrue\,ppm, which these data neither confirm nor exclude, whereas a hidden pair of eclipsing stars would produce a much deeper one.
+
+\subsection{A transit seen by \gaia} \label{sec:gtransit}
+
+Run backwards, the \tess\ ephemeris shows that \gaia\ observed the star twice during the transit of 2017 November 11, a year before \tess\ first observed it (Figure~\ref{fig:gaiaphot}). In the first observation, \nGTdt\,h before mid-transit, the star is $\nFvGTGtwo\pm\nFvGTsdTwo$\,mmag fainter than its median in $G$ (errors from the robust scatter outside transit), the largest dimming among all \nNphotG\ $G$-band epochs, where the \tess\ transit predicts \nGTexp\,mmag; the blue and red photometers give $\nGTBP\pm\nGTBPsd$ and $\nGTRP\pm\nGTRPsd$\,mmag. The second observation, \nGTdtLate\,h after mid-transit, falls on the egress, and there the star is at its median ($\nFvGTGlateTwo\pm\nFvGTsdTwo$\,mmag). Both expectations were written down before the release: \nFvPreGmid\,mmag at mid-transit, which was met, and \nFvPreGegLo--\nFvPreGegHi\,mmag on the egress, which was not; the transit model fitted to the \tess\ data predicts \nGTegressNoChangeLo\ to \nGTegressNoChangeHi\,mmag there. The second epoch is a poor one: its catalogue error, \nGTlateErrCat\,mmag, is larger than that of \nGTlateErrRank\ of the $G$ epochs, and one of its CCD fluxes is \nGTccdDev\,mmag brighter than the other \nGTccdRestw, which average $\nGTccdSeven\pm\nGTccdSevenErr$\,mmag. With its own error (the catalogue error and a floor of \nGTfloor\,mmag in quadrature) it lies \nGTegressZ--\nGTegressZHi\ standard deviations from the prediction; on the steep egress the brightness also depends on the timing to within minutes, and on whether the transit was shorter in 2017 (Section~\ref{sec:tdv}).
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures/fig_gaiaphot.pdf}
+\caption{\gaia\ DR4 epoch photometry within 9 hours of the predicted mid-transit, relative to the median of each band. The two visits of 2017 November 11 fall on the flat bottom and on the egress. Grey line: the transit model fitted to the \tess\ data (Table~\ref{tab:transit}), not fitted to these points. Error bars are the robust scatter of the out-of-transit data of each band; the catalogue error of the $G$ point on the egress is larger (\nGTlateErrCat\,mmag).\label{fig:gaiaphot}}
+\end{figure}
+
+\section{The outer orbit} \label{sec:orbit}
+
+\gaia\ measures positions only along its scan direction, at a position angle $\theta$ that changes from visit to visit. With a companion, the photocentre moves on a Keplerian ellipse besides the yearly parallax, so the model for one measurement $w$ at time $t$ is \citep[e.g.][]{halbwachs2023}
+\begin{equation}
+\begin{split}
+w={}&\left(\Delta\alpha^*+\mu_{\alpha^*}t\right)\sin\theta+\left(\Delta\delta+\mu_\delta t\right)\cos\theta+\varpi f_\varpi\\
+&+\left(BX+GY\right)\sin\theta+\left(AX+FY\right)\cos\theta ,
+\end{split} \label{eq:astromodel}
+\end{equation}
+where $f_\varpi$ is the parallax factor along the scan, the Thiele--Innes constants $A$, $B$, $F$ and $G$ hold the size and orientation of the orbit, and the position on the orbit at eccentric anomaly $E$ is $X=\cos E-e$, $Y=\sqrt{1-e^2}\,\sin E$. For a trial period, eccentricity and phase the model is linear in its other nine parameters; I searched over those three and refined the best orbit. The errors of the elements come from a nested-sampling fit \citep[dynesty;][]{speagle2020}, in which the size of the orbit follows from the mass of a dark companion, with the period and mass-ratio distributions of the companions of such stars \citep{moe2017} as priors, an eccentricity uniform below 0.8 and an isotropic orientation; its coverage was tested on simulated data. Models are compared with the Bayesian information criterion \citep{schwarz1978},
+\begin{equation}
+{\rm BIC}=\chi^2+\sum_i\ln\sigma_i^2+N_{\rm par}\ln n , \label{eq:bic}
+\end{equation}
+for $N_{\rm par}$ parameters and $n$ measurements, where the errors $\sigma_i$ include a noise term chosen for each model, the best of \nFvNgNvalw\ fixed values from \nFvNgLo\ to \nFvNgHi\,mas.
+
+The orbit lowers the BIC of the five-parameter fit by $\Delta{\rm BIC}=\nDBICkep$ (Figure~\ref{fig:astrom}). The same analysis of the \nNctlAst\ control stars gives a median of \nCtlMedian, a 99.7th percentile of \nCtlPnn\ and a maximum of \nCtlMax, so the false-alarm probability is below \nFapKepPct. The orbit is also preferred to a cubic trend by \nDBICjerk\ and to a signal locked to the scan angle by \nDBICscan. The criterion fixed before the release, a $\Delta{\rm BIC}$ above 20 and above the 99.7th percentile of the controls, with both alternatives worse by more than 20, is met. A check of the noise model fixed with it, that at most 5\% of the controls exceed 20, failed: \nCtlNgt\ of them (\nCtlFracGt) do, so the distribution of the controls has a long tail, and the rule for that case, that their percentile decides, applies. With the noise term optimised for each model instead of taken from the grid, the target has \nFvNgTarget\ and the largest control \nFvNgCtlMax. All three thresholds of 20 are met by \nCtlPassAll\ controls (\nCtlPassAllFrac), with $\Delta{\rm BIC}$ up to \nCtlPassAllMax; \nCtlPassNshortw\ of them have periods below 100\,d, \nCtlPassNprecw\ of these near the 63-day precession period of the spin axis of \gaia. This is a false-alarm rate relative to stars that \gaia\ rates as well-behaved; it cannot bound an artefact peculiar to this star. The catalogue pipeline finds the same orbit, at a significance of \nGorbSig, but from the same positions, so it confirms the fit and not the absence of such an artefact. With a prior of about \nPriReal\ for a companion, from simulations of the anomalies of DR2 and DR3 (below; \nOldPrealLoPct\ to \nOldPrealHiPct\ under other choices), and an allowance of \nPdetArt\ for an artefact that passes the test, an assumption and not a measurement, the orbit is real with a probability of \nPostAstOnlyReal\ from the astrometry alone, and of \nPostReal\ with the velocity result of Section~\ref{sec:ab}, because a stellar inner companion raises the prior for an outer one \citep{moe2021}; for allowances from 20\% to 1\% the latter becomes \nPostRealLo--\nPostRealHi.
+
+The fitted orbit (best fit, with the posterior standard deviation as the error) has a period of $\nPout\pm\nPoutErr$\,d, or \nPoutYr\,yr, and an eccentricity of $\nEout\pm\nEoutErr$; its inclination is $\nIout\pm\nIoutErr^\circ$, and the semi-major axis of the photocentre orbit is $\nAphot\pm\nAphotErr$\,mas, all in agreement with the catalogue. It also explains the anomalies of the earlier releases. The single-star fit of DR3 had a RUWE of \nRuweDRthree, and the proper motion changed by \nCatDmu\,mas\,yr$^{-1}$ between DR2 \citep{gaia2018} and DR3, more than for any of \nnclean\ well-behaved comparison stars (largest \ncleanmax). Restricted to the time spans of the two releases, the epoch data give unit weight errors of \nReplayUWEtwo\ and \nReplayUWEthree\ for a single star, the latter higher than for any control, and proper motions that differ by \nReplayDmu\,mas\,yr$^{-1}$, $\nReplayAngle^\circ$ from the direction of the catalogued change.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures/fig_astrom.pdf}
+\caption{The outer orbit in the \gaia\ DR4 epoch astrometry. (a) Improvement of the BIC by a Keplerian orbit for the \nNctlAst\ control stars (grey) and for the target (arrow). Dotted line: the fixed threshold; dashed line: the 99.7th percentile of the controls. (b) The orbit of the photocentre on the sky. \gaia\ measures one coordinate per visit, along its scan direction, so each visit (one point, coloured by date) is drawn at the model position displaced along the scan by its residual. The cross marks the centre of mass. (c) The observed displacement along the scan, after subtracting position, proper motion and parallax, against the displacement predicted by the orbit, one point per visit.\label{fig:astrom}}
+\end{figure*}
+
+\headroom{7.5}
+\section{The transiting companion Ab} \label{sec:ab}
+
+\subsection{The velocity amplitude} \label{sec:kexp}
+
+A body of mass $M_{\rm Ab}$ on a circular orbit of period $P$ and inclination $i_{\rm in}$ moves its star along the line of sight with a semi-amplitude
+\begin{equation}
+K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_{\rm Ab}\sin i_{\rm in}}{\left(M_\star+M_{\rm Ab}\right)^{2/3}} , \label{eq:K}
+\end{equation}
+which for \target\ is \nKrefThirteen\,\kms\ at $13\,\mjup$, \nKrefHBL\,\kms\ at the hydrogen-burning limit ($0.075\,\msun$) and \nKref\,\kms\ at $\nMvlms\,\msun$. The period and the time of transit are known from \tess, and the astrometric orbit fixes the velocity curve $v_{\rm B}(t)$ of the centre of mass of the inner pair up to its sign $S$, because astrometry alone cannot tell which node is the ascending one. The model for the velocities is therefore
+\begin{equation}
+v(t)=\gamma-K\sin\left[\frac{2\pi\left(t-T_0\right)}{P}\right]+S\,v_{\rm B}(t), \label{eq:rvfixed}
+\end{equation}
+with $S=\pm1$, and with $K$, $\gamma$ and a noise term added in quadrature to the errors (\nFvJitAd\,\kms) as free parameters, fitted to the \nNrvGood\ velocities of the \gaia\ pipeline. The velocities choose the sign, the other being worse by $\Delta\chi^2=\nNodePipe$, which fixes the ascending node of the outer orbit at $\nOmOutAsc^\circ$ (Figure~\ref{fig:rv}c). The fit gives $K=\nKfixPipe\pm\nKfixPipeErr$\,\kms\ and $\gamma=\nGamma\pm\nGammaErr$\,\kms\ (Table~\ref{tab:kmass}). With the amplitude of $v_{\rm B}$ left free, it comes out at $\nSfreeAbs\pm\nSfreeAbsErr$ of the predicted one, so the velocities also see the outer orbit, at two standard deviations, and $K$ becomes \nKjoint\,\kms; I carry the difference, \nKouterShift\,\kms, as a systematic uncertainty. The catalogue orbit used here carries a flag for the availability and use of radial velocities, set to 1, whose meaning I could not establish; with my own orbit from the positions alone, $K=\nKownOrbit$\,\kms.
+
+The pipeline velocities could share an error that another extraction would not, so I measured the velocities again from the epoch spectra, in two ways: by cross-correlating each spectrum with the mean of all the others, and with a parametric template of the Ca\,{\sc ii} triplet fitted to the stacked spectrum. They give $K=\nKfixLoo\pm\nKfixLooErr$ and $\nKfixCaT\pm\nKfixCaTErr$\,\kms, and a signal of \nSpecInjK\,\kms\ injected into the spectra with shuffled epochs is recovered as $\nSpecInjRecA\pm\nSpecInjSDA$ and $\nSpecInjRec\pm\nSpecInjSD$\,\kms. The spectra stacked near the two quadratures are displaced by $\nStackDv\pm\nStackDvErr$\,\kms, where \nStackExp\,\kms\ is expected. The template matters: with the mean spectrum of the catalogue, which contains the noise of every epoch, the amplitude falls to \nKbroken\,\kms, because at a signal-to-noise ratio of \nSpecSNR\ each measured shift is pulled towards zero.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures/fig_rv.pdf}
+\caption{The \gaia\ DR4 radial velocities of \target. (a) Pipeline velocities folded on the \tess\ ephemeris after subtracting the centre-of-mass velocity and the outer orbit. Grey: single epochs; black: weighted means in eight phase bins; red: the fitted sinusoid, whose phase is fixed by the transits. (b) The same for velocities that I measured from the epoch spectra with a template of the Ca\,{\sc ii} triplet. (c) Pipeline velocities after subtracting the 11.62-day orbit, folded on the 790-day orbit. Red: the velocity curve predicted by the astrometric orbit with the node that the velocities prefer; dashed blue: the other node.\label{fig:rv}}
+\end{figure*}
+
+\begingroup\setlength{\tabcolsep}{4pt}
+\begin{deluxetable*}{R{5.6cm}cccccc}[t!]
+\tabletypesize{\footnotesize}
+\tablecaption{Velocity semi-amplitude of the F star on the 11.62-day orbit and the resulting mass of Ab\label{tab:kmass}}
+\tablehead{\colhead{Velocities and model} & \colhead{$N$} & \colhead{$K$ (\kms)} & \colhead{BIC of three models} & \colhead{$\Delta\chi^2$ (node)} & \colhead{$M_{\rm Ab}$ ($\msun$)} & \colhead{$P(<0.075\,\msun)$}}
+\startdata
+Pipeline, outer orbit fixed (\textbf{adopted}) & \nNPipe & $\nKfixPipe\pm\nKfixPipeErr$ & \nBICfixPipe, \nBICfreePipe, \nBICquadPipe & \nNodePipe & $\nMbPipe\pm\nMbPipeErr$ & \nPhblPipe \\
+Spectra, Ca\,{\sc ii} template, outer orbit fixed & \nNCaT & $\nKfixCaT\pm\nKfixCaTErr$ & \nBICfixCaT, \nBICfreeCaT, \nBICquadCaT & \nNodeCaT & $\nMbCaT\pm\nMbCaTErr$ & \nPhblCaT \\
+Spectra, leave-one-out template, outer orbit fixed & \nNLoo & $\nKfixLoo\pm\nKfixLooErr$ & \nBICfixLoo, \nBICfreeLoo, \nBICquadLoo & \nNodeLoo & $\nMbLoo\pm\nMbLooErr$ & \nPhblLoo \\
+Pipeline, parabola in place of the outer orbit (Equation~\ref{eq:rvtrend}; biased) & \nNPipe & $\nKpre\pm\nKpreErr$ & \nodata & \nodata & $\nMbPreMC\pm\nMbPreMCErr$ & \nPhblPre \\
+\gaia\ catalogue, spectroscopic orbit (eccentricity free) & \nGsbN & $\nGsbK\pm\nGsbKerr$ & \nodata & \nodata & \nodata & \nodata \\
+\enddata
+\tablecomments{$N$ is the number of velocities. The three BIC values compare, on the same data, the outer orbit of the \gaia\ catalogue fixed at its astrometric amplitude (Equation~\ref{eq:rvfixed}), the same with a free amplitude, and a parabola in time in place of the outer orbit; a lower value is better, and values in different rows cannot be compared. $\Delta\chi^2$ (node) is the penalty for the other sign of $S$. Masses assume $M_\star=\nMstar\pm\nMstarErr\,\msun$ and a circular orbit; the last column is the probability that the mass of Ab is below $0.075\,\msun$. The parabola is not orthogonal to the 11.62-day sinusoid at these epochs and biases $K$ upwards by \nKbiasInj\,\kms.}
+\end{deluxetable*}
+\endgroup
+
+\subsection{Significance of the velocity signal} \label{sec:ksig}
+
+The test fixed before the release fits the target and the \nNctlRV\ control stars, which have no transit ephemeris and no known outer orbit, with
+\begin{equation}
+\begin{split}
+v(t)={}&\gamma+c_1\left(t-\bar t\,\right)+c_2\left(t-\bar t\,\right)^2\\
+&-K\sin\left[\frac{2\pi\left(t-T_0\right)}{P}\right]
+\end{split} \label{eq:rvtrend}
+\end{equation}
+at the period and phase of the transits, the parabola standing for an outer companion of unknown period, and a common noise term of \nCtlJit\,\kms, the median of the controls. Its criterion, a likelihood ratio above $e^{\nPreLnLR}$ for an amplitude of \nKrefFrozen\,\kms\ against none with the sign that the transit phase requires (the amplitude of a $\nMvlms\,\msun$ star for the stellar mass of \nMstarFrozen\,$\msun$ in use when the criterion was fixed), is met by the target ($K=\nKpre\pm\nKpreErr$\,\kms, a likelihood ratio of $e^{\nLnLR}$) and by \nRVCnRulew\ controls (\nRVCruleFrac), with likelihood ratios up to $e^{\nRVClnLRmax}$. A check of the noise model fixed with the test failed: the ratios $K/\sigma_K$ of the controls should have a standard deviation of $1\pm0.2$ but have \nCtlKsd, because \nRVCnHigh\ of them vary in velocity themselves, by up to \nRVCjitMax\,\kms, for which one common noise term is wrong. With a noise term fitted to each star, as the rule for that case required, the standard deviation is \nRVCsdOwn\ and the largest ratio \nRVCmaxOwn, where the target has \nFvRVCtargetOwn. Rather than a probability from either distribution, I quote the rank of the target among the controls with the common noise term, the less favourable of the two; this reading I chose after the release. One control has a larger $|K|/\sigma_K$, with the sign that a body transiting at $T_0$ cannot produce ($K=\nRVCbigK$\,\kms; a variable with a scatter of \nRVCbigJit\,\kms). None reaches the target with the right sign, so the false-alarm probability is at most $1/\nNctlRVplus=\nRVCfapSigned$, the smallest value that \nNctlRV\ controls can give, and $\nRVCnGEplus/\nNctlRVplus=\nRVCfap$ if the sign is ignored.
+
+Further checks use no control stars. Shuffling the velocities among the epochs \nPermN\ times, either together with their errors or as residuals in units of their errors, never reached the observed amplitude ($p<\nPermP$); a third scheme, which moves the velocities and leaves the errors at their epochs and errs on the cautious side, reached it in \nPermThreeN\ of \nPermThreeTot\ shuffles ($\nPermThreeP$). The catalogue found its spectroscopic orbit by a period search in the same velocities, without the transits, and its period lies \nSBdP\,d (\nGsbDP\ standard deviations) from the \tess\ period. If that orbit were spurious and its period drawn uniformly in $\log P$ between 1 and 100\,d, a period within \nSBdP\,d of the \tess\ period, on either side, would arise with a probability of \nSBpNarrow\ (\nSBpWide\ between 0.2 and 2000\,d); the window is set by the observed offset, and the test uses the same velocities, but no choice of control stars or of a noise model. A periodogram that uses nothing from \tess\ peaks at \nPgBest\,d, but not by a margin that would make it a detection by itself: fits at \nKwrongN\ wrong periods between 2 and 60\,d reach amplitudes of up to \nKwrongMax\,\kms\ (\nKwrongMaxRes\,\kms\ after the fitted signal is subtracted), so the significance belongs to the test at the period and phase that \tess\ fixes. The periodogram shows no comparable power at twice the period ($\Delta\chi^2=\nPgAtP$ at $P$ and \nPgAtTwoP\ at $2P$), so the velocities do not vary as they would if the transits were the eclipses of two similar stars. Leaving out any epoch moves $K$ within \nKjackLo--\nKjackHi\,\kms, and errors with heavy tails (Student $t$ with four degrees of freedom) give $\nKtee\pm\nKteeErr$\,\kms.
+
+\subsection{Mass, radius and nature} \label{sec:nature}
+
+For a stellar mass of $\nMstar\pm\nMstarErr\,\msun$ and the inclination from the transit, Equation~(\ref{eq:K}) gives Ab a mass of $\nMbPipe\pm\nMbPipeErr\,\msun$ ($\nMbPipeMJ\,\mjup$) from the pipeline velocities and $\nMbCaT\pm\nMbCaTErr\,\msun$ from the re-extracted ones, a dynamical mass that uses no model of low-mass stars. The mass table of the \gaia\ catalogue gives, from its own spectroscopic orbit and $\nGmSBone\,\msun$ for the F star, only a 16th percentile for the minimum mass of the companion, $\nGmSBtwoLo\,\msun$; the mass here is lower because the amplitude of that orbit, fitted with the eccentricity free and without the transits, is higher by about one standard deviation ($\nGsbK\pm\nGsbKerr$ against $\nKfixPipe\pm\nKfixPipeErr$\,\kms). From the velocities alone the probability that Ab lies below the hydrogen-burning limit is \nPhblCaT--\nPhblPipe, and a planet, which would need $K<\nKrefThirteen$\,\kms, lies \nKplanetSig\ standard deviations from the adopted value. The radius is $R_{\rm Ab}=\nRb\pm\nRbErr\,\rsun=\nRbJ\pm\nRbJErr\,\rjup$ (\nRbJRaw\,$\rjup$ without the parallax correction), plus the systematic \nKtotPct\ of Section~\ref{sec:fit}. The models of \citet{baraffe2015} at 3\,Gyr give \nBHRten\ and \nBHReleven\,$\rsun$ at 0.10 and $0.11\,\msun$, so the radius corresponds to about \nFvMbRadAbout\,$\msun$, or $\nMbRad\,\msun$ (\nMbRadLo--\nMbRadHi) if radii may exceed the models by $3\pm5$\%; \citet{davis2026} measure $0.3\pm1.6$\% for 66 such stars. Both agree with the dynamical mass (Figure~\ref{fig:mr}), and the velocity amplitude and the radius together give $\nMbComb\pm\nMbCombErr\,\msun$ through the models. Such a star has about \nBHTeleven\,K and contributes \nLightAb\ of the light in $G$, which is why neither its lines nor its eclipse are seen.
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures/fig_mr.pdf}
+\caption{Mass and radius of Ab (red: mass from the pipeline velocities; orange: from the re-extracted velocities), compared with the low-mass companions in the eclipsing binaries of \citet{davis2026} (blue) and with the models of \citet{baraffe2015} at three ages (grey lines). The mass is dynamical (Equation~\ref{eq:K}); the radius comes from the transit depth and the radius of the F star.\label{fig:mr}}
+\end{figure}
+
+To classify Ab, I weighed three classes: giant planets of 0.3 to $13\,\mjup$, brown dwarfs of $13\,\mjup$ to $0.075\,\msun$, and stars of 0.075 to $0.2\,\msun$. Before the velocities, the occurrence of each class at this period \citep{santerne2016,moe2017}, the likelihood of the measured radius, the secondary-eclipse data and the metallicity of the host \citep{fischer2005} give \nPriStarCorr\ for a star, \nPriGPcorr\ for a giant planet and \nPriBDcorr\ for a brown dwarf, and \nPriSEBcorr\ for a pair of eclipsing stars bound to the F star (Section~\ref{sec:alt}); these numbers depend more on the population statistics than on the data. With the radius likelihood taken out, the priors are \nFvPriStarR, \nFvPriGPR\ and \nFvPriBDR. I computed the posterior of each class from the likelihoods of $K$ and of the radius, with masses uniform in $\log M$ within each class, the radii of \citet{baraffe2015} with the allowance above for stars and brown dwarfs and $1.15\pm0.20\,\rjup$ for planets, for \nNcomb\ combinations of the choices of $K$, distance and error model (Table~\ref{tab:class}). A brown dwarf as large as Ab must be younger than a few hundred million years, so the result depends on the age prior. With the age from \gaia, or with ages uniform between 50\,Myr and 6\,Gyr, Ab is a star with a probability of at least \nFvStarUnif; under the least favourable prior tried, uniform in $\log$ age, which puts \nFvYoungPriLog\ of its weight below 0.3\,Gyr, at least \nFvStarLog. The further \nKtotPct\ in the radius lowers these limits to \nFvStarUnifSys\ and \nFvStarLogSys.
+
+\begingroup\setlength{\tabcolsep}{2pt}
+\begin{deluxetable}{lccc}
+\tabletypesize{\footnotesize}
+\tablecaption{Posterior probability of each class for Ab, from the velocity amplitude and the radius\label{tab:class}}
+\tablehead{\colhead{Age prior} & \colhead{Star} & \colhead{Giant planet} & \colhead{Brown dwarf}}
+\startdata
+\multicolumn{4}{c}{\textit{Adopted combination}} \\
+\gaia\ FLAME age & \nFvAgeStarAdFlame & \nFvAgeGPAdFlame & \nFvAgeBDAdFlame \\
+Uniform, 0.05--6\,Gyr & \nFvAgeStarAdUnif & \nFvAgeGPAdUnif & \nFvAgeBDAdUnif \\
+Log-uniform, 0.05--6\,Gyr & \nFvAgeStarAdLog & \nFvAgeGPAdLog & \nFvAgeBDAdLog \\
+\multicolumn{4}{c}{\textit{Least favourable of \nNcomb\ combinations}} \\
+\gaia\ FLAME age & $\geq$\nFvStarFlame & $\leq$\nFvAgeGPFlame & $\leq$\nFvAgeBDFlame \\
+Uniform, 0.05--6\,Gyr & $\geq$\nFvStarUnif & $\leq$\nFvAgeGPUnif & $\leq$\nFvAgeBDUnif \\
+Log-uniform, 0.05--6\,Gyr & $\geq$\nFvStarLog & $\leq$\nFvAgeGPLog & $\leq$\nFvAgeBDLog \\
+\enddata
+\tablecomments{Prior probabilities: star \nFvPriStarR, giant planet \nFvPriGPR, brown dwarf \nFvPriBDR. The adopted combination uses the pipeline velocities with the outer orbit fixed, the corrected parallax and Gaussian errors; the combinations vary the velocities and the model of the outer orbit (nine choices), the distance (two) and the error model of $K$ (Gaussian or Student $t$). The FLAME prior is a split normal distribution in $\log$ age with median \nAgeFlame\,Gyr and 68\% interval \nAgeFlameLo--\nAgeFlameHi\,Gyr. Entries are means over Monte Carlo runs of two million draws; a limit lies three standard errors beyond the mean, for the less favourable of two interpolations of the model radii. In the lower block each entry is the extreme over the combinations, so a row need not sum to 100\%.}
+\end{deluxetable}
+\endgroup
+
+The eccentricity of the inner orbit is not measured. The catalogue orbit has $e=\nGsbE\pm\nGsbEerr$; in my fits a free phase comes out $\nPhaseOff\pm\nPhaseOffErr^\circ$ from the transit phase and a second harmonic has $\nHtwo\pm\nHtwoErr$\,\kms; and the ratio of $a/R_\star$ from the transit shape to that from Kepler's third law is $\nGobs^{+\nGobsUp}_{-\nGobsDn}$ \citep{dawson2012}. Depending on the prior on $e$, the probability that $e>0.2$ is \nPeccLo--\nPeccHi. All masses assume a circular orbit; for $e=0.2$ the mass from Equation~(\ref{eq:K}) would be \nMassEcc\ lower.
+
+\headroom{7.5}
+\section{The outer companion} \label{sec:outer}
+
+\subsection{Mass of B and the transit times} \label{sec:mb}
+
+The astrometry measures the orbit of the photocentre. If the inner pair has the mass $M_{\rm in}=M_\star+M_{\rm Ab}$ and B contributes a fraction $\beta$ of the light, the photocentre semi-major axis $a_0$ and the relative semi-major axis $a_{\rm out}$ obey
+\begin{equation}
+\begin{split}
+a_0&=\varpi\,a_{\rm out}\left|\frac{M_{\rm B}}{M_{\rm in}+M_{\rm B}}-\beta\right| ,\\
+a_{\rm out}^3&=\left(M_{\rm in}+M_{\rm B}\right)P_{\rm out}^2 ,
+\end{split} \label{eq:alpha}
+\end{equation}
+with $a_{\rm out}$ in au, $P_{\rm out}$ in years and masses in solar masses. For a dark companion the equations give $M_{\rm B}=\nMB\pm\nMBerr\,\msun$ (95\% interval \nMBlo--\nMBhi) at $a_{\rm out}=\nAout\pm\nAoutErr$\,au (\nMBraw\,$\msun$ without the parallax correction), in agreement with the \nGmTwoLo--\nGmTwoHi\,$\msun$ of the catalogue. A main-sequence star of that mass is an M dwarf of about \nBHTB\,K that contributes \nLightB\ of the light in $G$; allowing for it changes the mass to \nMBlum\,$\msun$.
+
+As the inner pair moves on the outer orbit, its transits arrive early and late by the light-travel time \citep{irwin1952}, with a half-range of \nLThalf\,min, or \nLTresHzero\,min at the observed epochs once a linear ephemeris has absorbed its share. That is less than the scatter of the transit times, and a fit that scales the predicted delay gives $s=\nLTs\pm\nLTsErr$ ($s=1$ for the faint B, $s=0$ without an outer orbit). B also perturbs the inner orbit directly, by \nDynHzeroLo--\nDynHzeroHi\,min at these epochs, so I compare configurations with the measured times through three-body integrations over \nNbNnode\ orientations of the inner orbit, with the timing errors inflated by a further \nTimInflTwo, the ratio of the scatter of $s$ in fits to shuffled residuals to its formal error. The faint B fits the times as well as a linear ephemeris does.
+
+\subsection{A bright B} \label{sec:hone}
+
+Equation~(\ref{eq:alpha}) has a second root: because the light grows faster than the mass, a companion of about one solar mass also produces the measured $a_0$. In that case (H1; the faint B is H0) the light of the system comes from two stars of \nHoneMA\ and \nRootBright\,$\msun$ \citep[at 3\,Gyr in the models of][]{baraffe2015}, \nArelBright\,au apart; B gives \nRootBrightLight\ of the light, and the star with the transiting companion has a radius of about $\nHoneRA\,\rsun$. The velocities cannot decide between the roots, because the lines of the two stars would never be more than \nSepBright\,\kms\ apart, close to the resolution of the RVS \citep[26\,\kms;][]{katz2023}, and would blend. Four factors bear on H1 (Table~\ref{tab:alt}).
+
+\textit{Transit and velocity amplitude.} Under H1, \nDiluHone\ of the red light comes from B and dilutes both the transit and $K$. Refitting the transit shape with that third light requires $k=\nHoneTLk$ and a density $3\pi(a/R_\star)^3/(GP^2)$ of \nHoneTLrho\,g\,cm$^{-3}$, where H1 predicts \nHoneRho\ (including the mass of the transiting star); for H0 the fitted $\nRhoTr$ stands against \nRhoPredHzero. The joint likelihood ratio of $K$, the radius ratio and the density, with the mass of the transiting star integrated out, is \nHoneLRdata\ (\nHoneLRdataRaw\ in favour of H1 without the parallax correction). With the transit fit of free limb darkening (Section~\ref{sec:fit}), whose density is higher, and the same refit for H1, it is \nLDFreeLRhone.
+
+\textit{Transit times.} Under H1 the inner pair moves \nRootBrightAF\,au around the centre of mass instead of \nRootFaintAF\,au, and the delays grow accordingly ($s=\nLTpredHone$). The three-body integrations give a likelihood ratio of \nHoneLRtime\ against H1.
+
+\textit{Colour.} Two stars that share the light are redder than one star of the same brightness. I tested this against \nCmdN\ stars within 100\,pc from \gaia\ DR3 \citep{gaia2023}, with RUWE below 1.2, without stellar models: for H0, how common the colour of the system is among single stars within 0.10\,mag of its absolute magnitude, and for H1 among sums of two stars that share the light as H1 requires (200\,000 draws), with densities from a Gaussian kernel of 0.02\,mag. The photometry of the system is that of DR3 ($G=\nCmdGdrThree$, $G_{\rm BP}-G_{\rm RP}=\nCmdColDrThree$), and the extinction has the distribution of the neighbouring F and G stars (Section~\ref{sec:star}) as its prior, with a reddening of $0.5\,A_G$ in $G_{\rm BP}-G_{\rm RP}$. The likelihood ratio is \nCmdLRnbInd\ against H1 if the colours of the two stars are independent and \nCmdLRnbCor\ if they lie at the same rank among stars of their brightness; I adopt the larger, \nCmdLRnb. In \nCmdCalN\ mock pairs built from the same nearby stars at most \nCmdCalPairLow\ gave a ratio this low, whereas \nCmdCalSingleLow\ of single stars do.
+
+\textit{Prior.} For a flat distribution of mass ratios \citep{tokovinin2014} the odds of the two roots are the ratio of the widths of the mass intervals that produce the measured $a_0$, \nBrightPriorOdds\ (\nBrightPriorOddsFall\ if companions become rarer as the inverse square root of the mass ratio).
+
+\begingroup\setlength{\tabcolsep}{3.5pt}
+\begin{deluxetable}{lccccc}
+\tabletypesize{\footnotesize}
+\tablecaption{The adopted picture (H0) against three alternatives\label{tab:alt}}
+\tablehead{\colhead{} & \colhead{Prior} & \colhead{Transit} & \colhead{$K$ and} & \colhead{Colour} & \colhead{Posterior} \\[-9pt] & \colhead{odds} & \colhead{times} & \colhead{transit} & & }
+\startdata
+H1: bright B & \nBrightPriorOdds\tablenotemark{a} & \nHoneLRtime & \nHoneLRdata & \nCmdLRnb & \nPbright \\
+H2: B is the pair &\nPriOddsPairCorr\tablenotemark{b} & \nHtwoLRtime & \nLRampHtwo\tablenotemark{c} & \nodata & \nPHtwoCorr \\
+H3: a wider pair &\nPriOddsPairCorr\tablenotemark{b} & \nodata & \nLRampBlendCorr\tablenotemark{c} & \nodata & \nPHthreeCorr\tablenotemark{d} \\
+\enddata
+\tablenotetext{a}{\nBrightPriorOddsFall\ for a mass-ratio distribution falling as $q^{-1/2}$.}
+\tablenotetext{b}{The prior probability of a bound eclipsing pair (\nPriSEBcorr) over that of a transit of the F star (\nPriStarCorr). Built as for H1 from the photocentre orbit, the odds of H2 are \nHtwoPriOddsMass\ and its probability \nPHtwoMass.}
+\tablenotetext{c}{Likelihood of $K$ alone.}
+\tablenotetext{d}{Including the \nHthreeEscCorr\ of such pairs that would have escaped the searches for a fourth star (Section~\ref{sec:further}).}
+\tablecomments{Odds and likelihoods are relative to H0, for the corrected parallax. The posteriors of H2 and H3 leave out the colour, which would lower them further.}
+\end{deluxetable}
+\endgroup
+
+Together,
+\begin{equation}
+\frac{P({\rm H1})}{P({\rm H0})}=\underbrace{\nBrightPriorOdds}_{\rm prior}\times\underbrace{\nHoneLRtime}_{\rm timing}\times\underbrace{\nHoneLRdata}_{{\rm transit},\ K}\times\underbrace{\nCmdLRnb}_{\rm colour}=\nBrightPostOdds , \label{eq:h1}
+\end{equation}
+so $P({\rm H1})=\nPbright$. The colour factor depends on choices: changing one of them moves $P({\rm H1})$ between \nPbrightOneLo\ (extinctions from StarHorse; \citealt{anders2022}) and \nPbrightOneHi\ (metal-poor comparison stars), and several unfavourable choices together give up to \nPbrightAllHi. These ranges are not bounds: in the limiting case of no dust in front of the system $P({\rm H1})$ is \nPbrightZero. Without the colour test it is \nPbrightNoCol, and with the transit fit of free limb darkening \nLDFreePbright. Without the parallax correction, the adopted calculation gives \nPbrightRaw, several unfavourable choices up to \nPbrightAllRawHi, and no dust \nPbrightZeroRaw. B is therefore the faint root with a probability of about \nPfaint\ for the adopted choices; a single spectrum at high resolution would resolve the lines of a second bright star and replace this estimate with an observation. A helium white dwarf of the mass of B would belong on an orbit of about \nWDperAtM\,d \citep{tauris1999}, so it is unlikely, but GALEX \citep{martin2005} excludes only white dwarfs hotter than about \nWDTlo--\nWDThi\,K, and I assign it no probability.
+
+\subsection{Eclipses on another star} \label{sec:alt}
+
+The pixel tests cannot exclude a pair of eclipsing stars bound to the F star and unresolved from it, whose deep eclipses, diluted by the F star, would imitate a shallow transit; I call the dips eclipses where the question is which star is covered. From the light curve alone, with TRICERATOPS \citep{giacalone2021} and a population of bound pairs weighted by the depth, duration and shape of the transit, the absence of a secondary eclipse and the transit times, the probability of such a pair is \nPriSEBcorr. If the pair is B itself (H2), Equation~(\ref{eq:alpha}) is satisfied by a primary of \nHtwoPrim\,$\msun$ with a companion of \nHtwoSec\,$\msun$, which would make the system \nHtwoExcess\,mag brighter than observed; the eclipsed star sits on the other side of the centre of mass, so the transit delays change sign ($s=\nLTpredHtwo$), and the three-body integrations give a likelihood ratio of \nHtwoLRtime. If the pair orbits further out (H3), it would be only \nFvHthreeDGmed\,mag fainter than the F star, and the searches for a fourth star (Section~\ref{sec:further}) would have found \nHthreeFoundCorr\ of such pairs. Both dilute the 11.62-day velocity variation (Table~\ref{tab:alt}). The eclipses are on the F star with a probability of \nPonFcorrX, or above \nFvPonFmass\ with the prior of H2 built from the photocentre orbit. A solution of H2 that conserves the total light (an eclipsed star of \nHtwoLCm\,$\msun$ beside an F star of \nHtwoLCother\,$\msun$) has a probability of \nHtwoLCPfix, or \nHtwoLCPK\ from $K$ alone. Systems of the H2 kind exist \citep{duan2026}, and the colour test, which counts against any second bright star, is not included in these numbers.
+
+\headroom{7.5}
+\section{Geometry and dynamics} \label{sec:geometry}
+
+\subsection{Mutual inclination} \label{sec:imut}
+
+The transit gives $i_{\rm in}=\nIncMed^\circ$ (or $\nIncAlt^\circ$) and the astrometry $i_{\rm out}=\nIout\pm\nIoutErr^\circ$. The angle between the orbital planes,
+\begin{equation}
+\cos i_{\rm mut}=\cos i_{\rm in}\cos i_{\rm out}+\sin i_{\rm in}\sin i_{\rm out}\cos\Delta\Omega , \label{eq:imut}
+\end{equation}
+depends on the difference $\Delta\Omega$ of the position angles of the nodes, which the transit cannot give. Whatever its value, $i_{\rm mut}\geq|i_{\rm in}-i_{\rm out}|=\nImutMin\pm\nImutMinErr^\circ$ ($\nImutMinAlt^\circ$ for the mirror value): coplanar orbits would need $i_{\rm out}\approx\nIncMedInt^\circ$, \nCoplanarSigma\ standard deviations from the measured value. This bound rests on the astrometric inclination alone, an element that \citet{czavalinga2023} found less reliable than the period in the orbital solutions of \gaia\ DR3; my fit and the catalogue agree, but they use the same positions.
+
+\subsection{Precession and stability} \label{sec:prec}
+
+A tilted outer companion makes the inner orbit precess about the total angular momentum $J$. To quadrupole order and for a circular inner orbit, its node regresses with the period \citep[][their Equation~6]{soderhjelm1975,duan2026}
+\begin{equation}
+P_{\rm node}=\frac{4}{3}\,\frac{M_{\rm in}+M_{\rm B}}{M_{\rm B}}\,\frac{P_{\rm out}^2}{P}\,\frac{\left(1-e_{\rm out}^2\right)^{3/2}}{\cos i_{\rm mut}}\,\frac{L_{\rm out}}{J} , \label{eq:pnode}
+\end{equation}
+where $L_{\rm out}$ is the angular momentum of the outer orbit; here $L_{\rm out}/J=\nLoutJ$, and the formula gives about \nPrecPer\,yr for the smallest tilt. Integrations of the three bodies with REBOUND \citep{rein2012,rein2015} for \nNcycle\ configurations drawn from the measured elements and the duration data below give \nNodLo--\nNodHi\,yr (the envelope of the 68\% intervals of three sets of integrations). The impact parameter $b=(a/R_\star)\cos i_{\rm in}$ then changes, and transits occur only during \nFracEclLo--\nFracEclHi\ of each cycle; the present season ends between about \nSeasEndAllLo\ and \nSeasEndAllHi, and in none of the integrations before \nSeasEndEarliest. The system is dynamically stable by the criterion of \citet{mardling2001}, with a margin of a factor of \nStabMargin\ ($a_{\rm out}/a_{\rm in}=\nAratio$, $P_{\rm out}/P=\nPratio$), and the duration data (Section~\ref{sec:tdv}) limit the tilt to at most \nImutUpLo--$\nImutUpHi^\circ$ if the orbits revolve in the same sense, or \nImutRetLo--$\nImutRetHi^\circ$ if they do not, both outside the range of $39^\circ$--$141^\circ$ in which the outer star would drive large oscillations of the inner eccentricity \citep{naoz2016}; in the integrations that fit the duration data the inner eccentricity stays below \nEinMax.
+
+\subsection{A hint of a changing transit} \label{sec:tdv}
+
+At $b=\nBmed$ the duration of the transit,
+\begin{equation}
+T_{14}=\frac{P}{\pi}\arcsin\left[\frac{\sqrt{(1+k)^2-b^2}}{(a/R_\star)\sin i_{\rm in}}\right] \label{eq:t14}
+\end{equation}
+\citep{seager2003}, changes by \nDTdbHund\,min when $b$ changes by 0.01. Fitted one at a time, the durations rise from a mean of \nTearly\,h in 2018--2021 to \nTlate\,h in 2026. A joint fit of all transits with a common radius ratio and $a/R_\star$ and an impact parameter that changes linearly in time, $b(t)=b_0+\dot b\,(t-t_0)$, applied to photometry extracted in the same way from the raw pixels of all eight sectors, gives $\dot b=\nBdotHarm\pm\nBdotHarmErr$\,yr$^{-1}$ when the modulation of the red dwarf is fitted together with the transit and $\nBdotPre\pm\nBdotPreErr$\,yr$^{-1}$ when it is subtracted beforehand: \nBdotHarmZ\ and \nBdotPreZ\ standard deviations from zero, calibrated with trains of artificial transits of constant duration injected into the same pixels. The transit would lengthen by $\nSlopeJointHarm\pm\nSlopeJointHarmErr$ and $\nSlopeJointPre\pm\nSlopeJointPreErr$\,min\,yr$^{-1}$. I regard this as a hint and not as a detection: its significance is modest, it depends on how the light of the red dwarf is removed, and the same choice moves the duration itself by \nRefDTLo--\nRefDTHi\,min. An eccentric inner orbit is unlikely to imitate it (at most \nEccMimicMax\ of the eccentric orbits allowed by Section~\ref{sec:nature} lengthen the transit by more than 1.5\,min\,yr$^{-1}$ in three-body integrations). The two cases differ in 2030, when the transit should last \nTthirtyDr\,h (\nTthirtyDrLo--\nTthirtyDrHi) if the drift is real and \nTthirtyNd\,h (\nTthirtyNdLo--\nTthirtyNdHi) if it is not; these integrations start from the joint fit with a constant geometry, \nFvTconstHarm\,h, not from Table~\ref{tab:transit}. The one-sided 95\% upper limit on the lengthening gives the bounds on the mutual inclination in Section~\ref{sec:prec}.
+
+\subsection{Further bodies} \label{sec:further}
+
+A distant fourth star would accelerate the centre of mass of the triple; a constant acceleration does not improve the astrometric fit ($\Delta\chi^2=\nAccChi$ for two parameters), which excludes companions above \nAccMten\,$\msun$ at 10\,au and \nAccMthirty\,$\msun$ at 30\,au. The \gaia\ image is not elongated, which excludes companions less than \nWidDGthirty\,mag fainter than the F star at 30\,au, and no second source appears in the raw images of \nImgN\ CCD crossings above five standard deviations between \nImgSepLo\ and \nImgSepHi\,au (stars heavier than \nImgMninety\,$\msun$ at about 90\,au and \nImgMfarLo--\nImgMfarHi\,$\msun$ beyond 250\,au). Between about 20 and 200\,au a star lighter than $0.3\,\msun$ would have escaped all three searches. Combining their completeness, \nFourthComplImf--\nFourthCompl\ depending on the assumed masses, with the frequency of higher-order multiples \citep{tokovinin2014}, a fourth star is present and missed with a probability of \nFourthLo--\nFourthHi, a range set by the assumptions.
+
+No planet is detected. In three-body integrations with massless test planets, over \nStabYr\,yr (\nPinYr\,yr inside the orbit of Ab), planets survive from all of \nFvPhN\ starting positions within \nFvInAall\,au of the F star (periods up to about \nFvInPup\,d), at \nFvAAlo--\nFvAAhi\,au around the inner pair (\nFvAPlo--\nFvAPhi\,d), within \nFvBAhi\,au of B, and from \nFvCAlo\,au to \nFvCAmax\,au (the outermost orbit tested) around all three stars, close to the empirical limits of \citet{holman1999}; the integrations cover a small fraction of the age of the system and contain no tides. To measure what the searches of Appendix~\ref{sec:novelty} would have found, I injected artificial transits into the raw aperture sums and repeated the processing and the search for each. The periodic search of Sectors~107--110 (a recovery being a peak within 1\% of the injected period with a signal detection efficiency of at least 7) recovers all \nMapUaN\ injected planets larger than $8\,\rearth$ at 1--3.5\,d, also with transit times perturbed by Ab, and the scan for single transits in all eight sectors (an event above $5\sigma$ at one of the transits) flags \nFvSingTwelvePct\ of injected planets of 12--$16\,\rearth$ at \nSingPlo--\nSingPhi\,d. A planet of B could not be seen, and the circumtriple orbits have periods longer than the \nTessSpanYr\,yr of the \tess\ data.
+
+\headroom{7.5}
+\section{Discussion} \label{sec:discussion}
+
+\subsection{The system} \label{sec:kind}
+
+\target\ is a compact hierarchical triple: an F dwarf with a $0.1\,\msun$ M dwarf on an 11.62-day orbit and, most probably, a larger M dwarf \nAoutInt\,au away. The inner pair is of the kind studied by the EBLM project, in which an F or G dwarf is eclipsed by an M dwarf that contributes almost no light \citep{vonboetticher2019,davis2026}; such pairs are common impostors among transiting giant-planet candidates. Many eclipsing binaries have third bodies \citep{borkovits2016,czavalinga2023}, but \target\ could not appear in such samples: its eclipses were unknown and DR3 held no orbit for it. If the orbits revolve in the same sense, their tilt of \nImutMin--$\nImutUpHi^\circ$ is typical of triples with outer separations below about 50\,au \citep{tokovinin2017}. In compact triples with such tilts eclipses change on human time scales \citep{borkovits2022}, and \citet{duan2026} describe a 12-day binary whose eclipses stopped between 2021 and 2023. If the lengthening of the transits is confirmed, \target\ belongs to this group at an earlier and slower stage.
+
+\subsection{Weighing transiting companions with \gaia\ epoch velocities} \label{sec:why}
+
+From the light curve alone, Ab was a giant planet with a probability of \nPriGPcorr, a figure set by occurrence rates rather than by the data. The \nNrvGood\ RVS epochs exclude a planet without a new observation, because a semi-amplitude of several \kms\ is measurable at $G=\nGmag$ while a planet's is not; to exclude a brown dwarf as well, the radius and the age prior were needed (Section~\ref{sec:nature}). Two features of this case should carry over to other candidates with several dozen epochs. The test is most sensitive at the period and phase that the transits fix: the velocities alone do not single out the period (Section~\ref{sec:ksig}), but with the phase fixed the signal ranks above all controls. And at a signal-to-noise ratio of a few per spectral sample, a template that contains the noise of the spectrum being measured biases the amplitude towards zero (Section~\ref{sec:kexp}); a leave-one-out template avoids this. Catalogue orbits of \gaia\ have served this purpose before \citep{tarrants2023,schmidt2023}, and for \target\ the DR4 catalogue holds one as well (Section~\ref{sec:dr4data}). The epoch velocities extend the test to candidates for which the pipeline found no orbit, because the transits supply the period and phase that a blind search has to find; how many candidates this settles remains to be measured on a larger sample.
+
+\subsection{Limitations} \label{sec:limits}
+
+Only the two detection tests (Sections~\ref{sec:orbit} and \ref{sec:ksig}) and the dimming expected at the two \gaia\ visits of 2017 were fixed before the release; the rest of the analysis, including the reading of the velocity test as a rank, the classification of Ab and the tests of the alternatives, was designed with the data in hand, and its probabilities deserve less trust than their formal values suggest. Both detections rest on ranks among control stars, because both noise models failed the check that was fixed with them, and \nNctlRV\ controls cannot give a false-alarm probability below \nRVCfapSigned. The class probabilities of Ab and the probabilities of H2 and H3 scale with priors from occurrence rates. The velocities come from spectra with a signal-to-noise ratio of \nSpecSNR, so the mass of Ab is uncertain by \nMbPipeRelErr, and its eccentricity is unknown. The radius of Ab carries a systematic \nKtotPct\ from the modulation of the red dwarf and from the dilution correction, based on a Gaussian model of two stars; a model with the PRF of the mission and all catalogued neighbours raises it by \nPrfKpct. The age of the F star is poorly constrained, which matters for the brown-dwarf alternative. That B is faint is an inference from a prior, a colour test against stars near the Sun and an extinction estimated from neighbouring stars, and I have not tested whether B is itself double. The mutual inclination, and with it the precession and the end of the transits, rests on the astrometric inclination alone, and the change of the duration is a hint.
+
+\subsection{Follow-up} \label{sec:tests}
+
+Ten spectra at a resolving power of several tens of thousands, spread over two orbits, would measure $K$ to a few per cent, constrain the eccentricity, show a second set of lines if B is bright, and give the lithium content as a check on the age; a few more over two years would show the \nKoutPred\,\kms\ motion on the outer orbit. At $G=\nGmag$ this is within reach of 2--4-m telescopes. With $K$ and the radius at a few per cent, Ab would test the radii of stars near $0.1\,\msun$; at present it lies about one standard deviation above the eclipsing M dwarfs of similar mass \citep{davis2026}. Ground-based photometry can exclude the red dwarf, $\nMdSep''$ away, from the aperture, which removes the largest systematic error of the \tess\ durations; two durations measured alike, one now and one in 2030, would test the drift, which predicts \nFvDTgroundLo--\nFvDTgroundHi\,min between them. The transit lasts about four hours and the star is southern; Table~\ref{tab:pred} lists the next transits and those observable in full from Sutherland (SAAO). \gaia\ DR5, covering about ten years, will add velocities and constrain an acceleration of the centre of mass.
+
+\begingroup\setlength{\tabcolsep}{2.5pt}
+\begin{deluxetable}{cccccc}
+\tabletypesize{\footnotesize}
+\tablecaption{Coming transits of \target, from \nToday\label{tab:pred}}
+\tablehead{\colhead{Epoch} & \colhead{Mid-transit (UTC)} & \colhead{BJD$_{\rm TDB}$} & \colhead{$\sigma$} & \colhead{LTT} & \colhead{SAAO} \\[-9pt] & & & \colhead{(min)} & \colhead{(min)} & }
+\startdata
+251 & 2026-12-19 01:24 & 2461393.5639 & 1.7 & $-1.4$ & no \\
+252 & 2026-12-30 16:24 & 2461405.1884 & 1.7 & $-1.7$ & no \\
+253 & 2027-01-11 07:23 & 2461416.8129 & 1.7 & $-1.9$ & no \\
+254 & 2027-01-22 22:23 & 2461428.4374 & 1.7 & $-2.1$ & yes \\
+255 & 2027-02-03 13:23 & 2461440.0619 & 1.7 & $-2.3$ & no \\
+256 & 2027-02-15 04:23 & 2461451.6865 & 1.7 & $-2.5$ & no \\
+\hline
+286 & 2028-01-29 22:01 & 2461800.4216 & 2.1 & $-0.3$ & yes \\
+318 & 2029-02-04 21:38 & 2462172.4058 & 2.5 & $-2.2$ & yes \\
+350 & 2030-02-11 21:16 & 2462544.3900 & 3.0 & $-2.1$ & yes \\
+382 & 2031-02-18 20:54 & 2462916.3742 & 3.5 & $-2.1$ & yes
+\enddata
+\tablecomments{Upper block: the next six transits. Lower block: later transits observable in full from Sutherland, with the star more than $30^\circ$ above the horizon and the Sun more than $12^\circ$ below it. Epoch counts orbits from the epoch of Table~\ref{tab:transit}, and $\sigma$ is the uncertainty of that linear ephemeris. LTT is the light-travel-time shift predicted for the faint B relative to the linear ephemeris; it is not included in the listed times. UTC times are at the Earth.}
+\end{deluxetable}
+\endgroup
+
+\section{Conclusions} \label{sec:summary}
+
+\begin{enumerate}\raggedright
+\item \target, an F dwarf at $\nDist\pm\nDistErr$\,pc, shows an 11.62-day transit of depth \nDepthPct\% in eight \tess\ sectors from 2018 to 2026, and \gaia\ observed one transit in 2017. The transiting body has $\nRbJ\pm\nRbJErr\,\rjup$, with a further systematic uncertainty of \nKtotPct.
+\item The epoch velocities of \gaia\ DR4 vary with the period and phase of the transits, with a semi-amplitude of $\nKfixPipe\pm\nKfixPipeErr$\,\kms\ and a false-alarm probability of at most \nRVCfap\ against \nNctlRV\ control stars. Two re-extractions from the same spectra agree, and the spectroscopic orbit of the catalogue, found in the same velocities without the transits, lies \nGsbDP\ standard deviations from the \tess\ period. The transiting companion has $\nMbPipe\pm\nMbPipeErr\,\msun$ and is a star with a probability of at least \nFvStarLogSys\ under every age prior tried.
+\item The epoch astrometry contains a \nPoutInt-day orbit, stronger than in any of \nNctlAst\ control stars; the catalogue pipeline finds it in the same positions. The third body has $\nMB\pm\nMBerr\,\msun$ at \nAout\,au if it is faint, which the prior, the transit times and above all the colour of the system favour, with a probability of about \nPfaint.
+\item The two orbital planes are inclined to each other by at least $\nImutMin\pm\nImutMinErr^\circ$. Three-body integrations predict a precession period of \nNodLo--\nNodHi\,yr and transits during \nFracEclLo--\nFracEclHi\ of each cycle. A lengthening of the transit is hinted at (\nBdotPreZ--\nBdotHarmZ\ standard deviations) and can be tested from the ground by 2030.
+\item No planet and no fourth star are detected.
+\end{enumerate}
+
+\section*{Acknowledgments}
+\begin{acknowledgments}
+This paper includes data collected by the \tess\ mission, which are publicly available from the Mikulski Archive for Space Telescopes (MAST). Funding for the \tess\ mission is provided by NASA's Science Mission Directorate. I acknowledge the use of public \tess\ data from pipelines at the \tess\ Science Office and at the \tess\ Science Processing Operations Center. This work has made use of data from the European Space Agency (ESA) mission \gaia\ (\url{https://www.cosmos.esa.int/gaia}), processed by the \gaia\ Data Processing and Analysis Consortium (DPAC; see \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the \gaia\ Multilateral Agreement. \gaia\ DR4 data were obtained from the ESA \gaia\ Archive and its partner data centres. This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program \citep{christiansen2025}. This research has made use of the Exoplanet Follow-up Observation Program (ExoFOP; DOI: \href{https://doi.org/10.26134/ExoFOP5}{10.26134/ExoFOP5}) website, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: \href{https://doi.org/10.26093/cds/vizier}{10.26093/cds/vizier}; \citealt{ochsenbein2000}), and of the SIMBAD database, CDS, Strasbourg Astronomical Observatory, France \citep{wenger2000}.
+
+{\dimen0=\parindent \raggedright \parindent=\dimen0 The \tess\ light curves, target pixel files, full-frame images and Quick-Look Pipeline light curves used here are available at MAST (\href{https://doi.org/10.17909/t9-nmc8-f686}{doi:10.17909/t9-nmc8-f686}, \href{https://doi.org/10.17909/t9-yk4w-zc73}{doi:10.17909/t9-yk4w-zc73}, \href{https://doi.org/10.17909/0cp4-2j79}{doi:10.17909/0cp4-2j79}, \href{https://doi.org/10.17909/t9-r086-e880}{doi:10.17909/t9-r086-e880}).\par}
+
+\textit{Use of AI.} The analysis code, the figures and the text of this paper were produced with AI research assistants (a combination of Anthropic Claude models and open-weight frontier models, used in the Hermes Agent framework and in Claude Code) working under my direction. AI models that had taken no part in the analysis checked the code and the manuscript. I take responsibility for the content. Every reference with a DOI was checked against Crossref.
+
+{\dimen0=\parindent \raggedright \parindent=\dimen0 \textit{Data and code.} The analysis code, the result files, the \nNrv\ epoch velocities with my re-extractions, the lists of control stars and the dated record of the detection criteria are available on Zenodo (\href{https://doi.org/10.5281/zenodo.24982208}{doi:10.5281/zenodo.24982208}) and GitHub (\url{https://github.com/arda-tugsat/tic317801367}).\par}
+\end{acknowledgments}
+
+\facilities{TESS, Gaia, GALEX, Exoplanet Archive, ExoFOP}
+
+\software{{\raggedright Python \nVPython, astropy \nVAstropy\ \citep{astropy2022}, astroquery \nVAstroquery, batman \nVBatman\ \citep{kreidberg2015}, dynesty \nVDynesty\ \citep{speagle2020}, emcee \nVEmcee\ \citep{foremanmackey2013}, Lightkurve \nVLightkurve\ \citep{lightkurve2018}, matplotlib \nVMatplotlib, numpy \nVNumpy, pandas \nVPandas, PyTorch \nVTorch, pyvo \nVPyvo, REBOUND \nVRebound\ \citep{rein2012,rein2015,rein2015ias}, scipy \nVScipy, tess-point \nVTessPoint, TRICERATOPS \nVTriceratops\ \citep{giacalone2021}, wotan \nVWotan\ \citep{hippke2019wotan}\endgraf}}
+
+\headroom{9}
+\appendix
+\restartappendixnumbering
+
+\section{Transit times} \label{sec:ttimes}
+
+Table~\ref{tab:ttimes} lists the mid-transit times of the 18 transits observed by \tess, measured as described in Section~\ref{sec:ttv}.
+
+\begingroup\setlength{\tabcolsep}{2.5pt}
+\begin{deluxetable}{ccccccc}[h!]
+\tabletypesize{\footnotesize}
+\tablecaption{Mid-transit times of \target\label{tab:ttimes}}
+\tablehead{\colhead{Epoch} & \colhead{Sector} & \colhead{Data} & \colhead{Date} & \colhead{$T_c$ (BJD$_{\rm TDB}$)} & \colhead{$\sigma$} & \colhead{O$-$C} \\[-9pt] & & & & & \colhead{(min)} & \colhead{(min)}}
+\startdata
+0 & 6 & 2 min & 2018-12-23 & 2458475.80492 & 3.2 & $-11.6$ \\
+1 & 6 & 2 min & 2019-01-03 & 2458487.44343 & 4.0 & $+8.6$ \\
+63 & 33 & 2 min & 2020-12-24 & 2459208.16079 & 2.5 & $+5.7$ \\
+64 & 33 & 2 min & 2021-01-05 & 2459219.78431 & 6.8 & $+4.3$ \\
+189 & 87 & 200 s & 2024-12-28 & 2460672.84604 & 2.2 & $+2.1$ \\
+190 & 87 & 200 s & 2025-01-08 & 2460684.46456 & 2.5 & $-6.5$ \\
+217 & 98 & 200 s & 2025-11-18 & 2460998.32993 & 2.9 & $-1.1$ \\
+219 & 98 & 200 s & 2025-12-12 & 2461021.58146 & 5.0 & $+2.5$ \\
+220 & 98 & 200 s & 2025-12-23 & 2461033.20497 & 4.3 & $+1.1$ \\
+221 & 98 & 200 s & 2026-01-04 & 2461044.82499 & 4.3 & $-5.4$ \\
+240 & 107 & 2 min & 2026-08-13 & 2461265.69675 & 2.5 & $+3.4$ \\
+242 & 107 & 2 min & 2026-09-05 & 2461288.94278 & 3.6 & $-0.8$ \\
+243 & 108 & 2 min & 2026-09-17 & 2461300.56979 & 2.5 & $+2.8$ \\
+244 & 108 & 2 min & 2026-09-28 & 2461312.18831 & 2.9 & $-5.9$ \\
+245 & 109 & 200 s & 2026-10-10 & 2461323.81732 & 5.0 & $+0.6$ \\
+246 & 109 & 200 s & 2026-10-21 & 2461335.44233 & 3.6 & $+1.3$ \\
+247 & 110 & 200 s & 2026-11-02 & 2461347.05885 & 4.7 & $-10.1$ \\
+248 & 110 & 200 s & 2026-11-14 & 2461358.69436 & 3.2 & $+5.7$
+\enddata
+\tablecomments{Epoch is the number of orbits since the epoch of Table~\ref{tab:transit}, and O$-$C is relative to that ephemeris. Uncertainties are formal; the scatter implies that they are underestimated by a factor of \ninflation.}
+\end{deluxetable}
+\endgroup
+
+\section{Earlier reports and other signals} \label{sec:novelty}
+
+On 2026 November 29 and 30 neither star had an entry in the ExoFOP lists of TOIs (8\,175 rows) and community candidates (5\,139 rows), and the F star had none among the SPOC threshold-crossing events of Sectors~1--108. The red dwarf has one, at 14.2011\,d, made of two events, one on its rotational modulation and one immediately before a flare, neither at an 11.62-day transit. The F star is not in the \tess\ eclipsing-binary catalogue of \citet{prsa2022}, the T16 catalogue \citep{roth2026}, the \gaia\ DR3 tables of eclipsing binaries and variables, VSX, ASAS-SN, ATLAS or the Zwicky Transient Facility, or among the vetted eclipsing binaries of \citet{kostov2025}, although it is in their unvetted list of stars with eclipse-like features, without a period or depth. Two automated searches of the full-frame images list it with a score of zero: \citet{ijspeert2024}, with a period of 12.708\,d and a reference time of BTJD 2208.163, 3\,min from the measured middle of the transit of Sector~33 at epoch 63, and \citet{green2023}, with 0.451\,d, close to the rotation period of the red dwarf. On 2026 December 8 the ExoFOP pages of both stars still listed no TOI, community candidate or uploaded file. No companion was listed in the Washington Double Star Catalog \citep{mason2001}, by \citet{elbadry2021} or among the non-single stars of \gaia\ DR3, and RAVE, APOGEE, GALAH and LAMOST have not observed the star. On \nFvQueryDate\ SIMBAD had no entry for either star, and \target\ was in neither the DR4 table of planetary-transit candidates \citep{binnenfeld2026} nor its table of exoplanet candidates. What this paper adds to the DR4 rows of Section~\ref{sec:dr4data} is the identification of the spectroscopic orbit with a transit, the radius and mass of the transiting star, the test of the outer orbit against control stars, and the geometry of the triple.
+
+A search of Sectors~107--110 for further periodic transits (up to 33\,d) finds its strongest peak at \nFvBlsP\,d (SDE \nFvSdeSearch), which is also the strongest peak in most of the searches of injected planets that missed their planet; I attribute it to noise. A scan of all sectors for single events of 2--10\,h finds \nSingNreal\ events above $5\sigma$, each instrumental, on the red dwarf or absent from the unflagged data, except one 10-h dip in Sector~6 that a local baseline reduces to below $2\sigma$ and that QLP and TGLC do not show. \gaia\ DR4 lists a rotation period of \nRotP\,d for the F star, which loses its significance when a signal locked to the scan angle is removed. Doppler beaming by the orbit of the F star would be \nBeamExp\,ppm, far below the noise of the \tess\ data.
+
+\headroom{9}
+
+\begin{thebibliography}{}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\bibitem[{Anders} et~al.(2022)]{anders2022} Anders, F., Khalatyan, A., Queiroz, A. B. A., et~al. 2022, A\&A, 658, A91, doi:\href{https://doi.org/10.1051/0004-6361/202142369}{10.1051/0004-6361/202142369}
+\bibitem[{Astropy Collaboration} et~al.(2022)]{astropy2022} Astropy Collaboration, Price-Whelan, A. M., Lim, P. L., et~al. 2022, ApJ, 935, 167, doi:\href{https://doi.org/10.3847/1538-4357/ac7c74}{10.3847/1538-4357/ac7c74}
+\bibitem[{Baraffe} et~al.(2015)]{baraffe2015} Baraffe, I., Homeier, D., Allard, F., et~al. 2015, A\&A, 577, A42, doi:\href{https://doi.org/10.1051/0004-6361/201425481}{10.1051/0004-6361/201425481}
+\bibitem[{Binnenfeld} et~al.(2026)]{binnenfeld2026} Binnenfeld, A., Zucker, S., Mazeh, T., et~al. 2026, \href{https://arxiv.org/abs/2612.03385}{arXiv:2612.03385}
+\bibitem[{Blomme} et~al.(2026)]{blomme2026} Blomme, R., Fr\'emat, Y., Marchal, O., et~al. 2026, \href{https://arxiv.org/abs/2612.04042}{arXiv:2612.04042}
+\bibitem[{Borkovits} et~al.(2016)]{borkovits2016} Borkovits, T., Hajdu, T., Sztakovics, J., et~al. 2016, MNRAS, 455, 4136, doi:\href{https://doi.org/10.1093/mnras/stv2530}{10.1093/mnras/stv2530}
+\bibitem[{Borkovits} et~al.(2022)]{borkovits2022} Borkovits, T., Rappaport, S. A., Toonen, S., et~al. 2022, MNRAS, 515, 3773, doi:\href{https://doi.org/10.1093/mnras/stac1983}{10.1093/mnras/stac1983}
+\bibitem[{Brasseur} et~al.(2019)]{brasseur2019} Brasseur, C.~E., Phillip, C., Fleming, S.~W., et~al. 2019, Astrocut: Tools for creating cutouts of TESS images, Astrophysics Source Code Library, ascl:1905.007
+\bibitem[{Bryson} et~al.(2013)]{bryson2013} Bryson, S. T., Jenkins, J. M., Gilliland, R. L., et~al. 2013, PASP, 125, 889, doi:\href{https://doi.org/10.1086/671767}{10.1086/671767}
+\bibitem[{Chabrier} et~al.(2023)]{chabrier2023} Chabrier, G., Baraffe, I., Phillips, M., et~al. 2023, A\&A, 671, A119, doi:\href{https://doi.org/10.1051/0004-6361/202243832}{10.1051/0004-6361/202243832}
+\bibitem[{Chen} \& {Kipping}(2017)]{chen2017} Chen, J., \& Kipping, D. 2017, ApJ, 834, 17, doi:\href{https://doi.org/10.3847/1538-4357/834/1/17}{10.3847/1538-4357/834/1/17}
+\bibitem[{Christiansen} et~al.(2025)]{christiansen2025} Christiansen, J. L., McElroy, D. L., Harbut, M., et~al. 2025, PSJ, 6, 186, doi:\href{https://doi.org/10.3847/PSJ/ade3c2}{10.3847/PSJ/ade3c2}
+\bibitem[{Claret}(2017)]{claret2017} Claret, A. 2017, A\&A, 600, A30, doi:\href{https://doi.org/10.1051/0004-6361/201629705}{10.1051/0004-6361/201629705}
+\bibitem[{Creevey} et~al.(2026a)]{creevey2026ap} Creevey, O.~L., Andrae, R., Baudeau, N., et~al. 2026a, \href{https://arxiv.org/abs/2612.04802}{arXiv:2612.04802}
+\bibitem[{Creevey} et~al.(2026b)]{creevey2026} Creevey, O. L., Casamiquela, L., Lebreton, Y., et~al. 2026b, A\&A, 714, A344, doi:\href{https://doi.org/10.1051/0004-6361/202661086}{10.1051/0004-6361/202661086}
+\bibitem[{Czavalinga} et~al.(2023)]{czavalinga2023} Czavalinga, D. R., Mitnyan, T., Rappaport, S. A., et~al. 2023, A\&A, 670, A75, doi:\href{https://doi.org/10.1051/0004-6361/202245300}{10.1051/0004-6361/202245300}
+\bibitem[{Davis} et~al.(2026)]{davis2026} Davis, Y.~T., Triaud, A.~H.~M.~J., Martin, D.~V., et~al. 2026, \href{https://arxiv.org/abs/2610.18338}{arXiv:2610.18338}
+\bibitem[{Dawson} \& {Johnson}(2012)]{dawson2012} Dawson, R. I., \& Johnson, J. A. 2012, ApJ, 756, 122, doi:\href{https://doi.org/10.1088/0004-637X/756/2/122}{10.1088/0004-637X/756/2/122}
+\bibitem[{Duan} et~al.(2026)]{duan2026} Duan, X.-W., Xiao, G.-Y., \& Feng, F. 2026, \href{https://arxiv.org/abs/2611.41608}{arXiv:2611.41608}
+\bibitem[{El-Badry} et~al.(2021)]{elbadry2021} El-Badry, K., Rix, H.-W., \& Heintz, T. M. 2021, MNRAS, 506, 2269, doi:\href{https://doi.org/10.1093/mnras/stab323}{10.1093/mnras/stab323}
+\bibitem[{Fabricius} et~al.(2026)]{fabricius2026} Fabricius, C., Babusiaux, C., Luri, X., et~al. 2026, \href{https://arxiv.org/abs/2612.02792}{arXiv:2612.02792}
+\bibitem[{Fischer} \& {Valenti}(2005)]{fischer2005} Fischer, D. A., \& Valenti, J. 2005, ApJ, 622, 1102, doi:\href{https://doi.org/10.1086/428383}{10.1086/428383}
+\bibitem[{Foreman-Mackey} et~al.(2013)]{foremanmackey2013} Foreman-Mackey, D., Hogg, D. W., Lang, D., et~al. 2013, PASP, 125, 306, doi:\href{https://doi.org/10.1086/670067}{10.1086/670067}
+\bibitem[{Gaia Collaboration} et~al.(2016)]{prusti2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1, doi:\href{https://doi.org/10.1051/0004-6361/201629272}{10.1051/0004-6361/201629272}
+\bibitem[{Gaia Collaboration} et~al.(2018)]{gaia2018} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2018, A\&A, 616, A1, doi:\href{https://doi.org/10.1051/0004-6361/201833051}{10.1051/0004-6361/201833051}
+\bibitem[{Gaia Collaboration} et~al.(2023)]{gaia2023} Gaia Collaboration, Vallenari, A., Brown, A. G. A., et~al. 2023, A\&A, 674, A1, doi:\href{https://doi.org/10.1051/0004-6361/202243940}{10.1051/0004-6361/202243940}
+\bibitem[{Gaia Collaboration} et~al.(2026)]{gaia2026} Gaia Collaboration, Brown, A.~G.~A., Vallenari, A., et~al. 2026, \href{https://arxiv.org/abs/2612.06191}{arXiv:2612.06191}
+\bibitem[{Giacalone} et~al.(2021)]{giacalone2021} Giacalone, S., Dressing, C. D., Jensen, E. L. N., et~al. 2021, AJ, 161, 24, doi:\href{https://doi.org/10.3847/1538-3881/abc6af}{10.3847/1538-3881/abc6af}
+\bibitem[{Green} et~al.(2023)]{green2023} Green, M.~J., Maoz, D., Mazeh, T., et~al. 2023, MNRAS, 522, 29, doi:\href{https://doi.org/10.1093/mnras/stad915}{10.1093/mnras/stad915}
+\bibitem[{Guerrero} et~al.(2021)]{guerrero2021} Guerrero, N. M., Seager, S., Huang, C. X., et~al. 2021, ApJS, 254, 39, doi:\href{https://doi.org/10.3847/1538-4365/abefe1}{10.3847/1538-4365/abefe1}
+\bibitem[{Halbwachs} et~al.(2023)]{halbwachs2023} Halbwachs, J.-L., Pourbaix, D., Arenou, F., et~al. 2023, A\&A, 674, A9, doi:\href{https://doi.org/10.1051/0004-6361/202243969}{10.1051/0004-6361/202243969}
+\bibitem[{Han} \& {Brandt}(2023)]{han2023} Han, T., \& Brandt, T. D. 2023, AJ, 165, 71, doi:\href{https://doi.org/10.3847/1538-3881/acaaa7}{10.3847/1538-3881/acaaa7}
+\bibitem[{Hern\'andez} et~al.(2026)]{hernandez2026} Hern\'andez, J., Lindegren, L., Klioner, S., et~al. 2026, \href{https://arxiv.org/abs/2612.03167}{arXiv:2612.03167}
+\bibitem[{Hippke} et~al.(2019)]{hippke2019wotan} Hippke, M., David, T. J., Mulders, G. D., et~al. 2019, AJ, 158, 143, doi:\href{https://doi.org/10.3847/1538-3881/ab3984}{10.3847/1538-3881/ab3984}
+\bibitem[{Holman} \& {Wiegert}(1999)]{holman1999} Holman, M. J., \& Wiegert, P. A. 1999, AJ, 117, 621, doi:\href{https://doi.org/10.1086/300695}{10.1086/300695}
+\bibitem[{Huang} et~al.(2020)]{huang2020} Huang, C. X., Vanderburg, A., P\'{a}l, A., et~al. 2020, RNAAS, 4, 204, doi:\href{https://doi.org/10.3847/2515-5172/abca2e}{10.3847/2515-5172/abca2e}
+\bibitem[{IJspeert} et~al.(2024)]{ijspeert2024} IJspeert, L.~W., Tkachenko, A., Johnston, C., \& Aerts, C. 2024, A\&A, 691, A242, doi:\href{https://doi.org/10.1051/0004-6361/202450507}{10.1051/0004-6361/202450507}
+\bibitem[{Irwin}(1952)]{irwin1952} Irwin, J. B. 1952, ApJ, 116, 211, doi:\href{https://doi.org/10.1086/145604}{10.1086/145604}
+\bibitem[{Jenkins} et~al.(2016)]{jenkins2016} Jenkins, J. M., Twicken, J. D., McCauliff, S., et~al. 2016, Proc.~SPIE, 9913, 99133E, doi:\href{https://doi.org/10.1117/12.2233418}{10.1117/12.2233418}
+\bibitem[{Katz} et~al.(2023)]{katz2023} Katz, D., Sartoretti, P., Guerrier, A., et~al. 2023, A\&A, 674, A5, doi:\href{https://doi.org/10.1051/0004-6361/202244220}{10.1051/0004-6361/202244220}
+\bibitem[{Kipping}(2013)]{kipping2013} Kipping, D.~M. 2013, MNRAS, 435, 2152, doi:\href{https://doi.org/10.1093/mnras/stt1435}{10.1093/mnras/stt1435}
+\bibitem[{Kostov} et~al.(2025)]{kostov2025} Kostov, V. B., Powell, B. P., Fornear, A. U., et~al. 2025, ApJS, 279, 50, doi:\href{https://doi.org/10.3847/1538-4365/ade2d8}{10.3847/1538-4365/ade2d8}
+\bibitem[{Kov\'{a}cs} et~al.(2002)]{kovacs2002} Kov\'{a}cs, G., Zucker, S., \& Mazeh, T. 2002, A\&A, 391, 369, doi:\href{https://doi.org/10.1051/0004-6361:20020802}{10.1051/0004-6361:20020802}
+\bibitem[{Kreidberg}(2015)]{kreidberg2015} Kreidberg, L. 2015, PASP, 127, 1161, doi:\href{https://doi.org/10.1086/683602}{10.1086/683602}
+\bibitem[{Lightkurve Collaboration}(2018)]{lightkurve2018} Lightkurve Collaboration, Cardoso, J.~V.~d.~M., Hedges, C., et~al. 2018, Lightkurve: Kepler and TESS time series analysis in Python, Astrophysics Source Code Library, ascl:1812.013
+\bibitem[{Lindegren} et~al.(2021)]{lindegren2021} Lindegren, L., Klioner, S. A., Hern\'{a}ndez, J., et~al. 2021, A\&A, 649, A2, doi:\href{https://doi.org/10.1051/0004-6361/202039709}{10.1051/0004-6361/202039709}
+\bibitem[{Mardling} \& {Aarseth}(2001)]{mardling2001} Mardling, R. A., \& Aarseth, S. J. 2001, MNRAS, 321, 398, doi:\href{https://doi.org/10.1046/j.1365-8711.2001.03974.x}{10.1046/j.1365-8711.2001.03974.x}
+\bibitem[{Martin} et~al.(2005)]{martin2005} Martin, D. C., Fanson, J., Schiminovich, D., et~al. 2005, ApJL, 619, L1, doi:\href{https://doi.org/10.1086/426387}{10.1086/426387}
+\bibitem[{Mason} et~al.(2001)]{mason2001} Mason, B. D., Wycoff, G. L., Hartkopf, W. I., et~al. 2001, AJ, 122, 3466, doi:\href{https://doi.org/10.1086/323920}{10.1086/323920}
+\bibitem[{Moe} \& {Di Stefano}(2017)]{moe2017} Moe, M., \& Di Stefano, R. 2017, ApJS, 230, 15, doi:\href{https://doi.org/10.3847/1538-4365/aa6fb6}{10.3847/1538-4365/aa6fb6}
+\bibitem[{Moe} \& {Kratter}(2021)]{moe2021} Moe, M., \& Kratter, K. M. 2021, MNRAS, 507, 3593, doi:\href{https://doi.org/10.1093/mnras/stab2328}{10.1093/mnras/stab2328}
+\bibitem[{Naoz}(2016)]{naoz2016} Naoz, S. 2016, ARA\&A, 54, 441, doi:\href{https://doi.org/10.1146/annurev-astro-081915-023315}{10.1146/annurev-astro-081915-023315}
+\bibitem[{Ochsenbein} et~al.(2000)]{ochsenbein2000} Ochsenbein, F., Bauer, P., \& Marcout, J. 2000, A\&AS, 143, 23, doi:\href{https://doi.org/10.1051/aas:2000169}{10.1051/aas:2000169}
+\bibitem[{Palicio} et~al.(2026)]{palicio2026} Palicio, P.~A., Recio-Blanco, A., de Laverny, P., et~al. 2026, \href{https://arxiv.org/abs/2612.03724}{arXiv:2612.03724}
+\bibitem[{Pecaut} \& {Mamajek}(2013)]{pecaut2013} Pecaut, M. J., \& Mamajek, E. E. 2013, ApJS, 208, 9, doi:\href{https://doi.org/10.1088/0067-0049/208/1/9}{10.1088/0067-0049/208/1/9}
+\bibitem[{Powell} et~al.(2022)]{powell2022} Powell, B. P., Kruse, E., Montet, B. T., et~al. 2022, RNAAS, 6, 111, doi:\href{https://doi.org/10.3847/2515-5172/ac74c4}{10.3847/2515-5172/ac74c4}
+\bibitem[{Pr\v{s}a} et~al.(2022)]{prsa2022} Pr\v{s}a, A., Kochoska, A., Conroy, K. E., et~al. 2022, ApJS, 258, 16, doi:\href{https://doi.org/10.3847/1538-4365/ac324a}{10.3847/1538-4365/ac324a}
+\bibitem[{Rein} \& {Liu}(2012)]{rein2012} Rein, H., \& Liu, S.-F. 2012, A\&A, 537, A128, doi:\href{https://doi.org/10.1051/0004-6361/201118085}{10.1051/0004-6361/201118085}
+\bibitem[{Rein} \& {Spiegel}(2015)]{rein2015ias} Rein, H., \& Spiegel, D. S. 2015, MNRAS, 446, 1424, doi:\href{https://doi.org/10.1093/mnras/stu2164}{10.1093/mnras/stu2164}
+\bibitem[{Rein} \& {Tamayo}(2015)]{rein2015} Rein, H., \& Tamayo, D. 2015, MNRAS, 452, 376, doi:\href{https://doi.org/10.1093/mnras/stv1257}{10.1093/mnras/stv1257}
+\bibitem[{Ricker} et~al.(2015)]{ricker2015} Ricker, G. R., Winn, J. N., Vanderspek, R., et~al. 2015, JATIS, 1, 014003, doi:\href{https://doi.org/10.1117/1.JATIS.1.1.014003}{10.1117/1.JATIS.1.1.014003}
+\bibitem[{Roth} et~al.(2026)]{roth2026} Roth, J. T., Hartman, J. D., Bakos, G. \'{A}., et~al. 2026, ApJS, 284, 19, doi:\href{https://doi.org/10.3847/1538-4365/ae5b6c}{10.3847/1538-4365/ae5b6c}
+\bibitem[{Santerne} et~al.(2016)]{santerne2016} Santerne, A., Moutou, C., Tsantaki, M., et~al. 2016, A\&A, 587, A64, doi:\href{https://doi.org/10.1051/0004-6361/201527329}{10.1051/0004-6361/201527329}
+\bibitem[{Schlafly} \& {Finkbeiner}(2011)]{schlafly2011} Schlafly, E. F., \& Finkbeiner, D. P. 2011, ApJ, 737, 103, doi:\href{https://doi.org/10.1088/0004-637X/737/2/103}{10.1088/0004-637X/737/2/103}
+\bibitem[{Schmidt} et~al.(2023)]{schmidt2023} Schmidt, S.~P., Schlaufman, K.~C., Ding, K., et~al. 2023, AJ, 166, 225, doi:\href{https://doi.org/10.3847/1538-3881/ad0135}{10.3847/1538-3881/ad0135}
+\bibitem[{Schwarz}(1978)]{schwarz1978} Schwarz, G. 1978, Ann.~Stat., 6, 461, doi:\href{https://doi.org/10.1214/aos/1176344136}{10.1214/aos/1176344136}
+\bibitem[{Seager} \& {Mallen-Ornelas}(2003)]{seager2003} Seager, S., \& Mallen-Ornelas, G. 2003, ApJ, 585, 1038, doi:\href{https://doi.org/10.1086/346105}{10.1086/346105}
+\bibitem[{S{\"o}derhjelm}(1975)]{soderhjelm1975} S{\"o}derhjelm, S. 1975, A\&A, 42, 229
+\bibitem[{Speagle}(2020)]{speagle2020} Speagle, J. S. 2020, MNRAS, 493, 3132, doi:\href{https://doi.org/10.1093/mnras/staa278}{10.1093/mnras/staa278}
+\bibitem[{Stassun} et~al.(2019)]{stassun2019} Stassun, K. G., Oelkers, R. J., Paegert, M., et~al. 2019, AJ, 158, 138, doi:\href{https://doi.org/10.3847/1538-3881/ab3467}{10.3847/1538-3881/ab3467}
+\bibitem[{Tarrants} \& {Mendes}(2023)]{tarrants2023} Tarrants, T., \& Mendes, E. 2023, \href{https://arxiv.org/abs/2310.12380}{arXiv:2310.12380}
+\bibitem[{Tauris} \& {Savonije}(1999)]{tauris1999} Tauris, T.~M., \& Savonije, G.~J. 1999, A\&A, 350, 928, \href{https://arxiv.org/abs/astro-ph/9909147}{arXiv:astro-ph/9909147}
+\bibitem[{Tokovinin}(2014)]{tokovinin2014} Tokovinin, A. 2014, AJ, 147, 87, doi:\href{https://doi.org/10.1088/0004-6256/147/4/87}{10.1088/0004-6256/147/4/87}
+\bibitem[{Tokovinin}(2017)]{tokovinin2017} Tokovinin, A. 2017, ApJ, 844, 103, doi:\href{https://doi.org/10.3847/1538-4357/aa7746}{10.3847/1538-4357/aa7746}
+\bibitem[{Vanderspek} et~al.(2018)]{vanderspek2018} Vanderspek, R., Doty, J.~P., Fausnaugh, M., et~al. 2018, TESS Instrument Handbook (v0.1), Tech. rep., Kavli Institute for Astrophysics and Space Science, Massachusetts Institute of Technology
+\bibitem[{von Boetticher} et~al.(2019)]{vonboetticher2019} von Boetticher, A., Triaud, A. H. M. J., Queloz, D., et~al. 2019, A\&A, 625, A150, doi:\href{https://doi.org/10.1051/0004-6361/201834539}{10.1051/0004-6361/201834539}
+\bibitem[{Wenger} et~al.(2000)]{wenger2000} Wenger, M., Ochsenbein, F., Egret, D., et~al. 2000, A\&AS, 143, 9, doi:\href{https://doi.org/10.1051/aas:2000332}{10.1051/aas:2000332}
+\end{thebibliography}
+
+\end{document}

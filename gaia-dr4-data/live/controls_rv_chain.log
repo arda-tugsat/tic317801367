@@ -1,0 +1,12 @@
+controls_rv: 69 tiles of radius 1.8 deg cover the 10.0-deg cone
+  tile 1/69: 492 rows
+  tile 11/69: 601 rows
+  tile 21/69: 438 rows
+  tile 31/69: 769 rows
+  tile 41/69: 887 rows
+  tile 51/69: 1033 rows
+  tile 61/69: 1189 rows
+controls_rv: union 35444, inside the 10.0-deg cone 25040, kept the 120 with the smallest random_index
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 2: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 3: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')

@@ -1,0 +1,84 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier (unique within a particular Data Release)
+#   meta: !!omap
+#   - {ucd: meta.id}
+# - name: ra
+#   unit: deg
+#   datatype: float64
+#   description: Right ascension
+#   meta: !!omap
+#   - {ucd: pos.eq.ra;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C1'}
+# - name: dec
+#   unit: deg
+#   datatype: float64
+#   description: Declination
+#   meta: !!omap
+#   - {ucd: pos.eq.dec;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C2'}
+# - name: phot_g_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: G-band mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: bp_rp
+#   unit: mag
+#   datatype: float32
+#   description: BP - RP colour
+#   meta: !!omap
+#   - {ucd: phot.color;em.opt.B;em.opt.R}
+# - name: parallax
+#   unit: mas
+#   datatype: float64
+#   description: Parallax
+#   meta: !!omap
+#   - {ucd: pos.parallax.trig}
+# - name: ruwe
+#   datatype: float32
+#   description: Renormalised unit weight error
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: astrometric_excess_noise
+#   unit: mas
+#   datatype: float32
+#   description: Rescaled Excess noise of the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: radial_velocity
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: rv_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute the radial velocity
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: grvs_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated Grvs magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: random_index
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# schema: astropy-2.0
+source_id ra dec phot_g_mean_mag bp_rp parallax ruwe astrometric_excess_noise radial_velocity rv_nb_transits grvs_mag random_index
+3010235031785332608 85.08945047456154 -11.341960096679172 12.946069 0.740118 1.6407331305795905 0.9357192 0.0 36.413517 37 12.273131 1519037270
+3009488605126735872 85.41142535007536 -11.284084224551814 12.943854 0.8255358 1.3162289865114496 1.0482589 0.015773715 15.435273 32 12.234007 972906983
+3010237509984081920 85.109262357219 -11.285961980777484 13.143936 0.79409885 1.1413192173451527 0.96080244 0.0 19.457169 28 12.452304 1757023449
+3010305056932116608 84.76678189346389 -11.060773349272417 13.128047 0.8126478 1.7541955749543814 1.0037585 0.0 42.587723 31 12.418718 1301381436
+3009408546936313344 85.58035468596084 -11.801765017226739 13.018439 0.7718315 1.0762195407685136 1.31402 0.096059814 21.163351 33 12.354214 1458247243
+3009461735811300096 85.43275404103129 -11.631740594576922 13.047943 0.77451897 1.5288242253113429 0.9992866 0.0 32.252506 35 12.395123 845163134
+3009495030397510016 85.4201053817567 -11.150221538143018 13.071446 0.84047985 1.1099558448648006 0.97403574 0.0 65.943954 40 12.3309765 68078471

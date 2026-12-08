@@ -1,0 +1,23 @@
+{
+ "candidate": {
+  "n": 3,
+  "z_mean": 13.634525294940039,
+  "z_sd": 0.9361603056743611,
+  "frac_lnLR_star_gt3": 1.0,
+  "frac_lnLR_star_lt_m3": 0.0
+ },
+ "false_positive": {
+  "n": 3,
+  "z_mean": 44.399591301199585,
+  "z_sd": 3.796569943751223,
+  "frac_lnLR_star_gt3": 1.0,
+  "frac_lnLR_star_lt_m3": 0.0
+ },
+ "planet": {
+  "n": 3,
+  "z_mean": 0.22354150494666356,
+  "z_sd": 1.2153317307413287,
+  "frac_lnLR_star_gt3": 0.0,
+  "frac_lnLR_star_lt_m3": 1.0
+ }
+}

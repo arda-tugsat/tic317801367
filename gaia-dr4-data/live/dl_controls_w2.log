@@ -1,0 +1,42 @@
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 1: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /da
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 673830 B, 268 s
+worker 2/4 chunk 3/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 672761 B, 310 s
+worker 2/4 chunk 7/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 661940 B, 297 s
+worker 2/4 chunk 11/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 643152 B, 285 s
+worker 2/4 chunk 15/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 620480 B, 283 s
+worker 2/4 chunk 19/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 644933 B, 309 s
+worker 2/4 chunk 23/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 605844 B, 282 s
+worker 2/4 chunk 27/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 1: ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /da
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 647526 B, 303 s
+worker 2/4 chunk 31/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 684451 B, 316 s
+worker 2/4 chunk 35/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 717832 B, 301 s
+worker 2/4 chunk 39/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 687813 B, 341 s
+worker 2/4 chunk 43/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 696656 B, 320 s
+worker 2/4 chunk 47/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 612331 B, 336 s
+worker 2/4 chunk 51/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 659570 B, 303 s
+worker 2/4 chunk 55/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 674987 B, 325 s
+worker 2/4 chunk 59/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 659654 B, 279 s
+worker 2/4 chunk 63/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 715724 B, 334 s
+worker 2/4 chunk 67/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 663427 B, 274 s
+worker 2/4 chunk 71/75: ok
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA]: 1 file(s), 644730 B, 252 s
+worker 2/4 chunk 75/75: ok
+worker 2/4 done: 19 chunks ok

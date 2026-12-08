@@ -1,0 +1,75 @@
+\shorttitle{A Star Disguised as a Planet}
+\shortauthors{Tu\u{g}sat}
+% first-page header: the date of this version (\today is fixed to the date of the numbers by assemble_final.py)
+\journalinfo{\today}
+\hypersetup{pdftitle={A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367},
+  pdfauthor={Arda Tu\u{g}sat}, pdfsubject={TESS, Gaia DR4, hierarchical triple star},
+  pdfkeywords={Trinary stars, Eclipsing binary stars, Astrometric binary stars, Spectroscopic binary stars, Low mass stars,
+  Transit photometry, F stars}}
+
+\begin{document}
+
+\title{A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of~the~Triple~TIC~317801367}
+
+\correspondingauthor{Arda Tu\u{g}sat}
+\author[0009-0006-8631-2727]{Arda Tu\u{g}sat}
+\affiliation{Independent researcher, Istanbul, T\"urkiye}
+\email{ardatugsat@gmail.com}
+
+\begin{abstract}
+The F-type star \target\ ($G=\nGmag$) dims by \nDepthPct\% for \nTdurMed\,h every 11.62\,d in eight \tess\ sectors from 2018 to 2026. The transiting body, Ab, has a radius of $\nRbJ\pm\nRbJErr\,\rjup$ (plus a systematic \nKtotPct), possible for a giant planet, a brown dwarf or a very-low-mass star. I weigh it with the epoch data of \gaia\ Data Release~4. The \nNrvGood\ epoch radial velocities vary with the period and phase of the transits with a semi-amplitude of $\nKfixPipe\pm\nKfixPipeErr$\,\kms\ (false-alarm probability at most \nRVCfap\ against \nNctlRV\ control stars), which gives Ab $\nMbPipe\pm\nMbPipeErr\,\msun$ for a circular orbit; the catalogue's spectroscopic orbit, found without the transits, has a period within \nGsbDP\ standard deviations of the \tess\ period. With its radius, Ab is a star with a probability above 95\% under every age prior tried. The epoch astrometry shows a \nPoutInt-day orbit of the photocentre, stronger than in any of \nNctlAst\ control stars: a third body, B, most probably an M dwarf of $\nMB\pm\nMBerr\,\msun$ at \nAout\,au. \gaia\ also observed a transit in 2017. The orbits are inclined to each other by at least $\nImutMin\pm\nImutMinErr^\circ$, so the inner orbit precesses with a period of \nNodLo--\nNodHi\,yr in three-body integrations, and the transits are a passing phase. This case shows how \gaia\ DR4 epoch velocities, with the period and phase fixed by the transits, can tell stellar companions from planets among Jupiter-sized transiting bodies of stars as faint as $G\approx13$.
+\end{abstract}
+
+\keywords{Trinary stars (1714) --- Eclipsing binary stars (444) --- Astrometric binary stars (79) --- Spectroscopic binary stars (1557) --- Low mass stars (2050) --- Transit photometry (1709) --- F stars (519)}
+
+\section{Introduction} \label{sec:intro}
+
+A transit gives the radius of the transiting body relative to its star, but not its mass. Giant planets, brown dwarfs and stars of about a tenth of a solar mass have nearly the same radius \citep{chen2017,chabrier2023}, so a Jupiter-sized transiting candidate can be any of the three. Among 129 giant-planet candidates of \emph{Kepler} with periods below 400\,d that were followed with radial velocities, $54.6\pm6.5$\% were not planets \citep{santerne2016}. To tell the classes apart the body has to be weighed, usually with velocities obtained for that purpose. Where \gaia\ DR3 already held a spectroscopic orbit at the transit period, it answered the question without new observations: such catalogue orbits exposed about 130 candidates of \tess\ and K2 as eclipsing binaries \citep{tarrants2023} and gave the masses of transiting brown dwarfs and very-low-mass stars \citep{schmidt2023}. A catalogue orbit exists, however, only where the pipeline detected the motion without knowing the period.
+
+On 2026 December 2 the \gaia\ mission \citep{prusti2016} published its fourth data release \citep[DR4;][]{gaia2026}, which contains, for all sources, the epoch data behind the catalogue: the individual positions \citep{hernandez2026}, the radial velocities and spectra of the Radial Velocity Spectrometer \citep[RVS;][]{blomme2026}, and the photometry. At $G\approx13$ a single RVS velocity is uncertain by several \kms. That is too coarse for a planet, which moves a star of $1.25\,\msun$ by at most \nKintroPlanet\,\kms\ on an 11.6-day orbit, but a star of a tenth of a solar mass moves it by about \nKintroStar\,\kms, which several dozen epochs can detect.
+
+This paper applies these data to \target, an F star with an 11.62-day transit that I found in \tess\ data. The epoch velocities weigh the transiting body and show that it is a star (Section~\ref{sec:ab}), and the epoch astrometry shows a third body, most probably a star, on a 2.2-year orbit (Section~\ref{sec:orbit}). Data of this kind offer many models and thresholds to choose from, so both detections are judged against control stars that pass through the same analysis, with the test, its threshold and the selection of the controls fixed before the release; the rest of the analysis was designed with the data in hand (Section~\ref{sec:limits}). Table~\ref{tab:system} summarises the result.
+
+\begin{deluxetable*}{R{5.9cm}R{7.6cm}R{3.2cm}}[t!]
+\tabletypesize{\small}
+\tablecaption{The components and orbits of \target\label{tab:system}}
+\tablehead{\colhead{Parameter} & \colhead{Value} & \colhead{Source}}
+\startdata
+\multicolumn{3}{c}{\textit{Aa: the F star}} \\
+\gaia\ DR3/DR4 source; 2MASS & 2991678303464551808; J05564698$-$1714561 & \gaia; 2MASS \\
+$\alpha$, $\delta$ (J2000) & 05:56:46.99, $-$17:14:56.2 & 2MASS \\
+$G$; $G_{\rm BP}-G_{\rm RP}$; $G_{\rm RVS}$; $T$ & \nGmag; \nBPRP; \nGrvs; 12.720 & \gaia; TIC \\
+$T_{\rm eff}$ (K) & \nTeffAdopt\ adopted (GSP-Phot \nTeffPhot, GSP-Spec \nTeffSpec, FLAME \nTeffFlame) & \gaia; Section~\ref{sec:star} \\
+$[{\rm M/H}]$ & \nMHphot\ (GSP-Phot); \nMHspec\ (GSP-Spec) & \gaia \\
+Parallax (mas); distance (pc) & \nPlxCorr; $\nDist\pm\nDistErr$ (uncorrected: $\nDistRaw\pm\nDistRawErr$) & Section~\ref{sec:star} \\
+$R_\star$ ($\rsun$); $M_\star$ ($\msun$) & $\nRstar\pm\nRstarErr$; $\nMstar\pm\nMstarErr$ & Section~\ref{sec:star} \\
+Mean density (g\,cm$^{-3}$); $L_\star$ ($L_\odot$) & \nRhoStar; $\nLstar\pm\nLstarErr$ (at \nTeffPhot\,K) & Section~\ref{sec:star} \\
+Age (Gyr) & \nAgeFlame\ (\nAgeFlameLo--\nAgeFlameHi), poorly constrained & \gaia\ FLAME \\
+Systemic velocity $\gamma$ (\kms) & $\nGamma\pm\nGammaErr$ & Section~\ref{sec:kexp} \\
+RUWE of the single-star fit, DR3; DR4 & \nRuweDRthree; \nRuwe & \gaia \\
+\multicolumn{3}{c}{\textit{Inner orbit (Aa--Ab)}} \\
+Period $P$ (d) & $\nPval\pm\nPerr$ & Section~\ref{sec:ttv} \\
+Mid-transit time $T_0$ (BJD$_{\rm TDB}$) & $\nTzero\pm\nTzeroerr$ & Section~\ref{sec:ttv} \\
+Inclination $i_{\rm in}$ (deg) & $\nInc$, or $180^\circ$ minus this & Section~\ref{sec:fit} \\
+Semi-amplitude of Aa, $K$ (\kms) & $\nKfixPipe\pm\nKfixPipeErr$ & Section~\ref{sec:kexp} \\
+Semi-major axis $a_{\rm in}$ (au) & $\nAin\pm\nAinErr$ & Kepler's third law \\
+Eccentricity & not measured; \nPeccLo--\nPeccHi\ probability of $e>0.2$ & Section~\ref{sec:nature} \\
+\multicolumn{3}{c}{\textit{Ab: the transiting star}} \\
+Mass $M_{\rm Ab}$ ($\msun$) & $\nMbPipe\pm\nMbPipeErr$ (dynamical); $\nMbComb\pm\nMbCombErr$ (with radius and models) & Section~\ref{sec:nature} \\
+Radius $R_{\rm Ab}$ & $\nRb\pm\nRbErr\,\rsun=\nRbJ\pm\nRbJErr\,\rjup$, plus a systematic \nKtotPct & Section~\ref{sec:nature} \\
+Probability of being a star & $\geq$\nFvStarUnif\ (uniform age prior), $\geq$\nFvStarLog\ (least favourable) & Table~\ref{tab:class} \\
+\multicolumn{3}{c}{\textit{Outer orbit (A--B) and B}} \\
+Period $P_{\rm out}$ (d) & $\nPout\pm\nPoutErr$ & Section~\ref{sec:orbit} \\
+Photocentre semi-major axis $a_0$ (mas) & $\nAphot\pm\nAphotErr$ & Section~\ref{sec:orbit} \\
+Eccentricity $e_{\rm out}$; inclination $i_{\rm out}$ (deg) & $\nEout\pm\nEoutErr$; $\nIout\pm\nIoutErr$ & Section~\ref{sec:orbit} \\
+Ascending node $\Omega_{\rm out}$ (deg) & \nOmOutAsc\ (the velocities exclude \nOmOut) & Section~\ref{sec:kexp} \\
+Semi-major axis $a_{\rm out}$ (au); $a_{\rm out}/a_{\rm in}$ & $\nAout\pm\nAoutErr$; \nAratio & Section~\ref{sec:mb} \\
+Mass $M_{\rm B}$ ($\msun$) & $\nMB\pm\nMBerr$ if B is faint & Section~\ref{sec:mb} \\
+Probability that B is a bright star instead & \nPbright\ (\nPbrightOneLo--\nPbrightOneHi\ with one choice changed) & Section~\ref{sec:hone} \\
+\multicolumn{3}{c}{\textit{Geometry and dynamics}} \\
+Mutual inclination $i_{\rm mut}$ (deg) & $\geq\nImutMin\pm\nImutMinErr$ & Section~\ref{sec:imut} \\
+Nodal precession period (yr); share with transits & \nNodLo--\nNodHi; \nFracEclLo--\nFracEclHi & Section~\ref{sec:prec} \\
+\enddata
+\tablecomments{Errors are 68\% intervals. The parallax is that of the orbital fit with the tentative bias of the catalogue subtracted; every result is also computed without that correction. The two ranges from three-body integrations are envelopes of the 68\% intervals of three sets of integrations.}
+\end{deluxetable*}
+

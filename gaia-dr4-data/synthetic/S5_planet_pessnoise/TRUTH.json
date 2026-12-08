@@ -1,0 +1,8 @@
+{
+ "scenario": "S5_planet_pessnoise",
+ "outer": false,
+ "b_mass_msun": 0.00095459,
+ "K_b": 0.07561623374322153,
+ "wobble_uas": 0.11147771799172108,
+ "orbit": null
+}

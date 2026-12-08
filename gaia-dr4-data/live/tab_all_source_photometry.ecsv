@@ -1,0 +1,608 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Source Identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: designation
+#   datatype: string
+#   description: Unique source designation (unique across all Data Releases)
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: random_index_as
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: in_gaia_source
+#   datatype: bool
+#   description: Flag indicating presence in the main Gaia source catalogue
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: raw_g_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: Approximate G magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: phot_g_n_obs
+#   datatype: int16
+#   description: Number of observations contributing to G photometry
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_g_mean_flux
+#   unit: electron / s
+#   datatype: float64
+#   description: G-band mean flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt}
+# - name: phot_g_mean_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on G-band mean flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt}
+# - name: phot_g_mean_flux_over_error
+#   datatype: float32
+#   description: G-band mean flux divided by its error
+#   meta: !!omap
+#   - {ucd: stat.snr;phot.flux;em.opt}
+# - name: phot_g_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: G-band mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: unreliable_g
+#   datatype: bool
+#   description: Unreliable G-band mean flux
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_bp_n_obs
+#   datatype: int16
+#   description: Number of observations contributing to BP photometry
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_mean_flux
+#   unit: electron / s
+#   datatype: float64
+#   description: Integrated BP mean flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.B}
+# - name: phot_bp_mean_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on the integrated BP mean flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt.B}
+# - name: phot_bp_mean_flux_over_error
+#   datatype: float32
+#   description: Integrated BP mean flux divided by its error
+#   meta: !!omap
+#   - {ucd: stat.snr;phot.flux;em.opt.B}
+# - name: phot_bp_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated BP mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.B}
+# - name: unreliable_bp
+#   datatype: bool
+#   description: Unreliable BP mean flux
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_rp_n_obs
+#   datatype: int16
+#   description: Number of observations contributing to RP photometry
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_mean_flux
+#   unit: electron / s
+#   datatype: float64
+#   description: Integrated RP mean flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.R}
+# - name: phot_rp_mean_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on the integrated RP mean flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt.R}
+# - name: phot_rp_mean_flux_over_error
+#   datatype: float32
+#   description: Integrated RP mean flux divided by its error
+#   meta: !!omap
+#   - {ucd: stat.snr;phot.flux;em.opt.R}
+# - name: phot_rp_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated RP mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.R}
+# - name: unreliable_rp
+#   datatype: bool
+#   description: Unreliable RP mean flux
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_proc_flag
+#   datatype: int16
+#   description: Source-level processing information
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: bp_rp
+#   unit: mag
+#   datatype: float32
+#   description: BP - RP colour
+#   meta: !!omap
+#   - {ucd: phot.color;em.opt.B;em.opt.R}
+# - name: bp_g
+#   unit: mag
+#   datatype: float32
+#   description: BP - G colour
+#   meta: !!omap
+#   - {ucd: phot.color;em.opt.B;em.opt}
+# - name: g_rp
+#   unit: mag
+#   datatype: float32
+#   description: G - RP colour
+#   meta: !!omap
+#   - {ucd: phot.color;em.opt;em.opt.R}
+# - name: nu_eff
+#   unit: 1 / um
+#   datatype: float32
+#   description: Effective wavenumber
+#   meta: !!omap
+#   - {ucd: em.wavenumber;em.opt}
+# - name: nu_eff_error
+#   unit: 1 / um
+#   datatype: float32
+#   description: Uncertainty on the effective wavenumber
+#   meta: !!omap
+#   - {ucd: stat.error;em.wavenumber;em.opt}
+# - name: col_const_prob
+#   datatype: float32
+#   description: Colour constancy probability
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: num_noisy_ccd
+#   datatype: int16
+#   description: Number of noisy G-band CCD transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: colour_params
+#   datatype: string
+#   description: Colour parameters used to calibrate the epoch photometry
+#   meta: !!omap
+#   - {ucd: stat.param}
+#   subtype: float32[null]
+# - name: correlation_metric_r
+#   datatype: float32
+#   description: Correlation metric R for the G, BP and RP photometry
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: correlation_metric_diag_dist
+#   unit: deg
+#   datatype: float32
+#   description: Correlation metric diagonal distance for the G, BP and RP photometry
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: phot_bp_n_contaminated_transits
+#   datatype: int16
+#   description: Number of BP contaminated transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_n_blended_transits
+#   datatype: int16
+#   description: Number of BP blended transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_n_deblended_transits
+#   datatype: int16
+#   description: Number of BP deblended transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_n_reconstructed_transits
+#   datatype: int16
+#   description: Number of BP reconstructed transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_n_contaminated_transits
+#   datatype: int16
+#   description: Number of RP contaminated transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_n_blended_transits
+#   datatype: int16
+#   description: Number of RP blended transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_n_deblended_transits
+#   datatype: int16
+#   description: Number of RP deblended transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_n_reconstructed_transits
+#   datatype: int16
+#   description: Number of RP reconstructed transits
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_g_n_outlier
+#   datatype: int32
+#   description: Number of rejected observations for the G band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_g_n_cal
+#   datatype: int32
+#   description: Number of calibrated epochs for the G band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_g_n_uncal
+#   datatype: int32
+#   description: Number of uncalibrated epochs for the G band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_g_flux_standard_deviation
+#   unit: electron / s
+#   datatype: float32
+#   description: Standard deviation of the flux distribution for the G band
+#   meta: !!omap
+#   - {ucd: stat.stdev;phot.flux;em.opt}
+# - name: phot_g_flux_skewness
+#   datatype: float32
+#   description: Measure of the skewness of the flux distribution for the G band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.param}
+# - name: phot_g_flux_kurtosis
+#   datatype: float32
+#   description: Measure of the kurtosis of the flux distribution for the G band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.param}
+# - name: phot_g_pc05
+#   unit: electron / s
+#   datatype: float32
+#   description: 5th percentile of the flux distribution for the G band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.param}
+# - name: phot_g_pc95
+#   unit: electron / s
+#   datatype: float32
+#   description: 95th percentile of the flux distribution for the G band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.param}
+# - name: phot_g_flux_uwv
+#   datatype: float64
+#   description: Unit weight variance of fluxes for the G band
+#   meta: !!omap
+#   - {ucd: stat.variance;phot.flux;em.opt}
+# - name: phot_g_flux_median
+#   unit: electron / s
+#   datatype: float32
+#   description: Median flux in the G band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.median}
+# - name: phot_g_flux_mad
+#   unit: electron / s
+#   datatype: float32
+#   description: Median absolute deviation of the G-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_flux_min
+#   unit: electron / s
+#   datatype: float32
+#   description: Minimum flux value for the G band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_flux_max
+#   unit: electron / s
+#   datatype: float32
+#   description: Maximum flux value for the G band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_flux_first_quartile
+#   unit: electron / s
+#   datatype: float32
+#   description: First quartile of the G-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_flux_third_quartile
+#   unit: electron / s
+#   datatype: float32
+#   description: Third quartile of the G-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_stetson_index
+#   datatype: float32
+#   description: Stetson variability index for the G band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_const_prob
+#   datatype: float32
+#   description: Constant source probability for the G band
+#   meta: !!omap
+#   - {ucd: stat.probability;phot.flux;em.opt}
+# - name: phot_g_abbe_value
+#   datatype: float32
+#   description: "Abb\xE9 value for the G band"
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_harmonic_amplitude
+#   datatype: float32
+#   description: Amplitude of G photometric residual versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_harmonic_phase
+#   unit: deg
+#   datatype: float32
+#   description: Phase of the G photometric residual versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt}
+# - name: phot_g_proc_flags
+#   datatype: int16
+#   description: Photometric processing flags in the G band
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_bp_n_outlier
+#   datatype: int32
+#   description: Number of rejected observations for the BP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_n_cal
+#   datatype: int32
+#   description: Number of calibrated epochs for the BP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_n_uncal
+#   datatype: int32
+#   description: Number of uncalibrated epochs for the BP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_neg
+#   datatype: int32
+#   description: Number of observations with negative fluxes for the BP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_flux_standard_deviation
+#   unit: electron / s
+#   datatype: float32
+#   description: Standard deviation of the flux distribution for the BP band
+#   meta: !!omap
+#   - {ucd: stat.stdev;phot.flux;em.opt.B}
+# - name: phot_bp_flux_skewness
+#   datatype: float32
+#   description: Measure of the skewness of the flux distribution for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_kurtosis
+#   datatype: float32
+#   description: Measure of the kurtosis of the flux distribution for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_pc05
+#   unit: electron / s
+#   datatype: float32
+#   description: 5th percentile of the flux distribution for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_pc95
+#   unit: electron / s
+#   datatype: float32
+#   description: 95th percentile of the flux distribution for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_uwv
+#   datatype: float64
+#   description: Unit weight variance of fluxes for the BP-band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_median
+#   unit: electron / s
+#   datatype: float32
+#   description: Median flux in the BP band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.median}
+# - name: phot_bp_flux_mad
+#   unit: electron / s
+#   datatype: float32
+#   description: Median absolute deviation of the BP-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_min
+#   unit: electron / s
+#   datatype: float32
+#   description: Minimum flux value for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_max
+#   unit: electron / s
+#   datatype: float32
+#   description: Maximum flux value for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_first_quartile
+#   unit: electron / s
+#   datatype: float32
+#   description: First quartile of the BP-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_flux_third_quartile
+#   unit: electron / s
+#   datatype: float32
+#   description: Third quartile of the BP-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_stetson_index
+#   datatype: float32
+#   description: Stetson variability index for the BP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_const_prob
+#   datatype: float32
+#   description: Constant source probability for the BP band
+#   meta: !!omap
+#   - {ucd: stat.probability;phot.flux;em.opt.B}
+# - name: phot_bp_abbe_value
+#   datatype: float32
+#   description: "Abb\xE9 value for the BP band"
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_harmonic_amplitude
+#   datatype: float32
+#   description: Amplitude of BP photometric residual versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_harmonic_phase
+#   unit: deg
+#   datatype: float32
+#   description: Phase of BP photometric residual versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.B}
+# - name: phot_bp_proc_flags
+#   datatype: int16
+#   description: Photometric processing flags in the BP band
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_rp_n_outlier
+#   datatype: int32
+#   description: Number of rejected observations for the RP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_n_cal
+#   datatype: int32
+#   description: Number of calibrated epochs for the RP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_n_uncal
+#   datatype: int32
+#   description: Number of uncalibrated epochs for the RP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_neg
+#   datatype: int32
+#   description: Number of observations with negative fluxes for the RP band
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_flux_standard_deviation
+#   unit: electron / s
+#   datatype: float32
+#   description: Standard deviation of the flux distribution for the RP band
+#   meta: !!omap
+#   - {ucd: stat.stdev;phot.flux;em.opt.R}
+# - name: phot_rp_flux_skewness
+#   datatype: float32
+#   description: Measure of the skewness of the flux distribution for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_kurtosis
+#   datatype: float32
+#   description: Measure of the kurtosis of the flux distribution for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_pc05
+#   unit: electron / s
+#   datatype: float32
+#   description: 5th percentile of the flux distribution for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_pc95
+#   unit: electron / s
+#   datatype: float32
+#   description: 95th percentile of the flux distribution for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_uwv
+#   datatype: float64
+#   description: Unit weight variance of fluxes for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_median
+#   unit: electron / s
+#   datatype: float32
+#   description: Median flux in the RP band
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.median}
+# - name: phot_rp_flux_mad
+#   unit: electron / s
+#   datatype: float32
+#   description: Median absolute deviation of the RP-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_min
+#   unit: electron / s
+#   datatype: float32
+#   description: Minimum flux value for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_max
+#   unit: electron / s
+#   datatype: float32
+#   description: Maximum flux value for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_first_quartile
+#   unit: electron / s
+#   datatype: float32
+#   description: First quartile of the RP-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_flux_third_quartile
+#   unit: electron / s
+#   datatype: float32
+#   description: Third quartile of the RP-band flux distribution
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_stetson_index
+#   datatype: float32
+#   description: Stetson variability index for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_const_prob
+#   datatype: float32
+#   description: Constant source probability for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_abbe_value
+#   datatype: float32
+#   description: Abbe value for the RP band
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_harmonic_amplitude
+#   datatype: float32
+#   description: Amplitude of RP photometric residual versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_harmonic_phase
+#   unit: deg
+#   datatype: float32
+#   description: Phase of RP photometric residual versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value;phot.flux;em.opt.R}
+# - name: phot_rp_proc_flags
+#   datatype: int16
+#   description: Photometric processing flags in the RP band
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: bp_integrated_spectrum
+#   unit: electron / s
+#   datatype: float32
+#   description: Integral of the BP spectrum
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.B}
+# - name: rp_integrated_spectrum
+#   unit: electron / s
+#   datatype: float32
+#   description: Integral of the RP spectrum
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.R}
+# schema: astropy-2.0
+solution_id source_id designation random_index_as in_gaia_source raw_g_mean_mag phot_g_n_obs phot_g_mean_flux phot_g_mean_flux_error phot_g_mean_flux_over_error phot_g_mean_mag unreliable_g phot_bp_n_obs phot_bp_mean_flux phot_bp_mean_flux_error phot_bp_mean_flux_over_error phot_bp_mean_mag unreliable_bp phot_rp_n_obs phot_rp_mean_flux phot_rp_mean_flux_error phot_rp_mean_flux_over_error phot_rp_mean_mag unreliable_rp phot_proc_flag bp_rp bp_g g_rp nu_eff nu_eff_error col_const_prob num_noisy_ccd colour_params correlation_metric_r correlation_metric_diag_dist phot_bp_n_contaminated_transits phot_bp_n_blended_transits phot_bp_n_deblended_transits phot_bp_n_reconstructed_transits phot_rp_n_contaminated_transits phot_rp_n_blended_transits phot_rp_n_deblended_transits phot_rp_n_reconstructed_transits phot_g_n_outlier phot_g_n_cal phot_g_n_uncal phot_g_flux_standard_deviation phot_g_flux_skewness phot_g_flux_kurtosis phot_g_pc05 phot_g_pc95 phot_g_flux_uwv phot_g_flux_median phot_g_flux_mad phot_g_flux_min phot_g_flux_max phot_g_flux_first_quartile phot_g_flux_third_quartile phot_g_stetson_index phot_g_const_prob phot_g_abbe_value phot_g_harmonic_amplitude phot_g_harmonic_phase phot_g_proc_flags phot_bp_n_outlier phot_bp_n_cal phot_bp_n_uncal phot_bp_neg phot_bp_flux_standard_deviation phot_bp_flux_skewness phot_bp_flux_kurtosis phot_bp_pc05 phot_bp_pc95 phot_bp_flux_uwv phot_bp_flux_median phot_bp_flux_mad phot_bp_flux_min phot_bp_flux_max phot_bp_flux_first_quartile phot_bp_flux_third_quartile phot_bp_stetson_index phot_bp_const_prob phot_bp_abbe_value phot_bp_harmonic_amplitude phot_bp_harmonic_phase phot_bp_proc_flags phot_rp_n_outlier phot_rp_n_cal phot_rp_n_uncal phot_rp_neg phot_rp_flux_standard_deviation phot_rp_flux_skewness phot_rp_flux_kurtosis phot_rp_pc05 phot_rp_pc95 phot_rp_flux_uwv phot_rp_flux_median phot_rp_flux_mad phot_rp_flux_min phot_rp_flux_max phot_rp_flux_first_quartile phot_rp_flux_third_quartile phot_rp_stetson_index phot_rp_const_prob phot_rp_abbe_value phot_rp_harmonic_amplitude phot_rp_harmonic_phase phot_rp_proc_flags bp_integrated_spectrum rp_integrated_spectrum
+1636464728270176265 2991678303464551808 """Gaia DR4 2991678303464551808""" 2285468476 True "" 1053 103254.09986429829 7.0206575 14707.184 13.088947 False 116 61746.70802152447 18.088715 3413.5486 13.354804 False 105 70456.77267991219 13.862407 5082.5786 12.65485 False 6 0.69995403 0.26585674 0.4340973 1.5949632 0.010762635 0.00073579204 110 [0.680617094039917] 0.7014183 20.178404 0 0 0 0 0 0 0 0 12 1131 10 230.79178 -0.17148064 0.94288033 102872.68 103600.84 1.8429272847937088 103259.04 151.49966 102131.24 104233.445 103100.28 103408.664 0.26731196 0.0 0.745998 0.0010306106 7.8110704 0 0 117 0 0 204.53603 -0.24338618 2.7770662 61445.81 62024.516 2.519171340212874 61741.754 121.000534 61041.16 62529.07 61619.566 61861.652 0.14048211 4.640305e-17 1.0419973 0.0009832559 40.935875 0 5 113 0 0 142.04924 -0.24057578 0.6147496 70247.44 70707.33 1.1883394158302019 70451.13 98.34141 69950.45 70794.375 70361.48 70556.7 -0.11649789 0.09229965 0.9506759 0.00041464315 -2.4179275 0 58504.59 66579.93

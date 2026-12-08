@@ -1,0 +1,6 @@
+sigma_AL DR3 0.092 mas, DR2 0.163 mas; windows AEN (0.08865733941396077, 0.19947901368141174) dPM (0.5320780061558505, 1.1971755138506637)
+control (target excluded): {'n11': {'k': 6, 'n': 2031, 'rate': 0.0029542097488921715, 'k_nss': 2}, 'n12': {'k': 17, 'n': 2031, 'rate': 0.008370260955194485, 'k_nss': 7}, 'n_nodr2': {'k': 22, 'n': 2031, 'rate': 0.010832102412604629, 'k_nss': 9}}
+scan realisations: target [[59, 40], [59, 40]] ... control [[75, 55], [65, 45], [53, 32], [49, 27], [39, 18], [84, 68], [65, 42], [43, 25], [55, 36], [37, 20], [42, 28], [40, 20]]
+Gaia evaluation done (186 s)
+timing, separations done (190 s)
+DUMP written C:/Users/tugsat/AppData/Local/exo-hunt/dr4/posterior_s20261130.npz n_eff 224.37614969336036

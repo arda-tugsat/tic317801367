@@ -1,0 +1,525 @@
+\documentclass[twocolumn,twocolappendix]{aastex631}
+\renewcommand{\today}{December 8, 2026}
+\usepackage{amsmath}
+\usepackage{array}
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\tess}{\textit{TESS}}
+\newcommand{\gaia}{\textit{Gaia}}
+\newcommand{\rjup}{R_{\rm J}}
+\newcommand{\mjup}{M_{\rm J}}
+\newcommand{\rearth}{R_\oplus}
+\newcommand{\rsun}{R_\odot}
+\newcommand{\msun}{M_\odot}
+\newcommand{\target}{TIC~317801367}
+\newcommand{\mdwarf}{TIC~317801371}
+\newcommand{\kms}{km\,s$^{-1}$}
+\newcommand{\dmu}{\Delta\mu}
+\input{final/numbers.tex}
+\input{final/numbers_new.tex}
+% aastex631 numbers the acknowledgments whenever lineno's internallinenumbers exists; this preprint has no line numbers
+\AtBeginDocument{\expandafter\let\csname internallinenumbers\endcsname\relax}
+% aastex631 sets the acknowledgments in one unbreakable box, which leaves a half-empty column before the references; let the box break
+\makeatletter
+\def\endacknowledgments{\egroup\unvbox\ackbox\vskip6pt}
+\makeatother
+
+% ragged column bottoms: aastex631 stretches the white space above headings to fill each column, which leaves gaps inside the text
+\makeatletter\def\raggedcolumn@sw#1#2{#1}\makeatother
+\AtBeginDocument{\raggedbottom}
+% aastex631 ends every deluxetable with \null (needed only for tables that run over several pages); for a floating table that is an empty line in the text
+\usepackage{etoolbox}
+\patchcmd{\enddeluxetable}{\null}{}{}{\errmessage{patch of enddeluxetable failed}}
+\patchcmd{\enddeluxetable}{\vspace*{24pt}}{\vspace*{6pt}}{}{\errmessage{patch of the space below tables failed}}
+\expandafter\patchcmd\csname enddeluxetable*\endcsname{\null}{}{}{\errmessage{patch of enddeluxetable* failed}}
+
+% line breaks: no break inside a value at a relation or operator sign, none after the dash of a range, and no paragraph that ends
+% with a hyphenated fragment
+\relpenalty=10000 \binoppenalty=10000 \exhyphenpenalty=10000 \finalhyphendemerits=10000
+\AtBeginDocument{\relpenalty=10000 \binoppenalty=10000 \exhyphenpenalty=10000 \finalhyphendemerits=10000}
+% the space around binary operators (the +- of every value) is fixed: with TeX's default it shrinks to nothing in tight lines
+\medmuskip=3mu \AtBeginDocument{\medmuskip=3mu}
+
+% a heading that would start within the last lines of a column goes to the next column
+% (the penalty makes TeX carry out a column break that is already due; without it the test can see a column that is overfull by the
+% last lines of the paragraph, and the break then lands after those lines, at the top of the next column)
+\newcommand{\headroom}[1]{\par\penalty0\relax\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\baselineskip \newpage\fi}
+% every section and subsection heading asks for room first, so that none is left with fewer than about five lines under it at the
+% foot of a column; a section heading that is followed at once by a subsection heading has an explicit \headroom{7.5} in the source
+\AtBeginDocument{\let\origsection\section \let\origsubsection\subsection
+  \renewcommand{\section}{\headroom{7}\origsection}\renewcommand{\subsection}{\headroom{5}\origsubsection}}
+
+\shorttitle{A Star Disguised as a Planet}
+\shortauthors{Tu\u{g}sat}
+% first-page header: the date of this version (\today is fixed to the date of the numbers by assemble_final.py)
+\journalinfo{\today}
+\hypersetup{pdftitle={A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367},
+  pdfauthor={Arda Tu\u{g}sat}, pdfsubject={TESS, Gaia DR4, hierarchical triple star},
+  pdfkeywords={Trinary stars, Eclipsing binary stars, Astrometric binary stars, Spectroscopic binary stars, Low mass stars,
+  Transit photometry, F stars}}
+
+\begin{document}
+
+\title{A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of~the~Triple~TIC~317801367}
+
+\correspondingauthor{Arda Tu\u{g}sat}
+\author[0009-0006-8631-2727]{Arda Tu\u{g}sat}
+\affiliation{Independent researcher, Istanbul, T\"urkiye}
+\email{ardatugsat@gmail.com}
+
+\begin{abstract}
+The F-type star \target\ ($G=\nGmag$) dims by \nDepthPct\% for \nTdurMed\,h every 11.62\,d in eight \tess\ sectors from 2018 to 2026. The transiting body, Ab, has a radius of $\nRbJ\pm\nRbJErr\,\rjup$ (plus a systematic \nKtotPct), possible for a giant planet, a brown dwarf or a very-low-mass star. I weigh it with the epoch data of \gaia\ Data Release~4. The \nNrvGood\ epoch radial velocities vary with the period and phase of the transits with a semi-amplitude of $\nKfixPipe\pm\nKfixPipeErr$\,\kms\ (false-alarm probability at most \nRVCfap\ against \nNctlRV\ control stars), which gives Ab $\nMbPipe\pm\nMbPipeErr\,\msun$ for a circular orbit; the catalogue's spectroscopic orbit, found without the transits, has a period within \nGsbDP\ standard deviations of the \tess\ period. With its radius, Ab is a star with a probability above 95\% under every age prior tried. The epoch astrometry shows a \nPoutInt-day orbit of the photocentre, stronger than in any of \nNctlAst\ control stars: a third body, B, most probably an M dwarf of $\nMB\pm\nMBerr\,\msun$ at \nAout\,au. \gaia\ also observed a transit in 2017. The orbits are inclined to each other by at least $\nImutMin\pm\nImutMinErr^\circ$, so the inner orbit precesses with a period of \nNodLo--\nNodHi\,yr in three-body integrations, and the transits are a passing phase. This case shows how \gaia\ DR4 epoch velocities, with the period and phase fixed by the transits, can tell stellar companions from planets among Jupiter-sized transiting bodies of stars as faint as $G\approx13$.
+\end{abstract}
+
+\keywords{Trinary stars (1714) --- Eclipsing binary stars (444) --- Astrometric binary stars (79) --- Spectroscopic binary stars (1557) --- Low mass stars (2050) --- Transit photometry (1709) --- F stars (519)}
+
+\section{Introduction} \label{sec:intro}
+
+A transit gives the radius of the transiting body relative to its star, but not its mass. Giant planets, brown dwarfs and stars of about a tenth of a solar mass have nearly the same radius \citep{chen2017,chabrier2023}, so a Jupiter-sized transiting candidate can be any of the three. Among 129 giant-planet candidates of \emph{Kepler} with periods below 400\,d that were followed with radial velocities, $54.6\pm6.5$\% were not planets \citep{santerne2016}. To tell the classes apart the body has to be weighed, usually with velocities obtained for that purpose. Where \gaia\ DR3 already held a spectroscopic orbit at the transit period, it answered the question without new observations: such catalogue orbits exposed about 130 candidates of \tess\ and K2 as eclipsing binaries \citep{tarrants2023} and gave the masses of transiting brown dwarfs and very-low-mass stars \citep{schmidt2023}. A catalogue orbit exists, however, only where the pipeline detected the motion without knowing the period.
+
+On 2026 December 2 the \gaia\ mission \citep{prusti2016} published its fourth data release \citep[DR4;][]{gaia2026}, which contains, for all sources, the epoch data behind the catalogue: the individual positions \citep{hernandez2026}, the radial velocities and spectra of the Radial Velocity Spectrometer \citep[RVS;][]{blomme2026}, and the photometry. At $G\approx13$ a single RVS velocity is uncertain by several \kms. That is too coarse for a planet, which moves a star of $1.25\,\msun$ by at most \nKintroPlanet\,\kms\ on an 11.6-day orbit, but a star of a tenth of a solar mass moves it by about \nKintroStar\,\kms, which several dozen epochs can detect.
+
+This paper applies these data to \target, an F star with an 11.62-day transit that I found in \tess\ data. The epoch velocities weigh the transiting body and show that it is a star (Section~\ref{sec:ab}), and the epoch astrometry shows a third body, most probably a star, on a 2.2-year orbit (Section~\ref{sec:orbit}). Data of this kind offer many models and thresholds to choose from, so both detections are judged against control stars that pass through the same analysis, with the test, its threshold and the selection of the controls fixed before the release; the rest of the analysis was designed with the data in hand (Section~\ref{sec:limits}). Table~\ref{tab:system} summarises the result.
+
+\begin{deluxetable*}{R{5.9cm}R{7.6cm}R{3.2cm}}[t!]
+\tabletypesize{\small}
+\tablecaption{The components and orbits of \target\label{tab:system}}
+\tablehead{\colhead{Parameter} & \colhead{Value} & \colhead{Source}}
+\startdata
+\multicolumn{3}{c}{\textit{Aa: the F star}} \\
+\gaia\ DR3/DR4 source; 2MASS & 2991678303464551808; J05564698$-$1714561 & \gaia; 2MASS \\
+$\alpha$, $\delta$ (J2000) & 05:56:46.99, $-$17:14:56.2 & 2MASS \\
+$G$; $G_{\rm BP}-G_{\rm RP}$; $G_{\rm RVS}$; $T$ & \nGmag; \nBPRP; \nGrvs; 12.720 & \gaia; TIC \\
+$T_{\rm eff}$ (K) & \nTeffAdopt\ adopted (GSP-Phot \nTeffPhot, GSP-Spec \nTeffSpec, FLAME \nTeffFlame) & \gaia; Section~\ref{sec:star} \\
+$[{\rm M/H}]$ & \nMHphot\ (GSP-Phot); \nMHspec\ (GSP-Spec) & \gaia \\
+Parallax (mas); distance (pc) & \nPlxCorr; $\nDist\pm\nDistErr$ (uncorrected: $\nDistRaw\pm\nDistRawErr$) & Section~\ref{sec:star} \\
+$R_\star$ ($\rsun$); $M_\star$ ($\msun$) & $\nRstar\pm\nRstarErr$; $\nMstar\pm\nMstarErr$ & Section~\ref{sec:star} \\
+Mean density (g\,cm$^{-3}$); $L_\star$ ($L_\odot$) & \nRhoStar; $\nLstar\pm\nLstarErr$ (at \nTeffPhot\,K) & Section~\ref{sec:star} \\
+Age (Gyr) & \nAgeFlame\ (\nAgeFlameLo--\nAgeFlameHi), poorly constrained & \gaia\ FLAME \\
+Systemic velocity $\gamma$ (\kms) & $\nGamma\pm\nGammaErr$ & Section~\ref{sec:kexp} \\
+RUWE of the single-star fit, DR3; DR4 & \nRuweDRthree; \nRuwe & \gaia \\
+\multicolumn{3}{c}{\textit{Inner orbit (Aa--Ab)}} \\
+Period $P$ (d) & $\nPval\pm\nPerr$ & Section~\ref{sec:ttv} \\
+Mid-transit time $T_0$ (BJD$_{\rm TDB}$) & $\nTzero\pm\nTzeroerr$ & Section~\ref{sec:ttv} \\
+Inclination $i_{\rm in}$ (deg) & $\nInc$, or $180^\circ$ minus this & Section~\ref{sec:fit} \\
+Semi-amplitude of Aa, $K$ (\kms) & $\nKfixPipe\pm\nKfixPipeErr$ & Section~\ref{sec:kexp} \\
+Semi-major axis $a_{\rm in}$ (au) & $\nAin\pm\nAinErr$ & Kepler's third law \\
+Eccentricity & not measured; \nPeccLo--\nPeccHi\ probability of $e>0.2$ & Section~\ref{sec:nature} \\
+\multicolumn{3}{c}{\textit{Ab: the transiting star}} \\
+Mass $M_{\rm Ab}$ ($\msun$) & $\nMbPipe\pm\nMbPipeErr$ (dynamical); $\nMbComb\pm\nMbCombErr$ (with radius and models) & Section~\ref{sec:nature} \\
+Radius $R_{\rm Ab}$ & $\nRb\pm\nRbErr\,\rsun=\nRbJ\pm\nRbJErr\,\rjup$, plus a systematic \nKtotPct & Section~\ref{sec:nature} \\
+Probability of being a star & $\geq$\nFvStarUnif\ (uniform age prior), $\geq$\nFvStarLog\ (least favourable) & Table~\ref{tab:class} \\
+\multicolumn{3}{c}{\textit{Outer orbit (A--B) and B}} \\
+Period $P_{\rm out}$ (d) & $\nPout\pm\nPoutErr$ & Section~\ref{sec:orbit} \\
+Photocentre semi-major axis $a_0$ (mas) & $\nAphot\pm\nAphotErr$ & Section~\ref{sec:orbit} \\
+Eccentricity $e_{\rm out}$; inclination $i_{\rm out}$ (deg) & $\nEout\pm\nEoutErr$; $\nIout\pm\nIoutErr$ & Section~\ref{sec:orbit} \\
+Ascending node $\Omega_{\rm out}$ (deg) & \nOmOutAsc\ (the velocities exclude \nOmOut) & Section~\ref{sec:kexp} \\
+Semi-major axis $a_{\rm out}$ (au); $a_{\rm out}/a_{\rm in}$ & $\nAout\pm\nAoutErr$; \nAratio & Section~\ref{sec:mb} \\
+Mass $M_{\rm B}$ ($\msun$) & $\nMB\pm\nMBerr$ if B is faint & Section~\ref{sec:mb} \\
+Probability that B is a bright star instead & \nPbright\ (\nPbrightOneLo--\nPbrightOneHi\ with one choice changed) & Section~\ref{sec:hone} \\
+\multicolumn{3}{c}{\textit{Geometry and dynamics}} \\
+Mutual inclination $i_{\rm mut}$ (deg) & $\geq\nImutMin\pm\nImutMinErr$ & Section~\ref{sec:imut} \\
+Nodal precession period (yr); share with transits & \nNodLo--\nNodHi; \nFracEclLo--\nFracEclHi & Section~\ref{sec:prec} \\
+\enddata
+\tablecomments{Errors are 68\% intervals. The parallax is that of the orbital fit with the tentative bias of the catalogue subtracted; every result is also computed without that correction. The two ranges from three-body integrations are envelopes of the 68\% intervals of three sets of integrations.}
+\end{deluxetable*}
+
+\headroom{7.5}
+\section{Observations} \label{sec:data}
+
+\subsection{\tess} \label{sec:tessdata}
+
+I found the signal in a box-least-squares search \citep{kovacs2002} of the 2-min light curves of the Transiting Exoplanet Survey Satellite \citep[\tess;][]{ricker2015} from its Science Processing Operations Center \citep[SPOC;][]{jenkins2016}, corrected for instrumental systematics (PDCSAP), of 4\,575 dwarf stars observed in at least two of Sectors~105--108. The light curves were detrended with a 0.5-d biweight filter \citep{hippke2019wotan}, cleaned of fast rotational modulation and flares, and binned to 10\,min; the search covered periods from 0.3\,d to the smaller of 40\,d and half the baseline and recovered 171 of the 196 known hosts of \tess\ Objects of Interest \citep[TOIs;][]{guerrero2021} in the sample. It flagged the red dwarf \mdwarf\ in Sectors~107 and 108 at $P=11.6218$\,d with a diluted depth of 6945\,ppm and a signal-to-noise ratio of 12.3. The search ephemeris predicted dips in the 2018 and 2020 data of the same star (Sectors~6 and 33), which played no part in the detection, and both sectors show them.
+
+The dips are on the F star \target, which was never a 2-min target and lies $\nMdSep''$ (about one \tess\ pixel) from the red dwarf. \tess\ observed the field in eight sectors (Table~\ref{tab:obs}), and the transit is seen in each of them (Figure~\ref{fig:sectors}). For Sectors~6, 33, 107 and 108 I extracted photometry with custom apertures on the F star from the SPOC target pixel files of the red dwarf, and for Sectors~87, 98, 109 and 110 from $11\times11$-pixel cutouts of the full-frame images (FFIs) made with TESScut \citep{brasseur2019}, at a cadence of 200\,s. The FFI light curves of the F star from QLP \citep{huang2020}, GSFC-ELEANOR-LITE \citep{powell2022} and TGLC \citep{han2023} served as checks. All data were accessed with Lightkurve \citep{lightkurve2018}. Every aperture contains light from the red dwarf, whose starspot modulation ($P_{\rm rot}=0.452$\,d) remains in the light curves of the transit fit with a half-amplitude of \nSpotLeftLo--\nSpotLeftHi\ parts per thousand (ppt) of the flux of the F star. I clipped flares and isolated points more than $8\sigma$ below the median.
+
+\begingroup\setlength{\tabcolsep}{2.0pt}
+\begin{deluxetable*}{lccc@{\hspace{8pt}}ccc}[t!]
+\tablecaption{\tess\ data used for \target\label{tab:obs}}
+\tablehead{\colhead{Sector} & \colhead{Data span (UT)} & \colhead{Cadence} & \colhead{Source} & \colhead{Points} & \colhead{Scatter (ppm)\tablenotemark{a}} & \colhead{Transits}}
+\startdata
+6   & 2018-12-15 -- 2019-01-06 & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,582 & 3961 & 2 \\
+33  & 2020-12-18 -- 2021-01-13 & 2 min & SPOC TPF of \mdwarf, custom aperture & 17\,454 & 5394 & 2 \\
+87  & 2024-12-18 -- 2025-01-14 & 200 s & TESScut FFI, 3-pixel aperture & 11\,168 & 4051 & 2 \\
+98  & 2025-11-09 -- 2026-01-05 & 200 s & TESScut FFI, 3-pixel aperture & 23\,824 & 4632 & 4 \\
+107 & 2026-08-12 -- 2026-09-07\tablenotemark{b} & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,680 & 4712 & 2 \\
+108 & 2026-09-07 -- 2026-10-04 & 2 min & SPOC TPF of \mdwarf, custom aperture & 14\,416 & 4385 & 2 \\
+109 & 2026-10-05 -- 2026-10-31 & 200 s & TESScut FFI, 4-pixel aperture & 11\,173 & 3958 & 2 \\
+110 & 2026-11-01 -- 2026-11-19 & 200 s & TESScut FFI, 2-pixel aperture & 6\,919 & 4297 & 2 \\
+\enddata
+\tablenotetext{a}{Robust scatter ($1.4826\times$ the median absolute deviation) at native cadence after detrending; the points are counted before detrending.}
+\tablenotetext{b}{Sector~107 began on 2026 August 9; the 2-min light curve used here starts at BTJD 4264.8 (BTJD is BJD$_{\rm TDB}-2\,457\,000$).}
+\tablecomments{Sector~98 lasted \nFvSecNinetyEight\,d, twice the usual length, and holds four transits.}
+\end{deluxetable*}
+\endgroup
+
+\subsection{\gaia\ DR4} \label{sec:dr4data}
+
+For \target\ DR4 contains \nNccd\ along-scan positions from \nNastTr\ crossings of the focal plane over \nAstSpanYr\,yr \citep{hernandez2026}; \nNrv\ RVS velocities over \nRVspanYr\,yr, of which \nNrvGood\ are valid and not marked as outliers (median uncertainty \nRVmedErr\,\kms), and the \nNspec\ epoch spectra behind them, each with a signal-to-noise ratio of about \nSpecSNR\ per sample \citep{blomme2026}; \nNphotG\ measurements in $G$, most of them with blue and red photometry; and the one-dimensional images of \nImgN\ CCD crossings. For comparison I took the same products for two sets of control stars, in the order of the random index of the catalogue. For the astrometry these are \nNctlAst\ stars within $6^\circ$ whose $G$ and $G_{\rm BP}-G_{\rm RP}$ lie within 0.15\,mag of the target's, with parallaxes of 0.8--2.0\,mas and a renormalised unit weight error \citep[RUWE;][]{lindegren2021} below 1.4; for the velocities, \nNctlRV\ stars within $10^\circ$ and 0.3\,mag in $G$ with at least ten RVS epochs.
+
+The DR4 catalogue reaches a verdict of its own, without knowledge of the transits \citep{gaia2026}. It lists two orbits for \target: an astrometric orbit with $P=\nGorbP\pm\nGorbPerr$\,d, a photocentre semi-major axis of $\nGorbA\pm\nGorbAerr$\,mas, $e=\nGorbE\pm\nGorbEerr$ and $i=\nGorbI\pm\nGorbIerr^\circ$ (significance \nGorbSig), and a single-lined spectroscopic orbit with $P=\nGsbP\pm\nGsbPerr$\,d, a semi-amplitude of $\nGsbK\pm\nGsbKerr$\,\kms\ and $e=\nGsbE\pm\nGsbEerr$ (significance \nGsbSig). A combined astrometric and spectroscopic solution of the outer orbit has $P=\nGrtbP\pm\nGrtbPerr$\,d and $e=\nGrtbE\pm\nGrtbEerr$. The uncertainties of these solutions were rescaled after the fits, and spurious spectroscopic orbits are still expected in DR4 \citep{fabricius2026}. I use the catalogue orbits as checks of my analysis by an independent pipeline, on the same data.
+
+\section{The F star and its transit} \label{sec:transit}
+
+\subsection{Which star is dimmed} \label{sec:host}
+
+\mdwarf\ is a foreground red dwarf ($G=\nMdG$, \nMdDist\,pc) that rotates in 0.452\,d; the F star lies inside every aperture centred on it. Four tests place the dimming on the F star (Figures~\ref{fig:sectors} and \ref{fig:pixel}). (i) In the four 2-min sectors the per-pixel regression of the flux on the rotation signal peaks on the red dwarf, whereas the flux-weighted centroid of the out-of-transit minus in-transit image \citep[cf.][]{bryson2013} lies 0.02--0.22 pixels from the F star and about one pixel from the red dwarf. (ii) A Gaussian point-spread function (PSF) fitted to the difference image with a free position lands $1.2$--$3.6''$ from the F star, and placing the flux loss on any other catalogued star within $2'$ worsens the fit by $\Delta\chi^2\geq1405$ (summed over the four sectors). (iii) The ratio of the transit depths in two apertures that weight the two stars differently agrees with the prediction for the F star in Sectors~6, 33 and 108 (within \nFvTwoFzMax\ times its error) and lies \nFvTwoZSix--\nFvTwoZThirtyThree\ errors from that for the red dwarf; in Sector~107 the model of the scene fails, and I draw no conclusion from it, but the share of the F star in that aperture from the same model, $f_A=\nFvFAOneOhSeven$ (Section~\ref{sec:fit}), is not wrong by a comparable factor: after the correction for it the depth of Sector~107 is \nFvDepOneOhSevenHarm\ and \nFvDepOneOhSevenPre\ times the adopted depth in two reductions, against \nFvDepOthLo--\nFvDepOthHi\ in the other three sectors. (iv) The QLP light curves of the F star show 1.0--1.2\% dips at the predicted times.
+
+The transit shape (Section~\ref{sec:fit}) also measures a density, $3\pi(a/R_\star)^3/(GP^2)=\nRhoTr$\,g\,cm$^{-3}$ \citep{seager2003}. For a circular orbit this is $(M_\star+M_{\rm Ab})/(\frac{4}{3}\pi R_\star^3)$, for which the F star and Ab predict \nRhoPredHzero\,g\,cm$^{-3}$, whereas a transit of the red dwarf would give about 10\,g\,cm$^{-3}$. These tests confine the source to within about $3''$ of the F star. A bound companion closer than that is the subject of Section~\ref{sec:alt}.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures_v5/fig_sectors.pdf}
+\caption{The transit of \target\ in all eight \tess\ sectors, folded on the ephemeris of Table~\ref{tab:transit}. Grey: native cadence; black: 20-min bins. The apertures contain different amounts of light from the red dwarf, so the depths differ between panels. The shaded band marks the fitted transit duration. The transits of Sectors~109 and 110 were held out of the test ephemeris of Section~\ref{sec:ttv}.\label{fig:sectors}}
+\end{figure*}
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures_v5/fig_pixel.pdf}
+\caption{Pixel maps of the four 2-min sectors, from the target pixel files of \mdwarf. Top row: per-pixel regression coefficient of the flux on the 0.452-d rotation template (signed, normalised to the maximum). Bottom row: per-pixel transit signal-to-noise ratio (out of transit minus in transit). Red $\times$: \mdwarf; white $+$: \target; magenta square: flux-weighted centroid of the transit signal. Each panel shows $6\times6$ \tess\ pixels of $21''$; the axes are detector columns and rows, so the orientation on the sky differs between sectors. The starspot signal is centred on the red dwarf and the transit on the F star.\label{fig:pixel}}
+\end{figure*}
+
+\subsection{The F star} \label{sec:star}
+
+No ground-based spectrum of \target\ exists, so its parameters come from \gaia\ DR4 (Table~\ref{tab:system}). The three temperatures of DR4, \nTeffPhot\,K from the low-resolution spectrophotometry \citep[GSP-Phot;][]{creevey2026ap}, \nTeffSpec\,K (\nTeffSpecLo--\nTeffSpecHi) from the RVS spectrum \citep[GSP-Spec;][]{palicio2026} and \nTeffFlame\,K from the evolutionary fit \citep[FLAME;][]{creevey2026}, agree within their errors; I adopt \nTeffAdopt\,K, an F5--F6 dwarf \citep{pecaut2013}. The parallax of a star on an orbit has to be fitted together with the orbit: my fit gives $\nPlxOrb\pm\nPlxOrbErr$\,mas and the catalogue orbit $\nPlxCat\pm\nPlxCatErr$\,mas, against $\nPlxSingle\pm\nPlxSingleErr$\,mas from the single-star solution. Subtracting the tentative bias of the catalogue for this source, \nPlxBias\,mas, as \citet{fabricius2026} recommend, gives \nPlxCorr\,mas and $\nDist\pm\nDistErr$\,pc. Because the correction is tentative, every result is also computed without it ($\nDistRaw\pm\nDistRawErr$\,pc, all radii \nRadRawPct\ larger), and both are given where they differ. Scaled to the adopted distance, the GSP-Phot radius is $R_\star=\nRstar\pm\nRstarErr\,\rsun$. I adopt $M_\star=\nMstar\pm\nMstarErr\,\msun$, which covers the FLAME (\nMflame), GSP-Phot (\nMphot) and \tess\ Input Catalog \citep[\nFvMtic;][]{stassun2019} values, and gives a mean density of \nRhoStar\,g\,cm$^{-3}$. The luminosity is $\nLstar\pm\nLstarErr\,L_\odot$ at the GSP-Phot temperature. The age is poorly constrained: FLAME gives \nAgeFlame\,Gyr (\nAgeFlameLo--\nAgeFlameHi), and a second FLAME fit from the spectroscopic parameters, flagged as poor, gives \nAgeFlameSpec\,Gyr. All these fits assume a single star; if B is faint, the two companions add about \nLightBoth\ of the light.
+
+The extinction matters only for the colour test of Section~\ref{sec:hone}. GSP-Phot gives the star $A_G=\nAG$\,mag, close to the whole line of sight in the dust map of \citet{schlafly2011}. The \nExtNbN\ F and G stars within $\nExtRadius^\circ$ on the sky and 75\,pc in distance have a lower median, $\nExtNbMed\pm\nExtNbErr$\,mag, and the GSP-Spec temperature, which does not depend on the extinction, implies $A_G=\nExtFromTeff$ (\nExtFromTeffLo--\nExtFromTeffHi) for a single star.
+
+\subsection{Transit model} \label{sec:fit}
+
+I fitted the four 2-min sectors after removing the light of the other stars from each aperture. If $f_A$ is the share of the aperture flux that comes from the F star, from a Gaussian PSF model of the scene, a measured relative flux $f_{\rm obs}$ corresponds to
+\begin{equation}
+f_{\rm true}=1-\frac{1-f_{\rm obs}}{f_A} \label{eq:dil}
+\end{equation}
+on the F star alone. The model is batman \citep{kreidberg2015}, supersampled three times over the 2-min exposure, with a circular orbit and quadratic limb darkening fixed at $(u_1,u_2)=(0.22,0.31)$ for a 6500\,K dwarf in the \tess\ band \citep{claret2017}. The free parameters are the mid-transit time, $P$, the radius ratio $k=R_{\rm Ab}/R_\star$, the impact parameter $b$, $\log_{10}$ of the density and a white-noise term, all with uniform priors, sampled with emcee \citep{foremanmackey2013} (40 walkers, 8000 steps, the first 3000 discarded; the kept chain is \nAcorrLo--\nAcorrHi\ autocorrelation times long). Table~\ref{tab:transit} and Figure~\ref{fig:fit} give the result. The transit is flat-bottomed and not grazing: no posterior sample has $b>1-k$. Its $a/R_\star=\nAR$ agrees with $\nARkep\pm\nARkepErr$ from Kepler's third law and the masses and radius of Table~\ref{tab:system}.
+
+Because limb darkening was fixed, I repeated the fit with it free. With $q_1$ and $q_2$ uniform between 0 and 1 \citep{kipping2013}, which allows every physical quadratic law, the fit gives $k=\nLDFreeK$, $b=\nLDFreeB$ and a density of $\nLDFreeRho$\,g\,cm$^{-3}$ (with $u_1=\nLDFreeUone$ and $u_2=\nLDFreeUtwo$); with Gaussian priors of width 0.1 on $u_1$ and $u_2$ around the fixed values it gives $k=\nLDPriorK$, $b=\nLDPriorB$ and $\nLDPriorRho$\,g\,cm$^{-3}$. The radius ratio changes by \nLDFreeKpct\ and \nLDPriorKpct, within its quoted error, and the duration not at all ($\nLDFreeTdur$ and $\nLDPriorTdur$\,h); the chains are at least \nLDChainMin\ autocorrelation times long. Section~\ref{sec:hone} uses the free fit as a check.
+
+The light curves of this fit were flattened with a 0.75-d filter that masked the transits, and they still contain the modulation of the red dwarf. The residuals are not flat: in the \nPreIngWin\,h before ingress they average $+\nPreIngFlat$\,ppt, \nPreIngFlatPct\ of the depth, and \nPreIngFlatNposw\ of the eight transits show the excess, in a window that I chose after seeing the residuals. With the mask of the filter moved to other orbital phases, the same window reaches this excess at \nExcNullNgew\ of \nExcNullN\ phases and at \nExcNullNgeBig\ of \nExcNullNbig\ (\nExcNullPctBig), although neighbouring phases share data through the filter. In photometry of the same pixels that was never flattened, with the baseline fitted together with each transit, the excess before ingress is $\nPreIngHarm$\% and $\nPreIngPre$\% of the depth in the eight 2-min transits in two reductions (\nPreIngHarmZ\ and \nPreIngPreZ\ standard deviations of copies of the transit injected at other phases), and the ten 200-s transits do not show it. I attribute it to the variability of the red dwarf, although the data do not exclude a real feature of a few per cent of the depth. In the same photometry, with the modulation subtracted beforehand or fitted together with the transit, fits with $k$, $b$ and $a/R_\star$ free, their biases measured with injected transits, give radius ratios larger by \nRefKpctPre\ and \nRefKpctHarm\ and durations longer by \nRefDTPre\ and \nRefDTHarm\,min, within \nRefZmax\ standard deviations of the adopted fit. The single \gaia\ measurement at mid-transit (Section~\ref{sec:gtransit}), which contains no light from the red dwarf, gives $\nGTdepthRatio\pm\nGTdepthRatioErr$ times the model depth; that is, it tests the correction of Equation~(\ref{eq:dil}) to \nKdilPct\ in $k$. The TGLC light curve of Sector~6, which removes the light of the \gaia\ neighbours with an effective PSF \citep{han2023}, gives $\nTglcScale\pm\nTglcScaleErr$ times the model depth (shape fixed, depth scaled), consistent at \nTglcZ\ standard deviations, but from two transits at a cadence of 30\,min it tests the dilution only to about \nTglcKprec\ in $k$. A model of the scene with the PRF of the mission \citep{vanderspek2018} in place of the Gaussian and with every star of the TIC within the pixel stamp, their fluxes fixed by their $T$ magnitudes, fits the out-of-transit images better (sums of squared residuals \nPrfSsrLo--\nPrfSsrHi\ times smaller), gives the red dwarf \nPrfRatioLo--\nPrfRatioHi\ times the flux of the F star, where the TIC gives \nPrfRatioCat, and makes the corrected depths of the four sectors agree ($\chi^2=\nPrfChiNew$ for three degrees of freedom, against \nPrfChiOld\ with the adopted shares, which correct Sector~6 too little). With its shares the transit fit gives a radius ratio larger by \nPrfKpct\ (\nPrfGaussKpct\ with a Gaussian and the same neighbours); I keep the adopted fit, on which the later sections build, and count the difference in the systematic. I carry the larger departure of the refits, \nKsysPct, and the precision of the \gaia\ test, \nKdilPct, as a further systematic uncertainty of \nKtotPct\ in $k$, about three times its quoted error.
+
+\begin{deluxetable}{lc}[t]
+\tablecaption{The 11.62-day transit in the \tess\ data\label{tab:transit}}
+\tablehead{\colhead{Parameter} & \colhead{Value}}
+\startdata
+\multicolumn{2}{c}{\textit{Ephemeris (18 transit times, Table~\ref{tab:ttimes})}} \\
+$P$ (d) & $\nPval\pm\nPerr$ \\
+$T_0$ (BJD$_{\rm TDB}$, epoch 0) & $\nTzero\pm\nTzeroerr$ \\
+\multicolumn{2}{c}{\textit{Fitted (MCMC, 2-min data, Equation~\ref{eq:dil})}} \\
+$k=R_{\rm Ab}/R_\star$ & $\nKrr$ \\
+$b$ & $\nBimp$ \\
+$3\pi(a/R_\star)^3/(GP^2)$ (g\,cm$^{-3}$) & $\nRhoTr$ \\
+\multicolumn{2}{c}{\textit{Derived}} \\
+Depth $k^2$ (ppm) & $\nDepth$ \\
+Duration $T_{14}$ (h) & $\nTdur$ \\
+$a/R_\star$ (transit) & $\nAR$ \\
+$a/R_\star$ (Kepler's law)\tablenotemark{a} & $\nARkep\pm\nARkepErr$ \\
+$i_{\rm in}$ (deg)\tablenotemark{b} & $\nInc$ \\
+\enddata
+\tablenotetext{a}{From $P$, the masses of Table~\ref{tab:system} and $R_\star$.}
+\tablenotetext{b}{The mirror value $180^\circ-i_{\rm in}=\nIncAlt^\circ$ gives the same light curve.}
+\tablecomments{The ephemeris is a weighted linear fit to the transit times, with errors inflated by \ninflation. $T_{14}$ is the time from first to fourth contact. Limb darkening fixed; Section~\ref{sec:fit} gives fits with it free.}
+\end{deluxetable}
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures_v5/fig_fit.pdf}
+\caption{Transit of \target\ in the four 2-min sectors after removing the light of the other stars (Equation~\ref{eq:dil}). Grey: 2-min points; black: 12-min bins; red: median-posterior model. The lower panel shows the residuals in parts per thousand.\label{fig:fit}}
+\end{figure}
+
+\subsection{Ephemeris and what the light curve excludes} \label{sec:ttv}
+
+Each mid-transit time was measured by fitting the transit template with only the mid-time and depth free (Appendix~\ref{sec:ttimes}). A weighted linear ephemeris through all 18 times gives $P=\nPval\pm\nPerr$\,d; the residuals have an rms of \nrmsoc\,min and $\chi^2=\nchisqeph$ for 16 degrees of freedom, so I inflated the timing errors by \ninflation, which I attribute to the correlated noise of the red dwarf. An ephemeris fitted to the 14 transits of Sectors~6--108 predicts the four of Sectors~109 and 110 to within \nblindzmax\ times the combined uncertainty. A sinusoid added to the ephemeris, with any period between 5 and 300 orbits, improves the fit by at most $\Delta\chi^2=\nttvdchi$, which simulated data without a signal reach in a fraction \nttvfap\ of cases; the 95\% upper limit on its amplitude is typically \nttvul\,min.
+
+Odd and even transits have depths of 8090 and 7110\,ppm in the diluted aperture, equal within $1.2\sigma$, which excludes an eclipsing binary of two similar stars at twice the period. At phase 0.5 the depth of a secondary eclipse, measured relative to the simultaneously fitted transit with errors scaled to the scatter at other phases, is $\nOccBaseNum\pm\nOccBaseErr$\,ppm; injected eclipses are recovered at \nOccRecOne\ of their depth. A $0.11\,\msun$ star would produce about \nOccStarTrue\,ppm, which these data neither confirm nor exclude, whereas a hidden pair of eclipsing stars would produce a much deeper one.
+
+\subsection{A transit seen by \gaia} \label{sec:gtransit}
+
+Run backwards, the \tess\ ephemeris shows that \gaia\ observed the star twice during the transit of 2017 November 11, a year before \tess\ first observed it (Figure~\ref{fig:gaiaphot}). In the first observation, \nGTdt\,h before mid-transit, the star is $\nFvGTGtwo\pm\nFvGTsdTwo$\,mmag fainter than its median in $G$ (errors from the robust scatter outside transit), the largest dimming among all \nNphotG\ $G$-band epochs, where the \tess\ transit predicts \nGTexp\,mmag; the blue and red photometers give $\nGTBP\pm\nGTBPsd$ and $\nGTRP\pm\nGTRPsd$\,mmag. The second observation, \nGTdtLate\,h after mid-transit, falls on the egress, and there the star is at its median ($\nFvGTGlateTwo\pm\nFvGTsdTwo$\,mmag). Both expectations were written down before the release: \nFvPreGmid\,mmag at mid-transit, which was met, and \nFvPreGegLo--\nFvPreGegHi\,mmag on the egress, which was not; the transit model fitted to the \tess\ data predicts \nGTegressNoChangeLo\ to \nGTegressNoChangeHi\,mmag there. The second epoch is a poor one: its catalogue error, \nGTlateErrCat\,mmag, is larger than that of \nGTlateErrRank\ of the $G$ epochs, and one of its CCD fluxes is \nGTccdDev\,mmag brighter than the other \nGTccdRestw, which average $\nGTccdSeven\pm\nGTccdSevenErr$\,mmag. With its own error (the catalogue error and a floor of \nGTfloor\,mmag in quadrature) it lies \nGTegressZ--\nGTegressZHi\ standard deviations from the prediction; on the steep egress the brightness also depends on the timing to within minutes, and on whether the transit was shorter in 2017 (Section~\ref{sec:tdv}).
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures_v5/fig_gaiaphot.pdf}
+\caption{\gaia\ DR4 epoch photometry within 9 hours of the predicted mid-transit, relative to the median of each band. The two visits of 2017 November 11 fall on the flat bottom and on the egress. Grey line: the transit model fitted to the \tess\ data (Table~\ref{tab:transit}), not fitted to these points. Error bars are the robust scatter of the out-of-transit data of each band; the catalogue error of the $G$ point on the egress is larger (\nGTlateErrCat\,mmag).\label{fig:gaiaphot}}
+\end{figure}
+
+\section{The outer orbit} \label{sec:orbit}
+
+\gaia\ measures positions only along its scan direction, at a position angle $\theta$ that changes from visit to visit. With a companion, the photocentre moves on a Keplerian ellipse besides the yearly parallax, so the model for one measurement $w$ at time $t$ is \citep[e.g.][]{halbwachs2023}
+\begin{equation}
+\begin{split}
+w={}&\left(\Delta\alpha^*+\mu_{\alpha^*}t\right)\sin\theta+\left(\Delta\delta+\mu_\delta t\right)\cos\theta+\varpi f_\varpi\\
+&+\left(BX+GY\right)\sin\theta+\left(AX+FY\right)\cos\theta ,
+\end{split} \label{eq:astromodel}
+\end{equation}
+where $f_\varpi$ is the parallax factor along the scan, the Thiele--Innes constants $A$, $B$, $F$ and $G$ hold the size and orientation of the orbit, and the position on the orbit at eccentric anomaly $E$ is $X=\cos E-e$, $Y=\sqrt{1-e^2}\,\sin E$. For a trial period, eccentricity and phase the model is linear in its other nine parameters; I searched over those three and refined the best orbit. The errors of the elements come from a nested-sampling fit \citep[dynesty;][]{speagle2020}, in which the size of the orbit follows from the mass of a dark companion, with the period and mass-ratio distributions of the companions of such stars \citep{moe2017} as priors, an eccentricity uniform below 0.8 and an isotropic orientation; its coverage was tested on simulated data. Models are compared with the Bayesian information criterion \citep{schwarz1978},
+\begin{equation}
+{\rm BIC}=\chi^2+\sum_i\ln\sigma_i^2+N_{\rm par}\ln n , \label{eq:bic}
+\end{equation}
+for $N_{\rm par}$ parameters and $n$ measurements, where the errors $\sigma_i$ include a noise term chosen for each model, the best of \nFvNgNvalw\ fixed values from \nFvNgLo\ to \nFvNgHi\,mas.
+
+The orbit lowers the BIC of the five-parameter fit by $\Delta{\rm BIC}=\nDBICkep$ (Figure~\ref{fig:astrom}). The same analysis of the \nNctlAst\ control stars gives a median of \nCtlMedian, a 99.7th percentile of \nCtlPnn\ and a maximum of \nCtlMax, so the false-alarm probability is below \nFapKepPct. The orbit is also preferred to a cubic trend by \nDBICjerk\ and to a signal locked to the scan angle by \nDBICscan. The criterion fixed before the release, a $\Delta{\rm BIC}$ above 20 and above the 99.7th percentile of the controls, with both alternatives worse by more than 20, is met. A check of the noise model fixed with it, that at most 5\% of the controls exceed 20, failed: \nCtlNgt\ of them (\nCtlFracGt) do, so the distribution of the controls has a long tail, and the rule for that case, that their percentile decides, applies. With the noise term optimised for each model instead of taken from the grid, the target has \nFvNgTarget\ and the largest control \nFvNgCtlMax. All three thresholds of 20 are met by \nCtlPassAll\ controls (\nCtlPassAllFrac), with $\Delta{\rm BIC}$ up to \nCtlPassAllMax; \nCtlPassNshortw\ of them have periods below 100\,d, \nCtlPassNprecw\ of these near the 63-day precession period of the spin axis of \gaia. This is a false-alarm rate relative to stars that \gaia\ rates as well-behaved; it cannot bound an artefact peculiar to this star. The catalogue pipeline finds the same orbit, at a significance of \nGorbSig, but from the same positions, so it confirms the fit and not the absence of such an artefact. With a prior of about \nPriReal\ for a companion, from simulations of the anomalies of DR2 and DR3 (below; \nOldPrealLoPct\ to \nOldPrealHiPct\ under other choices), and an allowance of \nPdetArt\ for an artefact that passes the test, an assumption and not a measurement, the orbit is real with a probability of \nPostAstOnlyReal\ from the astrometry alone, and of \nPostReal\ with the velocity result of Section~\ref{sec:ab}, because a stellar inner companion raises the prior for an outer one \citep{moe2021}; for allowances from 20\% to 1\% the latter becomes \nPostRealLo--\nPostRealHi.
+
+The fitted orbit (best fit, with the posterior standard deviation as the error) has a period of $\nPout\pm\nPoutErr$\,d, or \nPoutYr\,yr, and an eccentricity of $\nEout\pm\nEoutErr$; its inclination is $\nIout\pm\nIoutErr^\circ$, and the semi-major axis of the photocentre orbit is $\nAphot\pm\nAphotErr$\,mas, all in agreement with the catalogue. It also explains the anomalies of the earlier releases. The single-star fit of DR3 had a RUWE of \nRuweDRthree, and the proper motion changed by \nCatDmu\,mas\,yr$^{-1}$ between DR2 \citep{gaia2018} and DR3, more than for any of \nnclean\ well-behaved comparison stars (largest \ncleanmax). Restricted to the time spans of the two releases, the epoch data give unit weight errors of \nReplayUWEtwo\ and \nReplayUWEthree\ for a single star, the latter higher than for any control, and proper motions that differ by \nReplayDmu\,mas\,yr$^{-1}$, $\nReplayAngle^\circ$ from the direction of the catalogued change.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures_v5/fig_astrom.pdf}
+\caption{The outer orbit in the \gaia\ DR4 epoch astrometry. (a) Improvement of the BIC by a Keplerian orbit for the \nNctlAst\ control stars (grey) and for the target (arrow). Dotted line: the fixed threshold; dashed line: the 99.7th percentile of the controls. (b) The orbit of the photocentre on the sky. \gaia\ measures one coordinate per visit, along its scan direction, so each visit (one point, coloured by date) is drawn at the model position displaced along the scan by its residual. The cross marks the centre of mass. (c) The observed displacement along the scan, after subtracting position, proper motion and parallax, against the displacement predicted by the orbit, one point per visit.\label{fig:astrom}}
+\end{figure*}
+
+\headroom{7.5}
+\section{The transiting companion Ab} \label{sec:ab}
+
+\subsection{The velocity amplitude} \label{sec:kexp}
+
+A body of mass $M_{\rm Ab}$ on a circular orbit of period $P$ and inclination $i_{\rm in}$ moves its star along the line of sight with a semi-amplitude
+\begin{equation}
+K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_{\rm Ab}\sin i_{\rm in}}{\left(M_\star+M_{\rm Ab}\right)^{2/3}} , \label{eq:K}
+\end{equation}
+which for \target\ is \nKrefThirteen\,\kms\ at $13\,\mjup$, \nKrefHBL\,\kms\ at the hydrogen-burning limit ($0.075\,\msun$) and \nKref\,\kms\ at $\nMvlms\,\msun$. The period and the time of transit are known from \tess, and the astrometric orbit fixes the velocity curve $v_{\rm B}(t)$ of the centre of mass of the inner pair up to its sign $S$, because astrometry alone cannot tell which node is the ascending one. The model for the velocities is therefore
+\begin{equation}
+v(t)=\gamma-K\sin\left[\frac{2\pi\left(t-T_0\right)}{P}\right]+S\,v_{\rm B}(t), \label{eq:rvfixed}
+\end{equation}
+with $S=\pm1$, and with $K$, $\gamma$ and a noise term added in quadrature to the errors (\nFvJitAd\,\kms) as free parameters, fitted to the \nNrvGood\ velocities of the \gaia\ pipeline. The velocities choose the sign, the other being worse by $\Delta\chi^2=\nNodePipe$, which fixes the ascending node of the outer orbit at $\nOmOutAsc^\circ$ (Figure~\ref{fig:rv}c). The fit gives $K=\nKfixPipe\pm\nKfixPipeErr$\,\kms\ and $\gamma=\nGamma\pm\nGammaErr$\,\kms\ (Table~\ref{tab:kmass}). With the amplitude of $v_{\rm B}$ left free, it comes out at $\nSfreeAbs\pm\nSfreeAbsErr$ of the predicted one, so the velocities also see the outer orbit, at two standard deviations, and $K$ becomes \nKjoint\,\kms; I carry the difference, \nKouterShift\,\kms, as a systematic uncertainty. The catalogue orbit used here carries a flag for the availability and use of radial velocities, set to 1, whose meaning I could not establish; with my own orbit from the positions alone, $K=\nKownOrbit$\,\kms.
+
+The pipeline velocities could share an error that another extraction would not, so I measured the velocities again from the epoch spectra, in two ways: by cross-correlating each spectrum with the mean of all the others, and with a parametric template of the Ca\,{\sc ii} triplet fitted to the stacked spectrum. They give $K=\nKfixLoo\pm\nKfixLooErr$ and $\nKfixCaT\pm\nKfixCaTErr$\,\kms, and a signal of \nSpecInjK\,\kms\ injected into the spectra with shuffled epochs is recovered as $\nSpecInjRecA\pm\nSpecInjSDA$ and $\nSpecInjRec\pm\nSpecInjSD$\,\kms. The spectra stacked near the two quadratures are displaced by $\nStackDv\pm\nStackDvErr$\,\kms, where \nStackExp\,\kms\ is expected. The template matters: with the mean spectrum of the catalogue, which contains the noise of every epoch, the amplitude falls to \nKbroken\,\kms, because at a signal-to-noise ratio of \nSpecSNR\ each measured shift is pulled towards zero.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures_v5/fig_rv.pdf}
+\caption{The \gaia\ DR4 radial velocities of \target. (a) Pipeline velocities folded on the \tess\ ephemeris after subtracting the centre-of-mass velocity and the outer orbit. Grey: single epochs; black: weighted means in eight phase bins; red: the fitted sinusoid, whose phase is fixed by the transits. (b) The same for velocities that I measured from the epoch spectra with a template of the Ca\,{\sc ii} triplet. (c) Pipeline velocities after subtracting the 11.62-day orbit, folded on the 790-day orbit. Red: the velocity curve predicted by the astrometric orbit with the node that the velocities prefer; dashed blue: the other node.\label{fig:rv}}
+\end{figure*}
+
+\begingroup\setlength{\tabcolsep}{4pt}
+\begin{deluxetable*}{R{5.6cm}cccccc}[t!]
+\tabletypesize{\footnotesize}
+\tablecaption{Velocity semi-amplitude of the F star on the 11.62-day orbit and the resulting mass of Ab\label{tab:kmass}}
+\tablehead{\colhead{Velocities and model} & \colhead{$N$} & \colhead{$K$ (\kms)} & \colhead{BIC of three models} & \colhead{$\Delta\chi^2$ (node)} & \colhead{$M_{\rm Ab}$ ($\msun$)} & \colhead{$P(<0.075\,\msun)$}}
+\startdata
+Pipeline, outer orbit fixed (\textbf{adopted}) & \nNPipe & $\nKfixPipe\pm\nKfixPipeErr$ & \nBICfixPipe, \nBICfreePipe, \nBICquadPipe & \nNodePipe & $\nMbPipe\pm\nMbPipeErr$ & \nPhblPipe \\
+Spectra, Ca\,{\sc ii} template, outer orbit fixed & \nNCaT & $\nKfixCaT\pm\nKfixCaTErr$ & \nBICfixCaT, \nBICfreeCaT, \nBICquadCaT & \nNodeCaT & $\nMbCaT\pm\nMbCaTErr$ & \nPhblCaT \\
+Spectra, leave-one-out template, outer orbit fixed & \nNLoo & $\nKfixLoo\pm\nKfixLooErr$ & \nBICfixLoo, \nBICfreeLoo, \nBICquadLoo & \nNodeLoo & $\nMbLoo\pm\nMbLooErr$ & \nPhblLoo \\
+Pipeline, parabola in place of the outer orbit (Equation~\ref{eq:rvtrend}; biased) & \nNPipe & $\nKpre\pm\nKpreErr$ & \nodata & \nodata & $\nMbPreMC\pm\nMbPreMCErr$ & \nPhblPre \\
+\gaia\ catalogue, spectroscopic orbit (eccentricity free) & \nGsbN & $\nGsbK\pm\nGsbKerr$ & \nodata & \nodata & \nodata & \nodata \\
+\enddata
+\tablecomments{$N$ is the number of velocities. The three BIC values compare, on the same data, the outer orbit of the \gaia\ catalogue fixed at its astrometric amplitude (Equation~\ref{eq:rvfixed}), the same with a free amplitude, and a parabola in time in place of the outer orbit; a lower value is better, and values in different rows cannot be compared. $\Delta\chi^2$ (node) is the penalty for the other sign of $S$. Masses assume $M_\star=\nMstar\pm\nMstarErr\,\msun$ and a circular orbit; the last column is the probability that the mass of Ab is below $0.075\,\msun$. The parabola is not orthogonal to the 11.62-day sinusoid at these epochs and biases $K$ upwards by \nKbiasInj\,\kms.}
+\end{deluxetable*}
+\endgroup
+
+\subsection{Significance of the velocity signal} \label{sec:ksig}
+
+The test fixed before the release fits the target and the \nNctlRV\ control stars, which have no transit ephemeris and no known outer orbit, with
+\begin{equation}
+\begin{split}
+v(t)={}&\gamma+c_1\left(t-\bar t\,\right)+c_2\left(t-\bar t\,\right)^2\\
+&-K\sin\left[\frac{2\pi\left(t-T_0\right)}{P}\right]
+\end{split} \label{eq:rvtrend}
+\end{equation}
+at the period and phase of the transits, the parabola standing for an outer companion of unknown period, and a common noise term of \nCtlJit\,\kms, the median of the controls. Its criterion, a likelihood ratio above $e^{\nPreLnLR}$ for an amplitude of \nKrefFrozen\,\kms\ against none with the sign that the transit phase requires (the amplitude of a $\nMvlms\,\msun$ star for the stellar mass of \nMstarFrozen\,$\msun$ in use when the criterion was fixed), is met by the target ($K=\nKpre\pm\nKpreErr$\,\kms, a likelihood ratio of $e^{\nLnLR}$) and by \nRVCnRulew\ controls (\nRVCruleFrac), with likelihood ratios up to $e^{\nRVClnLRmax}$. A check of the noise model fixed with the test failed: the ratios $K/\sigma_K$ of the controls should have a standard deviation of $1\pm0.2$ but have \nCtlKsd, because \nRVCnHigh\ of them vary in velocity themselves, by up to \nRVCjitMax\,\kms, for which one common noise term is wrong. With a noise term fitted to each star, as the rule for that case required, the standard deviation is \nRVCsdOwn\ and the largest ratio \nRVCmaxOwn, where the target has \nFvRVCtargetOwn. Rather than a probability from either distribution, I quote the rank of the target among the controls with the common noise term, the less favourable of the two; this reading I chose after the release. One control has a larger $|K|/\sigma_K$, with the sign that a body transiting at $T_0$ cannot produce ($K=\nRVCbigK$\,\kms; a variable with a scatter of \nRVCbigJit\,\kms). None reaches the target with the right sign, so the false-alarm probability is at most $1/\nNctlRVplus=\nRVCfapSigned$, the smallest value that \nNctlRV\ controls can give, and $\nRVCnGEplus/\nNctlRVplus=\nRVCfap$ if the sign is ignored.
+
+Further checks use no control stars. Shuffling the velocities among the epochs \nPermN\ times, either together with their errors or as residuals in units of their errors, never reached the observed amplitude ($p<\nPermP$); a third scheme, which moves the velocities and leaves the errors at their epochs and errs on the cautious side, reached it in \nPermThreeN\ of \nPermThreeTot\ shuffles ($\nPermThreeP$). The catalogue found its spectroscopic orbit by a period search in the same velocities, without the transits, and its period lies \nSBdP\,d (\nGsbDP\ standard deviations) from the \tess\ period. If that orbit were spurious and its period drawn uniformly in $\log P$ between 1 and 100\,d, a period within \nSBdP\,d of the \tess\ period, on either side, would arise with a probability of \nSBpNarrow\ (\nSBpWide\ between 0.2 and 2000\,d); the window is set by the observed offset, and the test uses the same velocities, but no choice of control stars or of a noise model. A periodogram that uses nothing from \tess\ peaks at \nPgBest\,d, but not by a margin that would make it a detection by itself: fits at \nKwrongN\ wrong periods between 2 and 60\,d reach amplitudes of up to \nKwrongMax\,\kms\ (\nKwrongMaxRes\,\kms\ after the fitted signal is subtracted), so the significance belongs to the test at the period and phase that \tess\ fixes. The periodogram shows no comparable power at twice the period ($\Delta\chi^2=\nPgAtP$ at $P$ and \nPgAtTwoP\ at $2P$), so the velocities do not vary as they would if the transits were the eclipses of two similar stars. Leaving out any epoch moves $K$ within \nKjackLo--\nKjackHi\,\kms, and errors with heavy tails (Student $t$ with four degrees of freedom) give $\nKtee\pm\nKteeErr$\,\kms.
+
+\subsection{Mass, radius and nature} \label{sec:nature}
+
+For a stellar mass of $\nMstar\pm\nMstarErr\,\msun$ and the inclination from the transit, Equation~(\ref{eq:K}) gives Ab a mass of $\nMbPipe\pm\nMbPipeErr\,\msun$ ($\nMbPipeMJ\,\mjup$) from the pipeline velocities and $\nMbCaT\pm\nMbCaTErr\,\msun$ from the re-extracted ones, a dynamical mass that uses no model of low-mass stars. The mass table of the \gaia\ catalogue gives, from its own spectroscopic orbit and $\nGmSBone\,\msun$ for the F star, only a 16th percentile for the minimum mass of the companion, $\nGmSBtwoLo\,\msun$; the mass here is lower because the amplitude of that orbit, fitted with the eccentricity free and without the transits, is higher by about one standard deviation ($\nGsbK\pm\nGsbKerr$ against $\nKfixPipe\pm\nKfixPipeErr$\,\kms). From the velocities alone the probability that Ab lies below the hydrogen-burning limit is \nPhblCaT--\nPhblPipe, and a planet, which would need $K<\nKrefThirteen$\,\kms, lies \nKplanetSig\ standard deviations from the adopted value. The radius is $R_{\rm Ab}=\nRb\pm\nRbErr\,\rsun=\nRbJ\pm\nRbJErr\,\rjup$ (\nRbJRaw\,$\rjup$ without the parallax correction), plus the systematic \nKtotPct\ of Section~\ref{sec:fit}. The models of \citet{baraffe2015} at 3\,Gyr give \nBHRten\ and \nBHReleven\,$\rsun$ at 0.10 and $0.11\,\msun$, so the radius corresponds to about \nFvMbRadAbout\,$\msun$, or $\nMbRad\,\msun$ (\nMbRadLo--\nMbRadHi) if radii may exceed the models by $3\pm5$\%; \citet{davis2026} measure $0.3\pm1.6$\% for 66 such stars. Both agree with the dynamical mass (Figure~\ref{fig:mr}), and the velocity amplitude and the radius together give $\nMbComb\pm\nMbCombErr\,\msun$ through the models. Such a star has about \nBHTeleven\,K and contributes \nLightAb\ of the light in $G$, which is why neither its lines nor its eclipse are seen.
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures_v5/fig_mr.pdf}
+\caption{Mass and radius of Ab (red: mass from the pipeline velocities; orange: from the re-extracted velocities), compared with the low-mass companions in the eclipsing binaries of \citet{davis2026} (blue) and with the models of \citet{baraffe2015} at three ages (grey lines). The mass is dynamical (Equation~\ref{eq:K}); the radius comes from the transit depth and the radius of the F star.\label{fig:mr}}
+\end{figure}
+
+To classify Ab, I weighed three classes: giant planets of 0.3 to $13\,\mjup$, brown dwarfs of $13\,\mjup$ to $0.075\,\msun$, and stars of 0.075 to $0.2\,\msun$. Before the velocities, the occurrence of each class at this period \citep{santerne2016,moe2017}, the likelihood of the measured radius, the secondary-eclipse data and the metallicity of the host \citep{fischer2005} give \nPriStarCorr\ for a star, \nPriGPcorr\ for a giant planet and \nPriBDcorr\ for a brown dwarf, and \nPriSEBcorr\ for a pair of eclipsing stars bound to the F star (Section~\ref{sec:alt}); these numbers depend more on the population statistics than on the data. With the radius likelihood taken out, the priors are \nFvPriStarR, \nFvPriGPR\ and \nFvPriBDR. I computed the posterior of each class from the likelihoods of $K$ and of the radius, with masses uniform in $\log M$ within each class, the radii of \citet{baraffe2015} with the allowance above for stars and brown dwarfs and $1.15\pm0.20\,\rjup$ for planets, for \nNcomb\ combinations of the choices of $K$, distance and error model (Table~\ref{tab:class}). A brown dwarf as large as Ab must be younger than a few hundred million years, so the result depends on the age prior. With the age from \gaia, or with ages uniform between 50\,Myr and 6\,Gyr, Ab is a star with a probability of at least \nFvStarUnif; under the least favourable prior tried, uniform in $\log$ age, which puts \nFvYoungPriLog\ of its weight below 0.3\,Gyr, at least \nFvStarLog. The further \nKtotPct\ in the radius lowers these limits to \nFvStarUnifSys\ and \nFvStarLogSys.
+
+\begingroup\setlength{\tabcolsep}{2pt}
+\begin{deluxetable}{lccc}
+\tabletypesize{\footnotesize}
+\tablecaption{Posterior probability of each class for Ab, from the velocity amplitude and the radius\label{tab:class}}
+\tablehead{\colhead{Age prior} & \colhead{Star} & \colhead{Giant planet} & \colhead{Brown dwarf}}
+\startdata
+\multicolumn{4}{c}{\textit{Adopted combination}} \\
+\gaia\ FLAME age & \nFvAgeStarAdFlame & \nFvAgeGPAdFlame & \nFvAgeBDAdFlame \\
+Uniform, 0.05--6\,Gyr & \nFvAgeStarAdUnif & \nFvAgeGPAdUnif & \nFvAgeBDAdUnif \\
+Log-uniform, 0.05--6\,Gyr & \nFvAgeStarAdLog & \nFvAgeGPAdLog & \nFvAgeBDAdLog \\
+\multicolumn{4}{c}{\textit{Least favourable of \nNcomb\ combinations}} \\
+\gaia\ FLAME age & $\geq$\nFvStarFlame & $\leq$\nFvAgeGPFlame & $\leq$\nFvAgeBDFlame \\
+Uniform, 0.05--6\,Gyr & $\geq$\nFvStarUnif & $\leq$\nFvAgeGPUnif & $\leq$\nFvAgeBDUnif \\
+Log-uniform, 0.05--6\,Gyr & $\geq$\nFvStarLog & $\leq$\nFvAgeGPLog & $\leq$\nFvAgeBDLog \\
+\enddata
+\tablecomments{Prior probabilities: star \nFvPriStarR, giant planet \nFvPriGPR, brown dwarf \nFvPriBDR. The adopted combination uses the pipeline velocities with the outer orbit fixed, the corrected parallax and Gaussian errors; the combinations vary the velocities and the model of the outer orbit (nine choices), the distance (two) and the error model of $K$ (Gaussian or Student $t$). The FLAME prior is a split normal distribution in $\log$ age with median \nAgeFlame\,Gyr and 68\% interval \nAgeFlameLo--\nAgeFlameHi\,Gyr. Entries are means over Monte Carlo runs of two million draws; a limit lies three standard errors beyond the mean, for the less favourable of two interpolations of the model radii. In the lower block each entry is the extreme over the combinations, so a row need not sum to 100\%.}
+\end{deluxetable}
+\endgroup
+
+The eccentricity of the inner orbit is not measured. The catalogue orbit has $e=\nGsbE\pm\nGsbEerr$; in my fits a free phase comes out $\nPhaseOff\pm\nPhaseOffErr^\circ$ from the transit phase and a second harmonic has $\nHtwo\pm\nHtwoErr$\,\kms; and the ratio of $a/R_\star$ from the transit shape to that from Kepler's third law is $\nGobs^{+\nGobsUp}_{-\nGobsDn}$ \citep{dawson2012}. Depending on the prior on $e$, the probability that $e>0.2$ is \nPeccLo--\nPeccHi. All masses assume a circular orbit; for $e=0.2$ the mass from Equation~(\ref{eq:K}) would be \nMassEcc\ lower.
+
+\headroom{7.5}
+\section{The outer companion} \label{sec:outer}
+
+\subsection{Mass of B and the transit times} \label{sec:mb}
+
+The astrometry measures the orbit of the photocentre. If the inner pair has the mass $M_{\rm in}=M_\star+M_{\rm Ab}$ and B contributes a fraction $\beta$ of the light, the photocentre semi-major axis $a_0$ and the relative semi-major axis $a_{\rm out}$ obey
+\begin{equation}
+\begin{split}
+a_0&=\varpi\,a_{\rm out}\left|\frac{M_{\rm B}}{M_{\rm in}+M_{\rm B}}-\beta\right| ,\\
+a_{\rm out}^3&=\left(M_{\rm in}+M_{\rm B}\right)P_{\rm out}^2 ,
+\end{split} \label{eq:alpha}
+\end{equation}
+with $a_{\rm out}$ in au, $P_{\rm out}$ in years and masses in solar masses. For a dark companion the equations give $M_{\rm B}=\nMB\pm\nMBerr\,\msun$ (95\% interval \nMBlo--\nMBhi) at $a_{\rm out}=\nAout\pm\nAoutErr$\,au (\nMBraw\,$\msun$ without the parallax correction), in agreement with the \nGmTwoLo--\nGmTwoHi\,$\msun$ of the catalogue. A main-sequence star of that mass is an M dwarf of about \nBHTB\,K that contributes \nLightB\ of the light in $G$; allowing for it changes the mass to \nMBlum\,$\msun$.
+
+As the inner pair moves on the outer orbit, its transits arrive early and late by the light-travel time \citep{irwin1952}, with a half-range of \nLThalf\,min, or \nLTresHzero\,min at the observed epochs once a linear ephemeris has absorbed its share. That is less than the scatter of the transit times, and a fit that scales the predicted delay gives $s=\nLTs\pm\nLTsErr$ ($s=1$ for the faint B, $s=0$ without an outer orbit). B also perturbs the inner orbit directly, by \nDynHzeroLo--\nDynHzeroHi\,min at these epochs, so I compare configurations with the measured times through three-body integrations over \nNbNnode\ orientations of the inner orbit, with the timing errors inflated by a further \nTimInflTwo, the ratio of the scatter of $s$ in fits to shuffled residuals to its formal error. The faint B fits the times as well as a linear ephemeris does.
+
+\subsection{A bright B} \label{sec:hone}
+
+Equation~(\ref{eq:alpha}) has a second root: because the light grows faster than the mass, a companion of about one solar mass also produces the measured $a_0$. In that case (H1; the faint B is H0) the light of the system comes from two stars of \nHoneMA\ and \nRootBright\,$\msun$ \citep[at 3\,Gyr in the models of][]{baraffe2015}, \nArelBright\,au apart; B gives \nRootBrightLight\ of the light, and the star with the transiting companion has a radius of about $\nHoneRA\,\rsun$. The velocities cannot decide between the roots, because the lines of the two stars would never be more than \nSepBright\,\kms\ apart, close to the resolution of the RVS \citep[26\,\kms;][]{katz2023}, and would blend. Four factors bear on H1 (Table~\ref{tab:alt}).
+
+\textit{Transit and velocity amplitude.} Under H1, \nDiluHone\ of the red light comes from B and dilutes both the transit and $K$. Refitting the transit shape with that third light requires $k=\nHoneTLk$ and a density $3\pi(a/R_\star)^3/(GP^2)$ of \nHoneTLrho\,g\,cm$^{-3}$, where H1 predicts \nHoneRho\ (including the mass of the transiting star); for H0 the fitted $\nRhoTr$ stands against \nRhoPredHzero. The joint likelihood ratio of $K$, the radius ratio and the density, with the mass of the transiting star integrated out, is \nHoneLRdata\ (\nHoneLRdataRaw\ in favour of H1 without the parallax correction). With the transit fit of free limb darkening (Section~\ref{sec:fit}), whose density is higher, and the same refit for H1, it is \nLDFreeLRhone.
+
+\textit{Transit times.} Under H1 the inner pair moves \nRootBrightAF\,au around the centre of mass instead of \nRootFaintAF\,au, and the delays grow accordingly ($s=\nLTpredHone$). The three-body integrations give a likelihood ratio of \nHoneLRtime\ against H1.
+
+\textit{Colour.} Two stars that share the light are redder than one star of the same brightness. I tested this against \nCmdN\ stars within 100\,pc from \gaia\ DR3 \citep{gaia2023}, with RUWE below 1.2, without stellar models: for H0, how common the colour of the system is among single stars within 0.10\,mag of its absolute magnitude, and for H1 among sums of two stars that share the light as H1 requires (200\,000 draws), with densities from a Gaussian kernel of 0.02\,mag. The photometry of the system is that of DR3 ($G=\nCmdGdrThree$, $G_{\rm BP}-G_{\rm RP}=\nCmdColDrThree$), and the extinction has the distribution of the neighbouring F and G stars (Section~\ref{sec:star}) as its prior, with a reddening of $0.5\,A_G$ in $G_{\rm BP}-G_{\rm RP}$. The likelihood ratio is \nCmdLRnbInd\ against H1 if the colours of the two stars are independent and \nCmdLRnbCor\ if they lie at the same rank among stars of their brightness; I adopt the larger, \nCmdLRnb. In \nCmdCalN\ mock pairs built from the same nearby stars at most \nCmdCalPairLow\ gave a ratio this low, whereas \nCmdCalSingleLow\ of single stars do.
+
+\textit{Prior.} For a flat distribution of mass ratios \citep{tokovinin2014} the odds of the two roots are the ratio of the widths of the mass intervals that produce the measured $a_0$, \nBrightPriorOdds\ (\nBrightPriorOddsFall\ if companions become rarer as the inverse square root of the mass ratio).
+
+\begingroup\setlength{\tabcolsep}{3.5pt}
+\begin{deluxetable}{lccccc}
+\tabletypesize{\footnotesize}
+\tablecaption{The adopted picture (H0) against three alternatives\label{tab:alt}}
+\tablehead{\colhead{} & \colhead{Prior} & \colhead{Transit} & \colhead{$K$ and} & \colhead{Colour} & \colhead{Posterior} \\[-9pt] & \colhead{odds} & \colhead{times} & \colhead{transit} & & }
+\startdata
+H1: bright B & \nBrightPriorOdds\tablenotemark{a} & \nHoneLRtime & \nHoneLRdata & \nCmdLRnb & \nPbright \\
+H2: B is the pair &\nPriOddsPairCorr\tablenotemark{b} & \nHtwoLRtime & \nLRampHtwo\tablenotemark{c} & \nodata & \nPHtwoCorr \\
+H3: a wider pair &\nPriOddsPairCorr\tablenotemark{b} & \nodata & \nLRampBlendCorr\tablenotemark{c} & \nodata & \nPHthreeCorr\tablenotemark{d} \\
+\enddata
+\tablenotetext{a}{\nBrightPriorOddsFall\ for a mass-ratio distribution falling as $q^{-1/2}$.}
+\tablenotetext{b}{The prior probability of a bound eclipsing pair (\nPriSEBcorr) over that of a transit of the F star (\nPriStarCorr). Built as for H1 from the photocentre orbit, the odds of H2 are \nHtwoPriOddsMass\ and its probability \nPHtwoMass.}
+\tablenotetext{c}{Likelihood of $K$ alone.}
+\tablenotetext{d}{Including the \nHthreeEscCorr\ of such pairs that would have escaped the searches for a fourth star (Section~\ref{sec:further}).}
+\tablecomments{Odds and likelihoods are relative to H0, for the corrected parallax. The posteriors of H2 and H3 leave out the colour, which would lower them further.}
+\end{deluxetable}
+\endgroup
+
+Together,
+\begin{equation}
+\frac{P({\rm H1})}{P({\rm H0})}=\underbrace{\nBrightPriorOdds}_{\rm prior}\times\underbrace{\nHoneLRtime}_{\rm timing}\times\underbrace{\nHoneLRdata}_{{\rm transit},\ K}\times\underbrace{\nCmdLRnb}_{\rm colour}=\nBrightPostOdds , \label{eq:h1}
+\end{equation}
+so $P({\rm H1})=\nPbright$. The colour factor depends on choices: changing one of them moves $P({\rm H1})$ between \nPbrightOneLo\ (extinctions from StarHorse; \citealt{anders2022}) and \nPbrightOneHi\ (metal-poor comparison stars), and several unfavourable choices together give up to \nPbrightAllHi. These ranges are not bounds: in the limiting case of no dust in front of the system $P({\rm H1})$ is \nPbrightZero. Without the colour test it is \nPbrightNoCol, and with the transit fit of free limb darkening \nLDFreePbright. Without the parallax correction, the adopted calculation gives \nPbrightRaw, several unfavourable choices up to \nPbrightAllRawHi, and no dust \nPbrightZeroRaw. B is therefore the faint root with a probability of about \nPfaint\ for the adopted choices; a single spectrum at high resolution would resolve the lines of a second bright star and replace this estimate with an observation. A helium white dwarf of the mass of B would belong on an orbit of about \nWDperAtM\,d \citep{tauris1999}, so it is unlikely, but GALEX \citep{martin2005} excludes only white dwarfs hotter than about \nWDTlo--\nWDThi\,K, and I assign it no probability.
+
+\subsection{Eclipses on another star} \label{sec:alt}
+
+The pixel tests cannot exclude a pair of eclipsing stars bound to the F star and unresolved from it, whose deep eclipses, diluted by the F star, would imitate a shallow transit; I call the dips eclipses where the question is which star is covered. From the light curve alone, with TRICERATOPS \citep{giacalone2021} and a population of bound pairs weighted by the depth, duration and shape of the transit, the absence of a secondary eclipse and the transit times, the probability of such a pair is \nPriSEBcorr. If the pair is B itself (H2), Equation~(\ref{eq:alpha}) is satisfied by a primary of \nHtwoPrim\,$\msun$ with a companion of \nHtwoSec\,$\msun$, which would make the system \nHtwoExcess\,mag brighter than observed; the eclipsed star sits on the other side of the centre of mass, so the transit delays change sign ($s=\nLTpredHtwo$), and the three-body integrations give a likelihood ratio of \nHtwoLRtime. If the pair orbits further out (H3), it would be only \nFvHthreeDGmed\,mag fainter than the F star, and the searches for a fourth star (Section~\ref{sec:further}) would have found \nHthreeFoundCorr\ of such pairs. Both dilute the 11.62-day velocity variation (Table~\ref{tab:alt}). The eclipses are on the F star with a probability of \nPonFcorrX, or above \nFvPonFmass\ with the prior of H2 built from the photocentre orbit. A solution of H2 that conserves the total light (an eclipsed star of \nHtwoLCm\,$\msun$ beside an F star of \nHtwoLCother\,$\msun$) has a probability of \nHtwoLCPfix, or \nHtwoLCPK\ from $K$ alone. Systems of the H2 kind exist \citep{duan2026}, and the colour test, which counts against any second bright star, is not included in these numbers.
+
+\headroom{7.5}
+\section{Geometry and dynamics} \label{sec:geometry}
+
+\subsection{Mutual inclination} \label{sec:imut}
+
+The transit gives $i_{\rm in}=\nIncMed^\circ$ (or $\nIncAlt^\circ$) and the astrometry $i_{\rm out}=\nIout\pm\nIoutErr^\circ$. The angle between the orbital planes,
+\begin{equation}
+\cos i_{\rm mut}=\cos i_{\rm in}\cos i_{\rm out}+\sin i_{\rm in}\sin i_{\rm out}\cos\Delta\Omega , \label{eq:imut}
+\end{equation}
+depends on the difference $\Delta\Omega$ of the position angles of the nodes, which the transit cannot give. Whatever its value, $i_{\rm mut}\geq|i_{\rm in}-i_{\rm out}|=\nImutMin\pm\nImutMinErr^\circ$ ($\nImutMinAlt^\circ$ for the mirror value): coplanar orbits would need $i_{\rm out}\approx\nIncMedInt^\circ$, \nCoplanarSigma\ standard deviations from the measured value. This bound rests on the astrometric inclination alone, an element that \citet{czavalinga2023} found less reliable than the period in the orbital solutions of \gaia\ DR3; my fit and the catalogue agree, but they use the same positions.
+
+\subsection{Precession and stability} \label{sec:prec}
+
+A tilted outer companion makes the inner orbit precess about the total angular momentum $J$. To quadrupole order and for a circular inner orbit, its node regresses with the period \citep[][their Equation~6]{soderhjelm1975,duan2026}
+\begin{equation}
+P_{\rm node}=\frac{4}{3}\,\frac{M_{\rm in}+M_{\rm B}}{M_{\rm B}}\,\frac{P_{\rm out}^2}{P}\,\frac{\left(1-e_{\rm out}^2\right)^{3/2}}{\cos i_{\rm mut}}\,\frac{L_{\rm out}}{J} , \label{eq:pnode}
+\end{equation}
+where $L_{\rm out}$ is the angular momentum of the outer orbit; here $L_{\rm out}/J=\nLoutJ$, and the formula gives about \nPrecPer\,yr for the smallest tilt. Integrations of the three bodies with REBOUND \citep{rein2012,rein2015} for \nNcycle\ configurations drawn from the measured elements and the duration data below give \nNodLo--\nNodHi\,yr (the envelope of the 68\% intervals of three sets of integrations). The impact parameter $b=(a/R_\star)\cos i_{\rm in}$ then changes, and transits occur only during \nFracEclLo--\nFracEclHi\ of each cycle; the present season ends between about \nSeasEndAllLo\ and \nSeasEndAllHi, and in none of the integrations before \nSeasEndEarliest. The system is dynamically stable by the criterion of \citet{mardling2001}, with a margin of a factor of \nStabMargin\ ($a_{\rm out}/a_{\rm in}=\nAratio$, $P_{\rm out}/P=\nPratio$), and the duration data (Section~\ref{sec:tdv}) limit the tilt to at most \nImutUpLo--$\nImutUpHi^\circ$ if the orbits revolve in the same sense, or \nImutRetLo--$\nImutRetHi^\circ$ if they do not, both outside the range of $39^\circ$--$141^\circ$ in which the outer star would drive large oscillations of the inner eccentricity \citep{naoz2016}; in the integrations that fit the duration data the inner eccentricity stays below \nEinMax.
+
+\subsection{A hint of a changing transit} \label{sec:tdv}
+
+At $b=\nBmed$ the duration of the transit,
+\begin{equation}
+T_{14}=\frac{P}{\pi}\arcsin\left[\frac{\sqrt{(1+k)^2-b^2}}{(a/R_\star)\sin i_{\rm in}}\right] \label{eq:t14}
+\end{equation}
+\citep{seager2003}, changes by \nDTdbHund\,min when $b$ changes by 0.01. Fitted one at a time, the durations rise from a mean of \nTearly\,h in 2018--2021 to \nTlate\,h in 2026. A joint fit of all transits with a common radius ratio and $a/R_\star$ and an impact parameter that changes linearly in time, $b(t)=b_0+\dot b\,(t-t_0)$, applied to photometry extracted in the same way from the raw pixels of all eight sectors, gives $\dot b=\nBdotHarm\pm\nBdotHarmErr$\,yr$^{-1}$ when the modulation of the red dwarf is fitted together with the transit and $\nBdotPre\pm\nBdotPreErr$\,yr$^{-1}$ when it is subtracted beforehand: \nBdotHarmZ\ and \nBdotPreZ\ standard deviations from zero, calibrated with trains of artificial transits of constant duration injected into the same pixels. The transit would lengthen by $\nSlopeJointHarm\pm\nSlopeJointHarmErr$ and $\nSlopeJointPre\pm\nSlopeJointPreErr$\,min\,yr$^{-1}$. I regard this as a hint and not as a detection: its significance is modest, it depends on how the light of the red dwarf is removed, and the same choice moves the duration itself by \nRefDTLo--\nRefDTHi\,min. An eccentric inner orbit is unlikely to imitate it (at most \nEccMimicMax\ of the eccentric orbits allowed by Section~\ref{sec:nature} lengthen the transit by more than 1.5\,min\,yr$^{-1}$ in three-body integrations). The two cases differ in 2030, when the transit should last \nTthirtyDr\,h (\nTthirtyDrLo--\nTthirtyDrHi) if the drift is real and \nTthirtyNd\,h (\nTthirtyNdLo--\nTthirtyNdHi) if it is not; these integrations start from the joint fit with a constant geometry, \nFvTconstHarm\,h, not from Table~\ref{tab:transit}. The one-sided 95\% upper limit on the lengthening gives the bounds on the mutual inclination in Section~\ref{sec:prec}.
+
+\subsection{Further bodies} \label{sec:further}
+
+A distant fourth star would accelerate the centre of mass of the triple; a constant acceleration does not improve the astrometric fit ($\Delta\chi^2=\nAccChi$ for two parameters), which excludes companions above \nAccMten\,$\msun$ at 10\,au and \nAccMthirty\,$\msun$ at 30\,au. The \gaia\ image is not elongated, which excludes companions less than \nWidDGthirty\,mag fainter than the F star at 30\,au, and no second source appears in the raw images of \nImgN\ CCD crossings above five standard deviations between \nImgSepLo\ and \nImgSepHi\,au (stars heavier than \nImgMninety\,$\msun$ at about 90\,au and \nImgMfarLo--\nImgMfarHi\,$\msun$ beyond 250\,au). Between about 20 and 200\,au a star lighter than $0.3\,\msun$ would have escaped all three searches. Combining their completeness, \nFourthComplImf--\nFourthCompl\ depending on the assumed masses, with the frequency of higher-order multiples \citep{tokovinin2014}, a fourth star is present and missed with a probability of \nFourthLo--\nFourthHi, a range set by the assumptions.
+
+No planet is detected. In three-body integrations with massless test planets, over \nStabYr\,yr (\nPinYr\,yr inside the orbit of Ab), planets survive from all of \nFvPhN\ starting positions within \nFvInAall\,au of the F star (periods up to about \nFvInPup\,d), at \nFvAAlo--\nFvAAhi\,au around the inner pair (\nFvAPlo--\nFvAPhi\,d), within \nFvBAhi\,au of B, and from \nFvCAlo\,au to \nFvCAmax\,au (the outermost orbit tested) around all three stars, close to the empirical limits of \citet{holman1999}; the integrations cover a small fraction of the age of the system and contain no tides. To measure what the searches of Appendix~\ref{sec:novelty} would have found, I injected artificial transits into the raw aperture sums and repeated the processing and the search for each. The periodic search of Sectors~107--110 (a recovery being a peak within 1\% of the injected period with a signal detection efficiency of at least 7) recovers all \nMapUaN\ injected planets larger than $8\,\rearth$ at 1--3.5\,d, also with transit times perturbed by Ab, and the scan for single transits in all eight sectors (an event above $5\sigma$ at one of the transits) flags \nFvSingTwelvePct\ of injected planets of 12--$16\,\rearth$ at \nSingPlo--\nSingPhi\,d. A planet of B could not be seen, and the circumtriple orbits have periods longer than the \nTessSpanYr\,yr of the \tess\ data.
+
+\headroom{7.5}
+\section{Discussion} \label{sec:discussion}
+
+\subsection{The system} \label{sec:kind}
+
+\target\ is a compact hierarchical triple: an F dwarf with a $0.1\,\msun$ M dwarf on an 11.62-day orbit and, most probably, a larger M dwarf \nAoutInt\,au away. The inner pair is of the kind studied by the EBLM project, in which an F or G dwarf is eclipsed by an M dwarf that contributes almost no light \citep{vonboetticher2019,davis2026}; such pairs are common impostors among transiting giant-planet candidates. Many eclipsing binaries have third bodies \citep{borkovits2016,czavalinga2023}, but \target\ could not appear in such samples: its eclipses were unknown and DR3 held no orbit for it. If the orbits revolve in the same sense, their tilt of \nImutMin--$\nImutUpHi^\circ$ is typical of triples with outer separations below about 50\,au \citep{tokovinin2017}. In compact triples with such tilts eclipses change on human time scales \citep{borkovits2022}, and \citet{duan2026} describe a 12-day binary whose eclipses stopped between 2021 and 2023. If the lengthening of the transits is confirmed, \target\ belongs to this group at an earlier and slower stage.
+
+\subsection{Weighing transiting companions with \gaia\ epoch velocities} \label{sec:why}
+
+From the light curve alone, Ab was a giant planet with a probability of \nPriGPcorr, a figure set by occurrence rates rather than by the data. The \nNrvGood\ RVS epochs exclude a planet without a new observation, because a semi-amplitude of several \kms\ is measurable at $G=\nGmag$ while a planet's is not; to exclude a brown dwarf as well, the radius and the age prior were needed (Section~\ref{sec:nature}). Two features of this case should carry over to other candidates with several dozen epochs. The test is most sensitive at the period and phase that the transits fix: the velocities alone do not single out the period (Section~\ref{sec:ksig}), but with the phase fixed the signal ranks above all controls. And at a signal-to-noise ratio of a few per spectral sample, a template that contains the noise of the spectrum being measured biases the amplitude towards zero (Section~\ref{sec:kexp}); a leave-one-out template avoids this. Catalogue orbits of \gaia\ have served this purpose before \citep{tarrants2023,schmidt2023}, and for \target\ the DR4 catalogue holds one as well (Section~\ref{sec:dr4data}). The epoch velocities extend the test to candidates for which the pipeline found no orbit, because the transits supply the period and phase that a blind search has to find; how many candidates this settles remains to be measured on a larger sample.
+
+\subsection{Limitations} \label{sec:limits}
+
+Only the two detection tests (Sections~\ref{sec:orbit} and \ref{sec:ksig}) and the dimming expected at the two \gaia\ visits of 2017 were fixed before the release; the rest of the analysis, including the reading of the velocity test as a rank, the classification of Ab and the tests of the alternatives, was designed with the data in hand, and its probabilities deserve less trust than their formal values suggest. Both detections rest on ranks among control stars, because both noise models failed the check that was fixed with them, and \nNctlRV\ controls cannot give a false-alarm probability below \nRVCfapSigned. The class probabilities of Ab and the probabilities of H2 and H3 scale with priors from occurrence rates. The velocities come from spectra with a signal-to-noise ratio of \nSpecSNR, so the mass of Ab is uncertain by \nMbPipeRelErr, and its eccentricity is unknown. The radius of Ab carries a systematic \nKtotPct\ from the modulation of the red dwarf and from the dilution correction, based on a Gaussian model of two stars; a model with the PRF of the mission and all catalogued neighbours raises it by \nPrfKpct. The age of the F star is poorly constrained, which matters for the brown-dwarf alternative. That B is faint is an inference from a prior, a colour test against stars near the Sun and an extinction estimated from neighbouring stars, and I have not tested whether B is itself double. The mutual inclination, and with it the precession and the end of the transits, rests on the astrometric inclination alone, and the change of the duration is a hint.
+
+\subsection{Follow-up} \label{sec:tests}
+
+Ten spectra at a resolving power of several tens of thousands, spread over two orbits, would measure $K$ to a few per cent, constrain the eccentricity, show a second set of lines if B is bright, and give the lithium content as a check on the age; a few more over two years would show the \nKoutPred\,\kms\ motion on the outer orbit. At $G=\nGmag$ this is within reach of 2--4-m telescopes. With $K$ and the radius at a few per cent, Ab would test the radii of stars near $0.1\,\msun$; at present it lies about one standard deviation above the eclipsing M dwarfs of similar mass \citep{davis2026}. Ground-based photometry can exclude the red dwarf, $\nMdSep''$ away, from the aperture, which removes the largest systematic error of the \tess\ durations; two durations measured alike, one now and one in 2030, would test the drift, which predicts \nFvDTgroundLo--\nFvDTgroundHi\,min between them. The transit lasts about four hours and the star is southern; Table~\ref{tab:pred} lists the next transits and those observable in full from Sutherland (SAAO). \gaia\ DR5, covering about ten years, will add velocities and constrain an acceleration of the centre of mass.
+
+\begingroup\setlength{\tabcolsep}{2.5pt}
+\begin{deluxetable}{cccccc}
+\tabletypesize{\footnotesize}
+\tablecaption{Coming transits of \target, from \nToday\label{tab:pred}}
+\tablehead{\colhead{Epoch} & \colhead{Mid-transit (UTC)} & \colhead{BJD$_{\rm TDB}$} & \colhead{$\sigma$} & \colhead{LTT} & \colhead{SAAO} \\[-9pt] & & & \colhead{(min)} & \colhead{(min)} & }
+\startdata
+\input{final/tab_pred.tex}
+\enddata
+\tablecomments{Upper block: the next six transits. Lower block: later transits observable in full from Sutherland, with the star more than $30^\circ$ above the horizon and the Sun more than $12^\circ$ below it. Epoch counts orbits from the epoch of Table~\ref{tab:transit}, and $\sigma$ is the uncertainty of that linear ephemeris. LTT is the light-travel-time shift predicted for the faint B relative to the linear ephemeris; it is not included in the listed times. UTC times are at the Earth.}
+\end{deluxetable}
+\endgroup
+
+\section{Conclusions} \label{sec:summary}
+
+% the list is set ragged right: in the narrow, indented lines of a column the long values (which may not break) would otherwise stretch the word spaces
+\begin{enumerate}\raggedright
+\item \target, an F dwarf at $\nDist\pm\nDistErr$\,pc, shows an 11.62-day transit of depth \nDepthPct\% in eight \tess\ sectors from 2018 to 2026, and \gaia\ observed one transit in 2017. The transiting body has $\nRbJ\pm\nRbJErr\,\rjup$, with a further systematic uncertainty of \nKtotPct.
+\item The epoch velocities of \gaia\ DR4 vary with the period and phase of the transits, with a semi-amplitude of $\nKfixPipe\pm\nKfixPipeErr$\,\kms\ and a false-alarm probability of at most \nRVCfap\ against \nNctlRV\ control stars. Two re-extractions from the same spectra agree, and the spectroscopic orbit of the catalogue, found in the same velocities without the transits, lies \nGsbDP\ standard deviations from the \tess\ period. The transiting companion has $\nMbPipe\pm\nMbPipeErr\,\msun$ and is a star with a probability of at least \nFvStarLogSys\ under every age prior tried.
+\item The epoch astrometry contains a \nPoutInt-day orbit, stronger than in any of \nNctlAst\ control stars; the catalogue pipeline finds it in the same positions. The third body has $\nMB\pm\nMBerr\,\msun$ at \nAout\,au if it is faint, which the prior, the transit times and above all the colour of the system favour, with a probability of about \nPfaint.
+\item The two orbital planes are inclined to each other by at least $\nImutMin\pm\nImutMinErr^\circ$. Three-body integrations predict a precession period of \nNodLo--\nNodHi\,yr and transits during \nFracEclLo--\nFracEclHi\ of each cycle. A lengthening of the transit is hinted at (\nBdotPreZ--\nBdotHarmZ\ standard deviations) and can be tested from the ground by 2030.
+\item No planet and no fourth star are detected.
+\end{enumerate}
+
+\section*{Acknowledgments}
+\begin{acknowledgments}
+This paper includes data collected by the \tess\ mission, which are publicly available from the Mikulski Archive for Space Telescopes (MAST). Funding for the \tess\ mission is provided by NASA's Science Mission Directorate. I acknowledge the use of public \tess\ data from pipelines at the \tess\ Science Office and at the \tess\ Science Processing Operations Center. This work has made use of data from the European Space Agency (ESA) mission \gaia\ (\url{https://www.cosmos.esa.int/gaia}), processed by the \gaia\ Data Processing and Analysis Consortium (DPAC; see \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the \gaia\ Multilateral Agreement. \gaia\ DR4 data were obtained from the ESA \gaia\ Archive and its partner data centres. This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program \citep{christiansen2025}. This research has made use of the Exoplanet Follow-up Observation Program (ExoFOP; DOI: \href{https://doi.org/10.26134/ExoFOP5}{10.26134/ExoFOP5}) website, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: \href{https://doi.org/10.26093/cds/vizier}{10.26093/cds/vizier}; \citealt{ochsenbein2000}), and of the SIMBAD database, CDS, Strasbourg Astronomical Observatory, France \citep{wenger2000}.
+
+{\dimen0=\parindent \raggedright \parindent=\dimen0 The \tess\ light curves, target pixel files, full-frame images and Quick-Look Pipeline light curves used here are available at MAST (\href{https://doi.org/10.17909/t9-nmc8-f686}{doi:10.17909/t9-nmc8-f686}, \href{https://doi.org/10.17909/t9-yk4w-zc73}{doi:10.17909/t9-yk4w-zc73}, \href{https://doi.org/10.17909/0cp4-2j79}{doi:10.17909/0cp4-2j79}, \href{https://doi.org/10.17909/t9-r086-e880}{doi:10.17909/t9-r086-e880}).\par}
+
+\textit{Use of AI.} The analysis code, the figures and the text of this paper were produced with AI research assistants (a combination of Anthropic Claude models and open-weight frontier models, used in the Hermes Agent framework and in Claude Code) working under my direction. AI models that had taken no part in the analysis checked the code and the manuscript. I take responsibility for the content. Every reference with a DOI was checked against Crossref.
+
+{\dimen0=\parindent \raggedright \parindent=\dimen0 \textit{Data and code.} The analysis code, the result files, the \nNrv\ epoch velocities with my re-extractions, the lists of control stars and the dated record of the detection criteria are available on Zenodo (\href{https://doi.org/10.5281/zenodo.24982208}{doi:10.5281/zenodo.24982208}) and GitHub (\url{https://github.com/arda-tugsat/tic317801367}).\par}
+\end{acknowledgments}
+
+\facilities{TESS, Gaia, GALEX, Exoplanet Archive, ExoFOP}
+
+\software{{\raggedright Python \nVPython, astropy \nVAstropy\ \citep{astropy2022}, astroquery \nVAstroquery, batman \nVBatman\ \citep{kreidberg2015}, dynesty \nVDynesty\ \citep{speagle2020}, emcee \nVEmcee\ \citep{foremanmackey2013}, Lightkurve \nVLightkurve\ \citep{lightkurve2018}, matplotlib \nVMatplotlib, numpy \nVNumpy, pandas \nVPandas, PyTorch \nVTorch, pyvo \nVPyvo, REBOUND \nVRebound\ \citep{rein2012,rein2015,rein2015ias}, scipy \nVScipy, tess-point \nVTessPoint, TRICERATOPS \nVTriceratops\ \citep{giacalone2021}, wotan \nVWotan\ \citep{hippke2019wotan}\endgraf}}
+
+% the appendix title needs room for itself and the first heading; with less, it starts the next column
+\headroom{9}
+\appendix
+\restartappendixnumbering
+
+\section{Transit times} \label{sec:ttimes}
+
+Table~\ref{tab:ttimes} lists the mid-transit times of the 18 transits observed by \tess, measured as described in Section~\ref{sec:ttv}.
+
+\begingroup\setlength{\tabcolsep}{2.5pt}
+\begin{deluxetable}{ccccccc}[h!]
+\tabletypesize{\footnotesize}
+\tablecaption{Mid-transit times of \target\label{tab:ttimes}}
+\tablehead{\colhead{Epoch} & \colhead{Sector} & \colhead{Data} & \colhead{Date} & \colhead{$T_c$ (BJD$_{\rm TDB}$)} & \colhead{$\sigma$} & \colhead{O$-$C} \\[-9pt] & & & & & \colhead{(min)} & \colhead{(min)}}
+\startdata
+\input{final/tab_ttimes.tex}
+\enddata
+\tablecomments{Epoch is the number of orbits since the epoch of Table~\ref{tab:transit}, and O$-$C is relative to that ephemeris. Uncertainties are formal; the scatter implies that they are underestimated by a factor of \ninflation.}
+\end{deluxetable}
+\endgroup
+
+\section{Earlier reports and other signals} \label{sec:novelty}
+
+On 2026 November 29 and 30 neither star had an entry in the ExoFOP lists of TOIs (8\,175 rows) and community candidates (5\,139 rows), and the F star had none among the SPOC threshold-crossing events of Sectors~1--108. The red dwarf has one, at 14.2011\,d, made of two events, one on its rotational modulation and one immediately before a flare, neither at an 11.62-day transit. The F star is not in the \tess\ eclipsing-binary catalogue of \citet{prsa2022}, the T16 catalogue \citep{roth2026}, the \gaia\ DR3 tables of eclipsing binaries and variables, VSX, ASAS-SN, ATLAS or the Zwicky Transient Facility, or among the vetted eclipsing binaries of \citet{kostov2025}, although it is in their unvetted list of stars with eclipse-like features, without a period or depth. Two automated searches of the full-frame images list it with a score of zero: \citet{ijspeert2024}, with a period of 12.708\,d and a reference time of BTJD 2208.163, 3\,min from the measured middle of the transit of Sector~33 at epoch 63, and \citet{green2023}, with 0.451\,d, close to the rotation period of the red dwarf. On 2026 December 8 the ExoFOP pages of both stars still listed no TOI, community candidate or uploaded file. No companion was listed in the Washington Double Star Catalog \citep{mason2001}, by \citet{elbadry2021} or among the non-single stars of \gaia\ DR3, and RAVE, APOGEE, GALAH and LAMOST have not observed the star. On \nFvQueryDate\ SIMBAD had no entry for either star, and \target\ was in neither the DR4 table of planetary-transit candidates \citep{binnenfeld2026} nor its table of exoplanet candidates. What this paper adds to the DR4 rows of Section~\ref{sec:dr4data} is the identification of the spectroscopic orbit with a transit, the radius and mass of the transiting star, the test of the outer orbit against control stars, and the geometry of the triple.
+
+A search of Sectors~107--110 for further periodic transits (up to 33\,d) finds its strongest peak at \nFvBlsP\,d (SDE \nFvSdeSearch), which is also the strongest peak in most of the searches of injected planets that missed their planet; I attribute it to noise. A scan of all sectors for single events of 2--10\,h finds \nSingNreal\ events above $5\sigma$, each instrumental, on the red dwarf or absent from the unflagged data, except one 10-h dip in Sector~6 that a local baseline reduces to below $2\sigma$ and that QLP and TGLC do not show. \gaia\ DR4 lists a rotation period of \nRotP\,d for the F star, which loses its significance when a signal locked to the scan angle is removed. Doppler beaming by the orbit of the F star would be \nBeamExp\,ppm, far below the noise of the \tess\ data.
+
+% the heading of the reference list is not left alone at the foot of a page
+\headroom{9}
+
+\input{final/bib.tex}
+
+\end{document}

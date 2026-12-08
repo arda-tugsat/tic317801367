@@ -1,0 +1,20 @@
+a_in 0.1112 au, a_out 1.9681 au, e_out 0.055; 133 test particles; T_END 20000 yr
+  t =     2000 yr: alive A 26, B 13, C 38  [312s, dt 7.94e-04]
+  t =     4000 yr: alive A 25, B 13, C 38  [610s, dt 7.92e-04]
+  t =     6000 yr: alive A 25, B 13, C 38  [907s, dt 7.91e-04]
+  t =     8000 yr: alive A 25, B 13, C 38  [1218s, dt 7.85e-04]
+  t =    10000 yr: alive A 24, B 13, C 38  [1554s, dt 7.79e-04]
+  t =    12000 yr: alive A 24, B 13, C 38  [1974s, dt 7.76e-04]
+  t =    14000 yr: alive A 24, B 13, C 38  [2310s, dt 7.85e-04]
+  t =    16000 yr: alive A 24, B 13, C 38  [2602s, dt 7.92e-04]
+  t =    18000 yr: alive A 24, B 13, C 38  [2894s, dt 7.93e-04]
+  t =    20000 yr: alive A 24, B 13, C 38  [3185s, dt 7.91e-04]
+Holman-Wiegert 1999: {"P_inner_pair_au": 0.2103515671985583, "S_inner_pair_au": 0.7317952799246136, "S_tertiary_au": 0.2745757005481299, "P_triple_au": 4.682248222801163}
+zone A (around the inner pair): 24/57 survive 20000 yr; widest unbroken stable range (0.21999999999999997, 0.6199999999999998); survivors [0.22, 0.24, 0.26, 0.28, 0.3, 0.32, 0.34, 0.36, 0.38, 0.4, 0.42, 0.44, 0.46, 0.48, 0.5, 0.52, 0.54, 0.56, 0.58, 0.6, 0.62, 0.66, 0.68, 0.7]; max e of survivors 0.142
+zone B (around the outer M dwarf): 13/28 survive 20000 yr; widest unbroken stable range (0.06, 0.30000000000000004); survivors [0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2, 0.22, 0.24, 0.26, 0.28, 0.3]; max e of survivors 0.209
+zone C (around all three): 38/48 survive 20000 yr; widest unbroken stable range (5.200000000000003, 12.000000000000009); survivors [4.4, 4.6, 4.8, 5.2, 5.4, 5.6, 5.8, 6.0, 6.2, 6.4, 6.6, 6.8, 7.0, 7.2, 7.4, 7.6, 7.8, 8.0, 8.2, 8.4, 8.6, 8.8, 9.0, 9.2, 9.4, 9.6, 9.8, 10.0, 10.2, 10.4, 10.6, 10.8, 11.0, 11.2, 11.4, 11.6, 11.8, 12.0]; max e of survivors 0.112
+written
+
+real	53m6.251s
+user	0m0.000s
+sys	0m0.000s

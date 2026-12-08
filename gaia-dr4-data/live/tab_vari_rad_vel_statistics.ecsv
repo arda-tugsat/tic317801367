@@ -1,0 +1,118 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: num_selected_rv
+#   datatype: int16
+#   description: Total number of radial velocity transits selected for variability analysis
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: mean_obs_time_rv
+#   unit: d
+#   datatype: float64
+#   description: Mean observation time for radial velocity transits
+#   meta: !!omap
+#   - {ucd: time.epoch;stat.mean}
+#   - {utype: 'stc:AstroCoords.Time.TimeInstant'}
+# - name: time_duration_rv
+#   unit: d
+#   datatype: float32
+#   description: Time duration of the time series for radial velocity transits
+#   meta: !!omap
+#   - {ucd: time.duration}
+# - name: min_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Minimum radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.min}
+# - name: max_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Maximum radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.max}
+# - name: mean_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Mean radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.mean}
+# - name: median_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Median radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.median}
+# - name: range_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Difference between the highest and lowest radial velocity transits
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;arith.diff}
+# - name: trimmed_range_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Trimmed difference between the highest and lowest radial velocity transits
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;arith.diff}
+# - name: std_dev_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Square root of the unweighted radial velocity variance
+#   meta: !!omap
+#   - {ucd: stat.stdev;spect.dopplerVeloc.opt}
+# - name: skewness_rv
+#   datatype: float32
+#   description: Standardized unweighted radial velocity skewness
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.param}
+# - name: kurtosis_rv
+#   datatype: float32
+#   description: Standardized unweighted radial velocity kurtosis
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.param}
+# - name: mad_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Median Absolute Deviation (MAD) for radial velocity transits
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.param}
+# - name: abbe_rv
+#   datatype: float32
+#   description: Abbe value for radial velocity transits
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.param}
+# - name: iqr_rv
+#   unit: km / s
+#   datatype: float32
+#   description: Interquartile range for radial velocity transits
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;stat.param}
+# - name: stetson_rv
+#   datatype: float32
+#   description: Stetson radial velocity variability index
+#   meta: !!omap
+#   - {ucd: src.var.index}
+# - name: std_dev_over_rms_err_rv
+#   datatype: float32
+#   description: Signal-to-Noise radial velocity estimate
+#   meta: !!omap
+#   - {ucd: stat.snr}
+# - name: outlier_median_rv
+#   datatype: float32
+#   description: Greatest absolute deviation from the radial velocity median normalized by the error
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# schema: astropy-2.0
+solution_id source_id num_selected_rv mean_obs_time_rv time_duration_rv min_rv max_rv mean_rv median_rv range_rv trimmed_range_rv std_dev_rv skewness_rv kurtosis_rv mad_rv abbe_rv iqr_rv stetson_rv std_dev_over_rms_err_rv outlier_median_rv
+375733909536726933 2991678303464551808 68 2816.497701096885 1944.8772 25.09334 93.39986 53.41485 51.893738 68.30652 35.792744 11.725825 0.5588214 1.7934815 9.335687 0.81302816 12.713879 0.2790364 1.4233606 4.305948

@@ -1,0 +1,284 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: classifier_name
+#   datatype: string
+#   description: Classifier name used to produce this result
+#   meta: !!omap
+#   - {ucd: meta.title}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: classifier_best_class_name
+#   datatype: string
+#   description: Name of the best class from this classifier
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: classifier_best_class_prob
+#   datatype: float32
+#   description: Probability of the best class from this classifier
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: used_in_training
+#   datatype: bool
+#   description: Whether this source was used as a training instance for this classifier
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: prob_acep
+#   datatype: float32
+#   description: Classifier probability of source being an anomalous Cepheid
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_acv
+#   datatype: float32
+#   description: Classifier probability of source being an Alpha2 Canum Venaticorum-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_acyg
+#   datatype: float32
+#   description: Classifier probability of source being an Alpha Cygni-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_agn
+#   datatype: float32
+#   description: Classifier probability of source being an Active Galactic Nucleus (including Quasars and Blazars).
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_arrd
+#   datatype: float32
+#   description: Classifier probability of source being an anomalous double-mode RR Lyrae star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_bcep
+#   datatype: float32
+#   description: Classifier probability of source being a Beta Cephei-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_be_gcas
+#   datatype: float32
+#   description: Classifier probability of source being a B-type emission line or Gamma Cassiopeiae-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_blap
+#   datatype: float32
+#   description: Classifier probability of source being a blue large-amplitude pulsator
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_blazar
+#   datatype: float32
+#   description: Classifier probability of source being a blazar
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_cep
+#   datatype: float32
+#   description: Classifier probability of source being a Cepheid
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_cp
+#   datatype: float32
+#   description: Classifier probability of source being a chemically peculiar variable star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_cv
+#   datatype: float32
+#   description: Classifier probability of source being a cataclysmic variable
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_dcep
+#   datatype: float32
+#   description: Classifier probability of source being a Delta Cephei-type star (classical Cepheid)
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_dsct_sxphe
+#   datatype: float32
+#   description: Classifier probability of source being a Delta Scuti or SX Phoenicis-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_ea_eb
+#   datatype: float32
+#   description: Classifier probability of source being a Beta Persei (Algol) or Beta Lyrae-type eclipsing binary
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_ecl
+#   datatype: float32
+#   description: Classifier probability of source being an eclipsing binary of type Beta Persei (Algol), Beta Lyrae, or W Ursae Majori
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_ell
+#   datatype: float32
+#   description: Classifier probability of source being a rotating ellipsoidal star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_ep
+#   datatype: float32
+#   description: Classifier probability of source being a star with a transiting planet
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_ew
+#   datatype: float32
+#   description: Classifier probability of source being a W Ursae Majoris-type eclipsing binary
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_galaxy
+#   datatype: float32
+#   description: Classifier probability of source being a galaxy
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_gdor
+#   datatype: float32
+#   description: Classifier probability of source being a Gamma Doradus-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_hb
+#   datatype: float32
+#   description: Classifier probability of source being a heartbeat star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_l
+#   datatype: float32
+#   description: Classifier probability of source being a slow, irregular or insufficiently studied variable star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_lpv
+#   datatype: float32
+#   description: Classifier probability of source being a Long-Period Variable star of type semiregular, omicron Ceti (Mira), Small Amplitude
+#     Red Giant, or long secondary period
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_m
+#   datatype: float32
+#   description: Classifier probability of source being an Omicron Ceti-type star (Mira).
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_microlensing
+#   datatype: float32
+#   description: Classifier probability of source being a star with a microlensing event
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_n
+#   datatype: float32
+#   description: Classifier probability of source being a nova
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_other
+#   datatype: float32
+#   description: Classifier probability of source being some other type, possibly unknown; see documentation for classifier
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rcb
+#   datatype: float32
+#   description: Classifier probability of source being an R Coronae Borealis-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rr
+#   datatype: float32
+#   description: Classifier probability of source being an RR Lyrae star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rrab
+#   datatype: float32
+#   description: Classifier probability of source being an RR Lyrae star in fundamental-mode pulsation.
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rrc
+#   datatype: float32
+#   description: Classifier probability of source being an RR Lyrae star in first overtone pulsation.
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rrd
+#   datatype: float32
+#   description: Classifier probability of source being an RR Lyrae star in double-mode pulsation.
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rs
+#   datatype: float32
+#   description: Classifier probability of source being an RS Canum Venaticorum-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_rv
+#   datatype: float32
+#   description: Classifier probability of source being an RV Tauri-type variable star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_s
+#   datatype: float32
+#   description: Classifier probability of source being a short timescale variable
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_sdb
+#   datatype: float32
+#   description: Classifier probability of source being a subdwarf B-type variable star, such as V361 Hydrae or V1093 Herculis type
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_sdor
+#   datatype: float32
+#   description: Classifier probability of source being an S Doradus-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_sn
+#   datatype: float32
+#   description: Classifier probability of source being a supernova
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_solarlike
+#   datatype: float32
+#   description: Classifier probability of source being a star with solar-like variability due to flares, spots, or rotational modulation
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_spb
+#   datatype: float32
+#   description: Classifier probability of source being a slowly pulsating B-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_sxari
+#   datatype: float32
+#   description: Classifier probability of source being an SX Arietis-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_syst
+#   datatype: float32
+#   description: Classifier probability of source being a symbiotic variable star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_t2cep
+#   datatype: float32
+#   description: Classifier probability of source being a Type II Cepheid
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_wd
+#   datatype: float32
+#   description: Classifier probability of source being a White Dwarf of type ZZ Ceti (DAV, ZZA), V777 Herculis (DBV, ZZB), GW Virginis
+#     (DOV, ZZO), or non-pulsating
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_wr
+#   datatype: float32
+#   description: Classifier probability of source being a Wolf-Rayet star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_yso
+#   datatype: float32
+#   description: Classifier probability of source being a Young Stellar Object
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: prob_zzlep
+#   datatype: float32
+#   description: Classifier probability of source being a ZZ Leporis-type star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# schema: astropy-2.0
+solution_id source_id classifier_name classifier_best_class_name classifier_best_class_prob used_in_training prob_acep prob_acv prob_acyg prob_agn prob_arrd prob_bcep prob_be_gcas prob_blap prob_blazar prob_cep prob_cp prob_cv prob_dcep prob_dsct_sxphe prob_ea_eb prob_ecl prob_ell prob_ep prob_ew prob_galaxy prob_gdor prob_hb prob_l prob_lpv prob_m prob_microlensing prob_n prob_other prob_rcb prob_rr prob_rrab prob_rrc prob_rrd prob_rs prob_rv prob_s prob_sdb prob_sdor prob_sn prob_solarlike prob_spb prob_sxari prob_syst prob_t2cep prob_wd prob_wr prob_yso prob_zzlep
+375733909536726933 2991678303464551808 """Ovr""" """""" "" False 1.3113022e-06 1.3589859e-05 4.529953e-06 1.4305115e-06 3.0994415e-06 7.033348e-06 1.4424324e-05 1.7881393e-06 2.861023e-06 1.0728836e-06 4.6372414e-05 9.536743e-07 9.536743e-07 0.00012755394 3.6120415e-05 2.6583672e-05 2.861023e-06 0.011532724 1.04904175e-05 1.5497208e-06 9.655952e-06 8.702278e-06 3.33786e-06 1.4305115e-06 4.529953e-06 4.7683716e-07 1.3113022e-06 0.9198998 7.1525574e-07 4.053116e-06 3.622871e-06 1.1860112e-06 2.7664864e-06 4.0015162e-05 2.5362342e-06 1.987021e-05 5.9522945e-06 1.1024067e-06 5.5170193e-07 0.0001552105 4.881808e-06 8.5010157e-07 1.9803263e-06 9.170688e-07 1.0728836e-06 2.0521577e-06 3.7431717e-05 1.9858164e-06

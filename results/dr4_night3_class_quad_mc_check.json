@@ -1,0 +1,56 @@
+{
+ "_prior_corr|mass_lin__age_log": {
+  "seeds": 6,
+  "n": 324,
+  "ks_p": 0.1730857612916853,
+  "n_above_6": 0,
+  "expected_above_6": 0.5981488058284605,
+  "max_abs_diff_points": 0.0060798114545609905,
+  "max_rel": 0.17158158694723916
+ },
+ "_prior_corr|mass_log__age_log": {
+  "seeds": 4,
+  "n": 324,
+  "ks_p": 0.4667870729008953,
+  "n_above_6": 3,
+  "expected_above_6": 3.0043596251002307,
+  "max_abs_diff_points": 0.005543858474832408,
+  "max_rel": 0.2799214362825438
+ },
+ "_radius_sys_prior_corr|mass_lin__age_log": {
+  "seeds": 6,
+  "n": 324,
+  "ks_p": 0.2488587910019573,
+  "n_above_6": 0,
+  "expected_above_6": 0.5981488058284605,
+  "max_abs_diff_points": 0.004093599969040573,
+  "max_rel": 0.010607018913156241
+ },
+ "_radius_sys_prior_corr|mass_log__age_log": {
+  "seeds": 4,
+  "n": 324,
+  "ks_p": 0.11117026750485537,
+  "n_above_6": 3,
+  "expected_above_6": 3.0043596251002307,
+  "max_abs_diff_points": 0.0053761649758274355,
+  "max_rel": 0.01113870539946278
+ },
+ "_radius_shift_prior_corr|mass_lin__age_log": {
+  "seeds": 6,
+  "n": 324,
+  "ks_p": 0.2999664116182901,
+  "n_above_6": 2,
+  "expected_above_6": 0.5981488058284605,
+  "max_abs_diff_points": 0.005899256923934046,
+  "max_rel": 0.39496402746024667
+ },
+ "_radius_shift_prior_corr|mass_log__age_log": {
+  "seeds": 4,
+  "n": 324,
+  "ks_p": 0.9020396721766173,
+  "n_above_6": 1,
+  "expected_above_6": 3.0043596251002307,
+  "max_abs_diff_points": 0.00651542181714735,
+  "max_rel": 0.497753789987362
+ }
+}

@@ -1,0 +1,133 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier (unique within a particular Data Release)
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: bp_n_relevant_bases
+#   datatype: int16
+#   description: Number of bases that are relevant for the representation of this mean BP spectrum
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_relative_shrinking
+#   datatype: float32
+#   description: Measure of the relative shrinking of the coefficient vector when truncation is applied for the mean BP spectrum
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: bp_n_measurements
+#   datatype: int16
+#   description: Number of measurements used for the BP spectrum generation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_n_rejected_measurements
+#   datatype: int16
+#   description: Number of rejected measurements in the BP spectrum generation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_standard_deviation
+#   unit: electron / (pix s)
+#   datatype: float32
+#   description: Standard deviation for the BP spectrum representation
+#   meta: !!omap
+#   - {ucd: stat.stdev}
+# - name: bp_chi_squared
+#   datatype: float32
+#   description: Chi squared for the BP spectrum representation
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: bp_n_transits
+#   datatype: int16
+#   description: Number of transits contributing to the mean in BP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_n_contaminated_transits
+#   datatype: int16
+#   description: Number of contaminated transits in BP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_n_blended_transits
+#   datatype: int16
+#   description: Number of blended transits in BP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_n_deblended_transits
+#   datatype: int16
+#   description: Number of deblended transits in BP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: bp_n_reconstructed_transits
+#   datatype: int16
+#   description: Number of reconstructed transits in BP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_n_relevant_bases
+#   datatype: int16
+#   description: Number of bases that are relevant for the representation of this mean RP spectrum
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_relative_shrinking
+#   datatype: float32
+#   description: Measure of the relative shrinking of the coefficient vector when truncation is applied for the mean RP spectrum
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: rp_n_measurements
+#   datatype: int16
+#   description: Number of measurements used for the RP spectrum generation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_n_rejected_measurements
+#   datatype: int16
+#   description: Number of rejected measurements in the RP spectrum generation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_standard_deviation
+#   unit: electron / (pix s)
+#   datatype: float32
+#   description: Standard deviation for the RP spectrum representation
+#   meta: !!omap
+#   - {ucd: stat.stdev}
+# - name: rp_chi_squared
+#   datatype: float32
+#   description: Chi squared for the RP spectrum representation
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: rp_n_transits
+#   datatype: int16
+#   description: Number of transits contributing to the mean in RP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_n_contaminated_transits
+#   datatype: int16
+#   description: Number of contaminated transits in RP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_n_blended_transits
+#   datatype: int16
+#   description: Number of blended transits in RP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_n_deblended_transits
+#   datatype: int16
+#   description: Number of deblended transits in RP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rp_n_reconstructed_transits
+#   datatype: int16
+#   description: Number of reconstructed transits in RP
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: spec_proc_flag
+#   datatype: int16
+#   description: Source-level processing information
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# schema: astropy-2.0
+source_id solution_id bp_n_relevant_bases bp_relative_shrinking bp_n_measurements bp_n_rejected_measurements bp_standard_deviation bp_chi_squared bp_n_transits bp_n_contaminated_transits bp_n_blended_transits bp_n_deblended_transits bp_n_reconstructed_transits rp_n_relevant_bases rp_relative_shrinking rp_n_measurements rp_n_rejected_measurements rp_standard_deviation rp_chi_squared rp_n_transits rp_n_contaminated_transits rp_n_blended_transits rp_n_deblended_transits rp_n_reconstructed_transits spec_proc_flag
+2991678303464551808 4545785689505005568 37 0.99999994 6836 0 1.0762442 7854.4443 114 0 0 0 0 48 0.99999994 6585 0 1.0959027 7837.743 110 0 0 0 0 2

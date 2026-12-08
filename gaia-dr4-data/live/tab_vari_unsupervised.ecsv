@@ -1,0 +1,56 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: model_name
+#   datatype: string
+#   description: Name of the model used to compute the latent space coordinates
+#   meta: !!omap
+#   - {ucd: meta.id;meta.modelled}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: latent_coordinates
+#   datatype: string
+#   description: Latent space mean coordinates
+#   meta: !!omap
+#   - {ucd: stat.param}
+#   subtype: float32[null]
+# - name: latent_coordinates_error
+#   datatype: string
+#   description: Latent space coordinates standard deviations
+#   meta: !!omap
+#   - {ucd: stat.param}
+#   subtype: float32[null]
+# - name: visualization_coordinate1
+#   datatype: float32
+#   description: Visualization space mean coordinate 1
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: visualization_coordinate1_error
+#   datatype: float32
+#   description: Visualization space coordinate 1 standard deviation
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: visualization_coordinate2
+#   datatype: float32
+#   description: Visualization space mean coordinate 2
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: visualization_coordinate2_error
+#   datatype: float32
+#   description: Visualization space coordinate 2 standard deviation
+#   meta: !!omap
+#   - {ucd: stat.param}
+# schema: astropy-2.0
+solution_id source_id model_name latent_coordinates latent_coordinates_error visualization_coordinate1 visualization_coordinate1_error visualization_coordinate2 visualization_coordinate2_error
+375733909536726933 2991678303464551808 """VADE_BRIGHT""" [-0.6567445397377014,0.0041419705376029015,-2.0663459300994873,-0.2657337486743927,-0.6374689936637878,0.0038882640656083822,0.04131300374865532,0.5684682726860046,0.5469756126403809,2.8152880668640137,-0.2505565285682678,-0.0868183821439743,-0.4932901859283447,1.0714164972305298,-0.0019134830217808485,1.7743479013442993,-0.8408986330032349,-0.013687513768672943] [0.16155512630939484,0.08208543062210083,0.13987648487091064,0.2144787609577179,0.06880665570497513,0.08069117367267609,0.17523187398910522,0.17135502398014069,0.1680254489183426,0.10054154694080353,0.18820612132549286,0.14897564053535461,0.1417328268289566,0.18131490051746368,0.07911993563175201,0.13910701870918274,0.16489411890506744,0.05967116728425026] 8.88717 0.26678523 15.145858 0.15175423

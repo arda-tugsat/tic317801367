@@ -1,0 +1,12 @@
+controls: 69 tiles of radius 1.25 deg cover the 6.0-deg cone
+  tile 1/69: 43 rows
+  tile 11/69: 23 rows
+  tile 21/69: 7 rows
+  tile 31/69: 61 rows
+  tile 41/69: 51 rows
+  tile 51/69: 71 rows
+  tile 61/69: 59 rows
+controls: union 1716, inside the 6.0-deg cone 1067, kept the 600 with the smallest random_index
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 2: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_ASTROMETRY [DATAMODEL_GAIA] attempt 3: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')

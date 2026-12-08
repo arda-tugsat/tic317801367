@@ -1,0 +1,63 @@
+{
+ "n_gost_fov_transits": 140,
+ "duty_cycle": 0.013405587817189903,
+ "expected_in_transit": 1.8767822944065864,
+ "depth_mmag_flat": 12.59,
+ "events": [
+  {
+   "utc_at_gaia": "2017-01-30T14:25:07.503",
+   "bjd_tdb": 2457784.10486,
+   "epoch": -60,
+   "dt_hours": 138.29,
+   "sigma_pred_min": 3.5,
+   "status": "phase 0.5 (secondary)",
+   "ccd_row": 7,
+   "fov": "FoVP",
+   "rvs_row": true
+  },
+  {
+   "utc_at_gaia": "2017-11-11T10:42:07.293",
+   "bjd_tdb": 2458068.95011,
+   "epoch": -35,
+   "dt_hours": -0.12,
+   "sigma_pred_min": 3.4,
+   "status": "in transit (flat bottom)",
+   "ccd_row": 4,
+   "fov": "FoVP",
+   "rvs_row": true
+  },
+  {
+   "utc_at_gaia": "2017-11-11T12:28:41.492",
+   "bjd_tdb": 2458069.02412,
+   "epoch": -35,
+   "dt_hours": 1.65,
+   "sigma_pred_min": 3.4,
+   "status": "in transit (ingress/egress)",
+   "ccd_row": 4,
+   "fov": "FoVF",
+   "rvs_row": true
+  },
+  {
+   "utc_at_gaia": "2018-01-25T22:47:09.689",
+   "bjd_tdb": 2458144.45375,
+   "epoch": -29,
+   "dt_hours": 138.03,
+   "sigma_pred_min": 3.4,
+   "status": "phase 0.5 (secondary)",
+   "ccd_row": 4,
+   "fov": "FoVP",
+   "rvs_row": true
+  },
+  {
+   "utc_at_gaia": "2018-01-26T00:33:43.882",
+   "bjd_tdb": 2458144.52775,
+   "epoch": -28,
+   "dt_hours": -139.18,
+   "sigma_pred_min": 3.4,
+   "status": "phase 0.5 (secondary)",
+   "ccd_row": 3,
+   "fov": "FoVF",
+   "rvs_row": false
+  }
+ ]
+}

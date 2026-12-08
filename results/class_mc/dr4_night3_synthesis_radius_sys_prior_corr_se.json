@@ -1,0 +1,2349 @@
+{
+ "K_inputs": {
+  "joint": [
+   0.0,
+   0.0
+  ],
+  "prereg": [
+   0.0,
+   0.0
+  ],
+  "prereg_target_jitter": [
+   7.944109290391273e-16,
+   0.0
+  ],
+  "robust_t": [
+   0.0,
+   0.0
+  ],
+  "spectra_CaT_template": [
+   0.0,
+   0.0
+  ],
+  "spectra_leave_one_out": [
+   0.0,
+   0.0
+  ],
+  "outer_fixed/gaia_pipeline": [
+   0.0,
+   0.0
+  ],
+  "outer_fixed/spectra_CaT": [
+   0.0,
+   0.0
+  ],
+  "outer_fixed/spectra_leave_one_out": [
+   0.0,
+   9.930136612989092e-17
+  ]
+ },
+ "R_b_inputs": {
+  "corr (741 pc)": {
+   "median": 0.0,
+   "sigma": 0.0
+  },
+  "raw (779 pc)": {
+   "median": 1.2412670766236365e-17,
+   "sigma": 0.0
+  }
+ },
+ "ages": {
+  "1.0": 0.0,
+  "2.0": 0.0,
+  "3.0": 0.0,
+  "5.0": 0.0,
+  "8.0": 3.103167691559091e-18
+ },
+ "prior": {
+  "planet": 0.0,
+  "brown dwarf": 0.0,
+  "star": 0.0
+ },
+ "prior_radius_divided_out": {
+  "planet": 0.0,
+  "brown dwarf": 1.2412670766236365e-17,
+  "star": 0.0
+ },
+ "radius_likelihood_in_v32": {
+  "planet": 0.0,
+  "brown dwarf": 0.0,
+  "star": 0.0
+ },
+ "classes": {
+  "K=joint | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 2.7324682142074084e-11,
+    "brown dwarf": 1.0537476721085358e-05,
+    "star": 1.0537473210805463e-05
+   },
+   "K_and_radius": {
+    "planet": 2.982450621619026e-11,
+    "brown dwarf": 2.2357412339985359e-07,
+    "star": 2.235729228455268e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.1165858050131796e-11,
+    "brown dwarf": 2.2090832677906264e-05,
+    "star": 2.209082593979005e-05
+   }
+  },
+  "K=joint | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 5.572038187268108e-07,
+    "brown dwarf": 5.6351734261813385e-06,
+    "star": 5.804146589321642e-06
+   },
+   "K_and_radius": {
+    "planet": 8.16247055835205e-07,
+    "brown dwarf": 1.8706089794595756e-07,
+    "star": 9.271486244037433e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 8.189540766573962e-07,
+    "brown dwarf": 1.1540132549623553e-05,
+    "star": 1.1758669140989906e-05
+   }
+  },
+  "K=joint | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 3.086762516993008e-11,
+    "brown dwarf": 6.513961181472303e-06,
+    "star": 6.5139776220617895e-06
+   },
+   "K_and_radius": {
+    "planet": 2.0930639047224e-11,
+    "brown dwarf": 4.951002671359045e-08,
+    "star": 4.951979345983211e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.5779932706754976e-11,
+    "brown dwarf": 1.3656347671131423e-05,
+    "star": 1.3656371396307278e-05
+   }
+  },
+  "K=joint | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 4.6528045109038894e-07,
+    "brown dwarf": 8.007132719569841e-06,
+    "star": 7.745771812896815e-06
+   },
+   "K_and_radius": {
+    "planet": 6.034123850068483e-07,
+    "brown dwarf": 7.031257642194378e-08,
+    "star": 5.980065551371461e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 7.055522495742498e-07,
+    "brown dwarf": 1.6406626524687872e-05,
+    "star": 1.5986637632640894e-05
+   }
+  },
+  "K=prereg | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 8.822068357210496e-14,
+    "brown dwarf": 1.1309925084143359e-06,
+    "star": 1.1309925391672545e-06
+   },
+   "K_and_radius": {
+    "planet": 7.981381953831119e-14,
+    "brown dwarf": 1.7891071930661014e-08,
+    "star": 1.7891080725088724e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.3322277886433175e-13,
+    "brown dwarf": 2.4138320945149404e-06,
+    "star": 2.413832140495731e-06
+   }
+  },
+  "K=prereg | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 2.771636511217442e-07,
+    "brown dwarf": 1.7717215575603393e-06,
+    "star": 1.916394773873706e-06
+   },
+   "K_and_radius": {
+    "planet": 5.149978309521225e-07,
+    "brown dwarf": 5.883525252105021e-08,
+    "star": 5.458919373032281e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.14057533144455e-07,
+    "brown dwarf": 3.725520863091026e-06,
+    "star": 3.932410168339031e-06
+   }
+  },
+  "K=prereg | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 1.8253841203380922e-13,
+    "brown dwarf": 8.64743446152225e-07,
+    "star": 8.647434899633988e-07
+   },
+   "K_and_radius": {
+    "planet": 1.3909980860282341e-13,
+    "brown dwarf": 8.509625583670306e-09,
+    "star": 8.509644621982304e-09
+   },
+   "K_only_radius_free_prior": {
+    "planet": 2.7592376976292144e-13,
+    "brown dwarf": 1.8455917498218496e-06,
+    "star": 1.8455918156895755e-06
+   }
+  },
+  "K=prereg | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 3.7073048525521447e-07,
+    "brown dwarf": 1.6659843259014874e-06,
+    "star": 1.6750658304999076e-06
+   },
+   "K_and_radius": {
+    "planet": 4.5957728921296717e-07,
+    "brown dwarf": 2.486254820850204e-08,
+    "star": 4.781836263346449e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 5.563046831847127e-07,
+    "brown dwarf": 3.5043901093679103e-06,
+    "star": 3.496587637010087e-06
+   }
+  },
+  "K=prereg_target_jitter | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 3.0513582024818904e-13,
+    "brown dwarf": 7.53409800979237e-07,
+    "star": 7.534097823820726e-07
+   },
+   "K_and_radius": {
+    "planet": 3.101425039828752e-13,
+    "brown dwarf": 1.3605966920164975e-08,
+    "star": 1.3605999855948574e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.613919482834774e-13,
+    "brown dwarf": 1.6077504637427338e-06,
+    "star": 1.607750435161329e-06
+   }
+  },
+  "K=prereg_target_jitter | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 2.69438193217031e-07,
+    "brown dwarf": 2.0107991761345116e-06,
+    "star": 2.1844885944091935e-06
+   },
+   "K_and_radius": {
+    "planet": 4.874821778413205e-07,
+    "brown dwarf": 7.284718304176667e-08,
+    "star": 5.388717523498827e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.0153207906202086e-07,
+    "brown dwarf": 4.226306408151891e-06,
+    "star": 4.478259800023337e-06
+   }
+  },
+  "K=prereg_target_jitter | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 1.5255277511854795e-13,
+    "brown dwarf": 7.13172918793898e-07,
+    "star": 7.131728979372188e-07
+   },
+   "K_and_radius": {
+    "planet": 1.1311077996274516e-13,
+    "brown dwarf": 6.411633233795785e-09,
+    "star": 6.411622553776422e-09
+   },
+   "K_only_radius_free_prior": {
+    "planet": 2.3071993202750107e-13,
+    "brown dwarf": 1.5218858719398069e-06,
+    "star": 1.5218858399380413e-06
+   }
+  },
+  "K=prereg_target_jitter | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 2.706402759473363e-07,
+    "brown dwarf": 3.3309781257373444e-06,
+    "star": 3.524008482079289e-06
+   },
+   "K_and_radius": {
+    "planet": 2.541774209859783e-07,
+    "brown dwarf": 2.4371340589056387e-08,
+    "star": 2.7441862877457096e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.0112538876059736e-07,
+    "brown dwarf": 7.00171547593814e-06,
+    "star": 7.282071866698764e-06
+   }
+  },
+  "K=robust_t | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 9.152024666641145e-09,
+    "brown dwarf": 1.0622428957035095e-05,
+    "star": 1.0617350076588844e-05
+   },
+   "K_and_radius": {
+    "planet": 9.116689192937977e-09,
+    "brown dwarf": 3.5498302299571526e-07,
+    "star": 3.550892039014251e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.4142801533624777e-08,
+    "brown dwarf": 2.1549502978912846e-05,
+    "star": 2.1540896860945302e-05
+   }
+  },
+  "K=robust_t | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 1.102394673088641e-06,
+    "brown dwarf": 5.552324139112999e-06,
+    "star": 5.016567422900701e-06
+   },
+   "K_and_radius": {
+    "planet": 1.293580315124577e-06,
+    "brown dwarf": 3.462431698634442e-07,
+    "star": 1.4668940809259207e-06
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.6265078457594883e-06,
+    "brown dwarf": 1.0967739390764823e-05,
+    "star": 1.0098309672393226e-05
+   }
+  },
+  "K=robust_t | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 1.3971788332154198e-08,
+    "brown dwarf": 1.0897114335632329e-05,
+    "star": 1.0891549871711899e-05
+   },
+   "K_and_radius": {
+    "planet": 1.6124752922995584e-08,
+    "brown dwarf": 1.2085670847079537e-07,
+    "star": 1.2235827720199125e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 2.1079723272105088e-08,
+    "brown dwarf": 2.21066609045364e-05,
+    "star": 2.209730867754943e-05
+   }
+  },
+  "K=robust_t | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 9.701848438712196e-07,
+    "brown dwarf": 1.5551714571348494e-05,
+    "star": 1.6123111482735954e-05
+   },
+   "K_and_radius": {
+    "planet": 8.603205068930355e-07,
+    "brown dwarf": 1.298692176231919e-07,
+    "star": 9.585449251385295e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.320433567955494e-06,
+    "brown dwarf": 3.0638908973714935e-05,
+    "star": 3.1300355552789246e-05
+   }
+  },
+  "K=spectra_CaT_template | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 5.206361596104474e-11,
+    "brown dwarf": 2.7875935260222e-06,
+    "star": 2.7875656805929064e-06
+   },
+   "K_and_radius": {
+    "planet": 4.2100509118386896e-11,
+    "brown dwarf": 8.075024847990138e-08,
+    "star": 8.075489933058427e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 7.868502984753604e-11,
+    "brown dwarf": 5.8973941711752475e-06,
+    "star": 5.897351683193075e-06
+   }
+  },
+  "K=spectra_CaT_template | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 5.523030067623801e-07,
+    "brown dwarf": 4.599684172168272e-06,
+    "star": 4.923525989254974e-06
+   },
+   "K_and_radius": {
+    "planet": 9.387630917677113e-07,
+    "brown dwarf": 1.2420718479898387e-07,
+    "star": 1.0439546091460872e-06
+   },
+   "K_only_radius_free_prior": {
+    "planet": 8.11596911337899e-07,
+    "brown dwarf": 9.51493094326312e-06,
+    "star": 9.969839444589617e-06
+   }
+  },
+  "K=spectra_CaT_template | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 3.4342727657809545e-11,
+    "brown dwarf": 2.0066374285195563e-06,
+    "star": 2.006632141206882e-06
+   },
+   "K_and_radius": {
+    "planet": 2.6009568221601003e-11,
+    "brown dwarf": 2.248182048531213e-08,
+    "star": 2.2463870959902285e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 5.176637910855551e-11,
+    "brown dwarf": 4.245170159806134e-06,
+    "star": 4.245161791041113e-06
+   }
+  },
+  "K=spectra_CaT_template | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 4.239224799383718e-07,
+    "brown dwarf": 4.674229864625789e-06,
+    "star": 4.8727666835722086e-06
+   },
+   "K_and_radius": {
+    "planet": 5.989820169920588e-07,
+    "brown dwarf": 3.176263348370967e-08,
+    "star": 6.125972727017318e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 6.226971206543679e-07,
+    "brown dwarf": 9.670732730716297e-06,
+    "star": 9.941805457658123e-06
+   }
+  },
+  "K=spectra_leave_one_out | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 1.25147552211441e-09,
+    "brown dwarf": 2.8656012168321234e-06,
+    "star": 2.865040129541753e-06
+   },
+   "K_and_radius": {
+    "planet": 1.5005074016954097e-09,
+    "brown dwarf": 1.2103909091470861e-07,
+    "star": 1.208888723521916e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.876752895431296e-09,
+    "brown dwarf": 5.989806244412016e-06,
+    "star": 5.988957614836119e-06
+   }
+  },
+  "K=spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 2.9412093151640606e-07,
+    "brown dwarf": 7.034277027902985e-06,
+    "star": 7.167798051353933e-06
+   },
+   "K_and_radius": {
+    "planet": 6.071075235279348e-07,
+    "brown dwarf": 2.655097017478658e-07,
+    "star": 8.383752921767969e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.1799446186765463e-07,
+    "brown dwarf": 1.4329750465483916e-05,
+    "star": 1.4485803471541118e-05
+   }
+  },
+  "K=spectra_leave_one_out | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 6.687524145485948e-10,
+    "brown dwarf": 5.760695007184344e-06,
+    "star": 5.760583549297765e-06
+   },
+   "K_and_radius": {
+    "planet": 6.07449214491877e-10,
+    "brown dwarf": 3.578061856659586e-08,
+    "star": 3.598817102156914e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.0039041783757618e-09,
+    "brown dwarf": 1.2041720739318078e-05,
+    "star": 1.204153600175981e-05
+   }
+  },
+  "K=spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 6.007226360330892e-07,
+    "brown dwarf": 8.520309818742962e-06,
+    "star": 8.596147071647885e-06
+   },
+   "K_and_radius": {
+    "planet": 1.274415269124855e-06,
+    "brown dwarf": 4.340390976106077e-08,
+    "star": 1.2916340268404551e-06
+   },
+   "K_only_radius_free_prior": {
+    "planet": 8.822264227215357e-07,
+    "brown dwarf": 1.7359443457262317e-05,
+    "star": 1.7415380630128228e-05
+   }
+  },
+  "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 2.960846198596241e-11,
+    "brown dwarf": 7.0550323598372704e-06,
+    "star": 7.055031170833631e-06
+   },
+   "K_and_radius": {
+    "planet": 4.891204284676749e-11,
+    "brown dwarf": 1.713326168090142e-07,
+    "star": 1.7136120004337794e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.426434698509568e-11,
+    "brown dwarf": 1.4682782826612569e-05,
+    "star": 1.4682780023889785e-05
+   }
+  },
+  "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 8.572051134223819e-07,
+    "brown dwarf": 1.136368948242768e-05,
+    "star": 1.1620039248992572e-05
+   },
+   "K_and_radius": {
+    "planet": 1.1256162297633315e-06,
+    "brown dwarf": 3.3131512806437296e-07,
+    "star": 1.201313341722542e-06
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.2522729271000285e-06,
+    "brown dwarf": 2.3093330125259852e-05,
+    "star": 2.341604761134587e-05
+   }
+  },
+  "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 2.8591348293807e-11,
+    "brown dwarf": 1.4243122667764458e-05,
+    "star": 1.4243130652699643e-05
+   },
+   "K_and_radius": {
+    "planet": 5.288550066272623e-11,
+    "brown dwarf": 1.3197939736338058e-07,
+    "star": 1.320020752725816e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.2161940894272794e-11,
+    "brown dwarf": 2.964299036347025e-05,
+    "star": 2.9643000215094734e-05
+   }
+  },
+  "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 4.42638245967949e-07,
+    "brown dwarf": 8.314330566022423e-06,
+    "star": 8.708139530041223e-06
+   },
+   "K_and_radius": {
+    "planet": 4.921145506651194e-07,
+    "brown dwarf": 1.0509321214590272e-07,
+    "star": 5.875946404431318e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 6.249103124564769e-07,
+    "brown dwarf": 1.6891087672583835e-05,
+    "star": 1.743927494997243e-05
+   }
+  },
+  "K=outer_fixed/spectra_CaT | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 3.1148799279855456e-11,
+    "brown dwarf": 6.791845964321482e-06,
+    "star": 6.791839576352535e-06
+   },
+   "K_and_radius": {
+    "planet": 3.1679478289787124e-11,
+    "brown dwarf": 1.5970265410268715e-07,
+    "star": 1.5970108691055637e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 4.702406667570351e-11,
+    "brown dwarf": 1.4333684798080278e-05,
+    "star": 1.4333674317734203e-05
+   }
+  },
+  "K=outer_fixed/spectra_CaT | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 1.8315881535010757e-07,
+    "brown dwarf": 5.020987101835904e-06,
+    "star": 4.948615403851392e-06
+   },
+   "K_and_radius": {
+    "planet": 6.843155646783422e-07,
+    "brown dwarf": 1.3856716101405662e-07,
+    "star": 7.344066113186085e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 2.7979000308553964e-07,
+    "brown dwarf": 1.0364263245094029e-05,
+    "star": 1.0237556165956136e-05
+   }
+  },
+  "K=outer_fixed/spectra_CaT | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 4.856750361773476e-11,
+    "brown dwarf": 4.332567972713169e-06,
+    "star": 4.332579795500683e-06
+   },
+   "K_and_radius": {
+    "planet": 4.02933265495499e-11,
+    "brown dwarf": 4.4734157584490065e-08,
+    "star": 4.4752818945353e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 7.289442938486868e-11,
+    "brown dwarf": 9.143644282239054e-06,
+    "star": 9.143661500081505e-06
+   }
+  },
+  "K=outer_fixed/spectra_CaT | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 4.5096338552858986e-07,
+    "brown dwarf": 6.4640035321573075e-06,
+    "star": 6.72771112773911e-06
+   },
+   "K_and_radius": {
+    "planet": 5.087922934316929e-07,
+    "brown dwarf": 7.227911610951418e-08,
+    "star": 5.604999221330632e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 6.567430555322707e-07,
+    "brown dwarf": 1.333781454698839e-05,
+    "star": 1.3701704722146281e-05
+   }
+  },
+  "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | gauss": {
+   "K_only": {
+    "planet": 1.0474918121972997e-09,
+    "brown dwarf": 1.0699806707716387e-05,
+    "star": 1.070021645774136e-05
+   },
+   "K_and_radius": {
+    "planet": 7.292372890546569e-10,
+    "brown dwarf": 2.0141442981700132e-07,
+    "star": 2.015803443498944e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.547308424060555e-09,
+    "brown dwarf": 2.2259155825568108e-05,
+    "star": 2.225972409292764e-05
+   }
+  },
+  "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+   "K_only": {
+    "planet": 5.42116212653706e-07,
+    "brown dwarf": 2.9384731952762032e-06,
+    "star": 3.2601780296808162e-06
+   },
+   "K_and_radius": {
+    "planet": 8.337313926649891e-07,
+    "brown dwarf": 1.21752687133886e-07,
+    "star": 8.308244850626456e-07
+   },
+   "K_only_radius_free_prior": {
+    "planet": 7.878634629475528e-07,
+    "brown dwarf": 5.949291244379818e-06,
+    "star": 6.392053320613062e-06
+   }
+  },
+  "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | gauss": {
+   "K_only": {
+    "planet": 8.894249133691093e-10,
+    "brown dwarf": 7.347641020339794e-06,
+    "star": 7.3481689655318225e-06
+   },
+   "K_and_radius": {
+    "planet": 6.258216776571615e-10,
+    "brown dwarf": 4.157641150987144e-08,
+    "star": 4.1734315090770757e-08
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.31037270553703e-09,
+    "brown dwarf": 1.5286102910477282e-05,
+    "star": 1.528686129362579e-05
+   }
+  },
+  "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+   "K_only": {
+    "planet": 7.580224140115234e-07,
+    "brown dwarf": 7.576912366352102e-06,
+    "star": 8.00306966281318e-06
+   },
+   "K_and_radius": {
+    "planet": 1.3320136186293804e-06,
+    "brown dwarf": 6.726771426976498e-08,
+    "star": 1.3807745393116233e-06
+   },
+   "K_only_radius_free_prior": {
+    "planet": 1.0917330662368083e-06,
+    "brown dwarf": 1.5348627152327405e-05,
+    "star": 1.592056344112848e-05
+   }
+  }
+ },
+ "mass": {
+  "K=joint | R=corr (741 pc) | gauss": [
+   2.2001790903805226e-06,
+   6.028270401768207e-06,
+   7.798078567517224e-06,
+   8.025694335681951e-06,
+   3.901150080342107e-06
+  ],
+  "K=joint | R=corr (741 pc) | student_t4": [
+   4.825863003333278e-06,
+   6.416448820579448e-06,
+   4.104860759548063e-06,
+   6.3042108661516045e-06,
+   7.309634553206445e-06
+  ],
+  "K=joint | R=raw (779 pc) | gauss": [
+   2.6199593609066275e-06,
+   6.7742132116121635e-06,
+   6.39087606967799e-06,
+   5.10132937338424e-06,
+   9.05919355109383e-06
+  ],
+  "K=joint | R=raw (779 pc) | student_t4": [
+   3.355509876934316e-06,
+   2.4349918271653723e-06,
+   8.084272706433694e-06,
+   5.175260681868049e-06,
+   5.682990767708675e-06
+  ],
+  "K=prereg | R=corr (741 pc) | gauss": [
+   5.989572623876433e-06,
+   4.234291011102394e-06,
+   5.939209292220477e-06,
+   1.0732995158017874e-05,
+   5.377754236325946e-06
+  ],
+  "K=prereg | R=corr (741 pc) | student_t4": [
+   4.620684897840914e-06,
+   5.387161772585264e-06,
+   8.763501964068255e-06,
+   7.4336144974280615e-06,
+   8.894872464855193e-06
+  ],
+  "K=prereg | R=raw (779 pc) | gauss": [
+   3.046384258055505e-06,
+   6.2341678400034785e-06,
+   5.1901233775608e-06,
+   5.739244386249164e-06,
+   7.372201461518628e-06
+  ],
+  "K=prereg | R=raw (779 pc) | student_t4": [
+   5.65525335341531e-06,
+   4.60246188398991e-06,
+   5.256180792944548e-06,
+   8.136834587451431e-06,
+   6.824569678828708e-06
+  ],
+  "K=prereg_target_jitter | R=corr (741 pc) | gauss": [
+   4.614684405405175e-06,
+   5.8158608056949114e-06,
+   5.947163047255303e-06,
+   7.320046990814135e-06,
+   7.242462997677603e-06
+  ],
+  "K=prereg_target_jitter | R=corr (741 pc) | student_t4": [
+   5.0309274328307e-06,
+   3.5221350905757395e-06,
+   5.3851909875155205e-06,
+   6.217805589570428e-06,
+   8.671794723987308e-06
+  ],
+  "K=prereg_target_jitter | R=raw (779 pc) | gauss": [
+   3.274530001684861e-06,
+   5.260914560670773e-06,
+   6.111660729757674e-06,
+   8.373373323565698e-06,
+   5.546799640079248e-06
+  ],
+  "K=prereg_target_jitter | R=raw (779 pc) | student_t4": [
+   1.5345285825234342e-06,
+   5.145204067449357e-06,
+   7.135718285012637e-06,
+   8.523543249204998e-06,
+   3.5043392226676227e-06
+  ],
+  "K=robust_t | R=corr (741 pc) | gauss": [
+   2.6960296420921613e-06,
+   4.9761894281193945e-06,
+   5.083281537937885e-06,
+   8.369181493299075e-06,
+   4.987902890332364e-06
+  ],
+  "K=robust_t | R=corr (741 pc) | student_t4": [
+   3.198838257252527e-06,
+   5.021952915274346e-06,
+   6.104595213424514e-06,
+   6.831373982679235e-06,
+   4.736449305476544e-06
+  ],
+  "K=robust_t | R=raw (779 pc) | gauss": [
+   3.764926466778254e-06,
+   5.541821456394161e-06,
+   4.825076034930303e-06,
+   4.84285233884545e-06,
+   5.1205346025419345e-06
+  ],
+  "K=robust_t | R=raw (779 pc) | student_t4": [
+   2.8111787876538765e-06,
+   3.2412625522232176e-06,
+   6.122741967262435e-06,
+   7.684017443318338e-06,
+   6.6699090404484074e-06
+  ],
+  "K=spectra_CaT_template | R=corr (741 pc) | gauss": [
+   4.644073691581342e-06,
+   5.7673289986721115e-06,
+   7.691115128121097e-06,
+   4.683057707931654e-06,
+   5.872733461083626e-06
+  ],
+  "K=spectra_CaT_template | R=corr (741 pc) | student_t4": [
+   6.508218161121101e-06,
+   2.3137073557720266e-06,
+   7.440462796139226e-06,
+   6.011323837354184e-06,
+   6.215477237958233e-06
+  ],
+  "K=spectra_CaT_template | R=raw (779 pc) | gauss": [
+   3.4002147024801904e-06,
+   4.4065627599473754e-06,
+   5.581794078277712e-06,
+   6.2616908482595745e-06,
+   4.8658605783216195e-06
+  ],
+  "K=spectra_CaT_template | R=raw (779 pc) | student_t4": [
+   7.59785405956384e-06,
+   8.279645823257131e-06,
+   9.97532008890023e-06,
+   6.502565068340081e-06,
+   6.885438682205343e-06
+  ],
+  "K=spectra_leave_one_out | R=corr (741 pc) | gauss": [
+   2.804945451065447e-06,
+   5.231775105646091e-06,
+   5.554581139019403e-06,
+   1.52160547317518e-05,
+   7.451306753695695e-06
+  ],
+  "K=spectra_leave_one_out | R=corr (741 pc) | student_t4": [
+   1.366156111738605e-06,
+   5.682385703042731e-06,
+   6.896185981333735e-06,
+   5.942684388224292e-06,
+   4.891191954367954e-06
+  ],
+  "K=spectra_leave_one_out | R=raw (779 pc) | gauss": [
+   2.4303298724927095e-06,
+   2.8062046193593603e-06,
+   9.530812227425278e-06,
+   4.911314829956481e-06,
+   5.532860734404329e-06
+  ],
+  "K=spectra_leave_one_out | R=raw (779 pc) | student_t4": [
+   7.1740300462849726e-06,
+   4.805568238738e-06,
+   9.94975945820002e-06,
+   7.311734087073513e-06,
+   5.804814851949114e-06
+  ],
+  "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | gauss": [
+   5.223883722593019e-06,
+   6.358507602407957e-06,
+   5.664255203674419e-06,
+   8.613606817808194e-06,
+   6.480439059437406e-06
+  ],
+  "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | student_t4": [
+   6.092361271251322e-06,
+   4.098945746849312e-06,
+   5.923880261454041e-06,
+   4.523440546395562e-06,
+   6.104623746884845e-06
+  ],
+  "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | gauss": [
+   4.064320737033877e-06,
+   6.785734069310055e-06,
+   9.606419292956501e-06,
+   9.7284840654746e-06,
+   2.6037241726720298e-06
+  ],
+  "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | student_t4": [
+   3.292549834238724e-06,
+   2.2771987646616464e-06,
+   4.888400698409285e-06,
+   4.947136006147881e-06,
+   1.0110723433766266e-05
+  ],
+  "K=outer_fixed/spectra_CaT | R=corr (741 pc) | gauss": [
+   3.2180973264115284e-06,
+   5.002531797744959e-06,
+   7.671067006624497e-06,
+   3.976475980376123e-06,
+   1.111108479043846e-05
+  ],
+  "K=outer_fixed/spectra_CaT | R=corr (741 pc) | student_t4": [
+   5.651697356342824e-06,
+   4.920998398472877e-06,
+   7.820178859971333e-06,
+   5.733658025297258e-06,
+   4.826102094936825e-06
+  ],
+  "K=outer_fixed/spectra_CaT | R=raw (779 pc) | gauss": [
+   5.642865111467285e-06,
+   4.072754308661896e-06,
+   5.940470668394558e-06,
+   9.36639501235576e-06,
+   6.479418822604301e-06
+  ],
+  "K=outer_fixed/spectra_CaT | R=raw (779 pc) | student_t4": [
+   3.928590196982837e-06,
+   6.162373078036226e-06,
+   6.952622090752439e-06,
+   7.557465345365802e-06,
+   7.679924020247757e-06
+  ],
+  "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | gauss": [
+   3.609987368334218e-06,
+   9.943520533989516e-06,
+   5.172201031334378e-06,
+   6.361821768826831e-06,
+   4.809202091227465e-06
+  ],
+  "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | student_t4": [
+   2.443784175347578e-06,
+   2.749705397037422e-06,
+   9.31395219750145e-06,
+   4.638788486732011e-06,
+   8.274496156039878e-06
+  ],
+  "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | gauss": [
+   5.0863595154723e-06,
+   9.380274228339359e-06,
+   4.356111936971519e-06,
+   3.4432299643009307e-06,
+   7.3765240111503445e-06
+  ],
+  "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | student_t4": [
+   1.9815261624763385e-06,
+   6.135890310910185e-06,
+   7.146000475233486e-06,
+   7.968413706815002e-06,
+   9.09602100987711e-06
+  ]
+ },
+ "summary_radius_free_prior_K_only": {
+  "P_brown_dwarf": [
+   1.7829614594766292e-06,
+   9.833752535517964e-06,
+   1.5873300236854386e-05
+  ],
+  "P_planet": [
+   1.5300368218558505e-13,
+   1.8648979681575353e-07,
+   9.421153535215861e-07
+  ]
+ },
+ "summary": {
+  "P_brown_dwarf_K_and_R": [
+   8.509625583670306e-09,
+   5.340160777026975e-08,
+   3.462431698634442e-07
+  ],
+  "P_planet_K_and_R": [
+   1.3909980860282341e-13,
+   2.2582931062172866e-07,
+   1.293580315124577e-06
+  ],
+  "P_brown_dwarf_K_only": [
+   8.353973268463032e-07,
+   4.725346083136456e-06,
+   8.046292039147543e-06
+  ],
+  "P_planet_K_only": [
+   1.0130929769040523e-13,
+   1.2473760229764187e-07,
+   7.019573948118065e-07
+  ],
+  "mass_median_range": [
+   5.923880261454041e-06,
+   5.256180792944548e-06
+  ]
+ },
+ "mass_from_radius_alone": {
+  "corr (741 pc)": [
+   0.0,
+   6.206335383118182e-18,
+   6.206335383118182e-18,
+   1.2412670766236365e-17,
+   0.0
+  ],
+  "raw (779 pc)": [
+   0.0,
+   6.206335383118182e-18,
+   6.206335383118182e-18,
+   0.0,
+   0.0
+  ]
+ },
+ "fourth_star_image_limits": [
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 6.355287432313019e-15,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 6.355287432313019e-15,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 2.482534153247273e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 2.482534153247273e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 1.2710574864626037e-14,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 1.2710574864626037e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 1.2710574864626037e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 1.2710574864626037e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 2.5421149729252075e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 2.482534153247273e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 2.482534153247273e-17
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "AF",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 5.084229945850415e-14,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 5.084229945850415e-14,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 2.482534153247273e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 5.084229945850415e-14,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 5.084229945850415e-14,
+   "delta_G": 3.9720546451956367e-16,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 5.084229945850415e-14,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 5.084229945850415e-14,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 1.016845989170083e-13,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 1.016845989170083e-13,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 1.016845989170083e-13,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 1.016845989170083e-13,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 1.016845989170083e-13,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 0.0
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 7.944109290391273e-16,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  },
+  {
+   "source": "SM",
+   "rho_mas": 0.0,
+   "sep_au": 0.0,
+   "delta_G": 0.0,
+   "mass_limit_Msun": 1.2412670766236365e-17
+  }
+ ],
+ "abs_G_of_F_star": 1.9860273225978183e-16,
+ "fourth_body_acceleration_limits": {
+  "r_au": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "m4_Msun": [
+   0.0,
+   3.103167691559091e-18,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "period_yr": [
+   0.0,
+   1.5888218580782547e-15,
+   0.0,
+   0.0,
+   0.0,
+   1.2710574864626037e-14,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "valid where the period is much longer than the 5.5-yr baseline (r > ~10 au); projection factor pi/4"
+ },
+ "age_sensitivity": {
+  "gaia_flame": {
+   "rows": {
+    "K=joint | R=corr (741 pc) | gauss": {
+     "planet": 5.486895336763277e-11,
+     "brown dwarf": 3.7968462849415063e-07,
+     "star": 3.7973217459340277e-07,
+     "P_age_lt_0p3_and_bd": 2.2711005613850346e-07,
+     "P_age_lt_0p3": 1.4368475423826128e-05
+    },
+    "K=joint | R=corr (741 pc) | student_t4": {
+     "planet": 1.7059720420190617e-06,
+     "brown dwarf": 4.3593604869725617e-07,
+     "star": 1.792854067877521e-06,
+     "P_age_lt_0p3_and_bd": 3.8673571221477155e-07,
+     "P_age_lt_0p3": 1.0353046409007375e-05
+    },
+    "K=joint | R=raw (779 pc) | gauss": {
+     "planet": 2.5186047974034257e-11,
+     "brown dwarf": 3.4997352406466215e-07,
+     "star": 3.499589194288314e-07,
+     "P_age_lt_0p3_and_bd": 2.8895860274904407e-07,
+     "P_age_lt_0p3": 1.4521315689728179e-05
+    },
+    "K=joint | R=raw (779 pc) | student_t4": {
+     "planet": 7.357509606206837e-07,
+     "brown dwarf": 3.0985839594602823e-07,
+     "star": 7.344678784464727e-07,
+     "P_age_lt_0p3_and_bd": 1.9734059300209588e-07,
+     "P_age_lt_0p3": 4.001324411650173e-06
+    },
+    "K=prereg | R=corr (741 pc) | gauss": {
+     "planet": 1.548517334924193e-13,
+     "brown dwarf": 4.0987872438773226e-08,
+     "star": 4.098796479408197e-08,
+     "P_age_lt_0p3_and_bd": 2.7740616235738633e-08,
+     "P_age_lt_0p3": 8.322733233287149e-06
+    },
+    "K=prereg | R=corr (741 pc) | student_t4": {
+     "planet": 3.594236939759102e-07,
+     "brown dwarf": 1.659764819997851e-07,
+     "star": 4.5143305879665295e-07,
+     "P_age_lt_0p3_and_bd": 1.2135112862958548e-07,
+     "P_age_lt_0p3": 6.075353088148645e-06
+    },
+    "K=prereg | R=raw (779 pc) | gauss": {
+     "planet": 9.838927939132692e-14,
+     "brown dwarf": 3.963109866876629e-08,
+     "star": 3.963107359600587e-08,
+     "P_age_lt_0p3_and_bd": 3.564098931080317e-08,
+     "P_age_lt_0p3": 9.513427728104729e-06
+    },
+    "K=prereg | R=raw (779 pc) | student_t4": {
+     "planet": 2.5456600115347346e-07,
+     "brown dwarf": 1.2531315506272373e-07,
+     "star": 3.669982657455897e-07,
+     "P_age_lt_0p3_and_bd": 8.471433723829686e-08,
+     "P_age_lt_0p3": 1.085160070748845e-05
+    },
+    "K=prereg_target_jitter | R=corr (741 pc) | gauss": {
+     "planet": 2.364546115409205e-13,
+     "brown dwarf": 3.899814621499092e-08,
+     "star": 3.899817970183819e-08,
+     "P_age_lt_0p3_and_bd": 1.2656171713860317e-08,
+     "P_age_lt_0p3": 8.931414907258024e-06
+    },
+    "K=prereg_target_jitter | R=corr (741 pc) | student_t4": {
+     "planet": 6.240507511405734e-07,
+     "brown dwarf": 2.2547955150624903e-07,
+     "star": 7.678663930345645e-07,
+     "P_age_lt_0p3_and_bd": 1.1247641014481623e-07,
+     "P_age_lt_0p3": 8.993989929503208e-06
+    },
+    "K=prereg_target_jitter | R=raw (779 pc) | gauss": {
+     "planet": 1.1739344970076228e-13,
+     "brown dwarf": 3.061720517591535e-08,
+     "star": 3.0617268895652144e-08,
+     "P_age_lt_0p3_and_bd": 3.355612714235774e-08,
+     "P_age_lt_0p3": 6.641206781233023e-06
+    },
+    "K=prereg_target_jitter | R=raw (779 pc) | student_t4": {
+     "planet": 2.2275328210490694e-07,
+     "brown dwarf": 1.4520975965431602e-07,
+     "star": 3.069114387836233e-07,
+     "P_age_lt_0p3_and_bd": 8.367310746369175e-08,
+     "P_age_lt_0p3": 1.0540797762296672e-05
+    },
+    "K=robust_t | R=corr (741 pc) | gauss": {
+     "planet": 3.072889195602789e-08,
+     "brown dwarf": 1.3334019406734294e-06,
+     "star": 1.3382883817665255e-06,
+     "P_age_lt_0p3_and_bd": 9.067279324720473e-07,
+     "P_age_lt_0p3": 1.1599144165035382e-05
+    },
+    "K=robust_t | R=corr (741 pc) | student_t4": {
+     "planet": 2.6534161506069175e-06,
+     "brown dwarf": 1.5627300196746239e-06,
+     "star": 4.018072640201535e-06,
+     "P_age_lt_0p3_and_bd": 7.199798797892042e-07,
+     "P_age_lt_0p3": 1.0388192897814197e-05
+    },
+    "K=robust_t | R=raw (779 pc) | gauss": {
+     "planet": 2.515029389923194e-08,
+     "brown dwarf": 5.533629964394032e-07,
+     "star": 5.696742416080095e-07,
+     "P_age_lt_0p3_and_bd": 2.983655305548935e-07,
+     "P_age_lt_0p3": 1.0915868844668715e-05
+    },
+    "K=robust_t | R=raw (779 pc) | student_t4": {
+     "planet": 4.112957903539885e-06,
+     "brown dwarf": 4.096483777423356e-07,
+     "star": 4.179862597140917e-06,
+     "P_age_lt_0p3_and_bd": 3.9991848562894537e-07,
+     "P_age_lt_0p3": 1.2528278095273165e-05
+    },
+    "K=spectra_CaT_template | R=corr (741 pc) | gauss": {
+     "planet": 9.196732407123977e-11,
+     "brown dwarf": 2.8910152686219245e-07,
+     "star": 2.891416978320429e-07,
+     "P_age_lt_0p3_and_bd": 1.7694222649579938e-07,
+     "P_age_lt_0p3": 1.0162148173268567e-05
+    },
+    "K=spectra_CaT_template | R=corr (741 pc) | student_t4": {
+     "planet": 5.846584700412191e-07,
+     "brown dwarf": 3.586632275299768e-07,
+     "star": 8.274508380447503e-07,
+     "P_age_lt_0p3_and_bd": 1.8614519010476639e-07,
+     "P_age_lt_0p3": 7.400871889415603e-06
+    },
+    "K=spectra_CaT_template | R=raw (779 pc) | gauss": {
+     "planet": 1.887697265566715e-11,
+     "brown dwarf": 1.8280444050885868e-07,
+     "star": 1.8280849387794438e-07,
+     "P_age_lt_0p3_and_bd": 9.815386057479725e-08,
+     "P_age_lt_0p3": 9.504569446247183e-06
+    },
+    "K=spectra_CaT_template | R=raw (779 pc) | student_t4": {
+     "planet": 9.288236137100897e-07,
+     "brown dwarf": 2.810755309476926e-07,
+     "star": 9.213423117003053e-07,
+     "P_age_lt_0p3_and_bd": 1.71947946376358e-07,
+     "P_age_lt_0p3": 1.7326431873640802e-05
+    },
+    "K=spectra_leave_one_out | R=corr (741 pc) | gauss": {
+     "planet": 1.1066646888804385e-09,
+     "brown dwarf": 4.300065197795098e-07,
+     "star": 4.3007159799447995e-07,
+     "P_age_lt_0p3_and_bd": 3.226365718319797e-07,
+     "P_age_lt_0p3": 9.893886789364473e-06
+    },
+    "K=spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+     "planet": 8.868955948043316e-07,
+     "brown dwarf": 6.579002137989219e-07,
+     "star": 9.218886740110706e-07,
+     "P_age_lt_0p3_and_bd": 2.40577782834827e-07,
+     "P_age_lt_0p3": 1.051077387622185e-05
+    },
+    "K=spectra_leave_one_out | R=raw (779 pc) | gauss": {
+     "planet": 8.508316331295048e-10,
+     "brown dwarf": 1.9985267610663782e-07,
+     "star": 2.0022199094849952e-07,
+     "P_age_lt_0p3_and_bd": 1.1568916248317475e-07,
+     "P_age_lt_0p3": 8.279317010153188e-06
+    },
+    "K=spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+     "planet": 9.604535049214963e-07,
+     "brown dwarf": 2.894869016149754e-07,
+     "star": 1.063778495631463e-06,
+     "P_age_lt_0p3_and_bd": 3.1672922973707125e-07,
+     "P_age_lt_0p3": 1.4357408660073229e-05
+    },
+    "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | gauss": {
+     "planet": 7.438156565693711e-11,
+     "brown dwarf": 6.50857647704301e-07,
+     "star": 6.508616204520715e-07,
+     "P_age_lt_0p3_and_bd": 3.4345940252451624e-07,
+     "P_age_lt_0p3": 8.76673788772582e-06
+    },
+    "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | student_t4": {
+     "planet": 1.1940704793293608e-06,
+     "brown dwarf": 1.0032452558902034e-06,
+     "star": 1.6618736871622073e-06,
+     "P_age_lt_0p3_and_bd": 9.326756868633256e-07,
+     "P_age_lt_0p3": 1.551496427008781e-05
+    },
+    "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | gauss": {
+     "planet": 5.276264432883102e-11,
+     "brown dwarf": 4.7308746350660354e-07,
+     "star": 4.731115767694415e-07,
+     "P_age_lt_0p3_and_bd": 3.518008348528151e-07,
+     "P_age_lt_0p3": 1.848931493016686e-05
+    },
+    "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | student_t4": {
+     "planet": 1.1953664514789823e-06,
+     "brown dwarf": 6.913926829647696e-07,
+     "star": 1.4910777345652972e-06,
+     "P_age_lt_0p3_and_bd": 4.69701558408302e-07,
+     "P_age_lt_0p3": 1.4248065316606012e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=corr (741 pc) | gauss": {
+     "planet": 3.637816969815648e-11,
+     "brown dwarf": 2.44399280760302e-07,
+     "star": 2.4443011644782825e-07,
+     "P_age_lt_0p3_and_bd": 1.9632770386991326e-07,
+     "P_age_lt_0p3": 8.9685464287706e-06
+    },
+    "K=outer_fixed/spectra_CaT | R=corr (741 pc) | student_t4": {
+     "planet": 5.36287977140147e-07,
+     "brown dwarf": 4.175516040762322e-07,
+     "star": 8.632052370488614e-07,
+     "P_age_lt_0p3_and_bd": 2.64065184125791e-07,
+     "P_age_lt_0p3": 1.3455818864782504e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=raw (779 pc) | gauss": {
+     "planet": 2.448165886593414e-11,
+     "brown dwarf": 1.0731191733960782e-07,
+     "star": 1.0731926045869995e-07,
+     "P_age_lt_0p3_and_bd": 8.264836763729242e-08,
+     "P_age_lt_0p3": 1.2591544332282704e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=raw (779 pc) | student_t4": {
+     "planet": 3.8382844525724405e-07,
+     "brown dwarf": 1.3609950227239394e-07,
+     "star": 4.073148823263298e-07,
+     "P_age_lt_0p3_and_bd": 9.053768403616295e-08,
+     "P_age_lt_0p3": 1.2354434403021896e-05
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | gauss": {
+     "planet": 1.214328851215671e-09,
+     "brown dwarf": 5.624636258549002e-07,
+     "star": 5.633885319137905e-07,
+     "P_age_lt_0p3_and_bd": 3.229029092771195e-07,
+     "P_age_lt_0p3": 8.10878311200668e-06
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+     "planet": 8.989154605382228e-07,
+     "brown dwarf": 8.595645544391143e-07,
+     "star": 1.2824371099742984e-06,
+     "P_age_lt_0p3_and_bd": 4.0673854052628375e-07,
+     "P_age_lt_0p3": 1.4760965411330906e-05
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | gauss": {
+     "planet": 5.559863592333469e-10,
+     "brown dwarf": 2.513852286066572e-07,
+     "star": 2.5170648419372334e-07,
+     "P_age_lt_0p3_and_bd": 2.2980576033692185e-07,
+     "P_age_lt_0p3": 9.771561443680562e-06
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+     "planet": 7.830429920751513e-07,
+     "brown dwarf": 3.620030533970767e-07,
+     "star": 9.673670310964364e-07,
+     "P_age_lt_0p3_and_bd": 1.7569178806006613e-07,
+     "P_age_lt_0p3": 1.9717866502334363e-05
+    }
+   },
+   "brown_dwarf": [
+    3.963109866876629e-08,
+    1.9601892687361567e-07,
+    1.5627300196746239e-06
+   ],
+   "planet": [
+    9.838927939132692e-14,
+    1.261122063868374e-07,
+    2.6534161506069175e-06
+   ],
+   "prior_P_age_lt_0p3": 1.8511445408479342e-05,
+   "posterior_P_age_lt_0p3": [
+    5.766163932036828e-06,
+    4.560548088731118e-06,
+    1.4258569330327834e-05
+   ]
+  },
+  "uniform": {
+   "rows": {
+    "K=joint | R=corr (741 pc) | gauss": {
+     "planet": 5.4877260112580506e-11,
+     "brown dwarf": 5.428265939567874e-06,
+     "star": 5.428264934443982e-06,
+     "P_age_lt_0p3_and_bd": 4.88940148036758e-06,
+     "P_age_lt_0p3": 7.198431516582198e-05
+    },
+    "K=joint | R=corr (741 pc) | student_t4": {
+     "planet": 1.1384426035849237e-06,
+     "brown dwarf": 2.548474097972435e-06,
+     "star": 3.3963309265362305e-06,
+     "P_age_lt_0p3_and_bd": 2.183432489790854e-06,
+     "P_age_lt_0p3": 0.00010014696974562733
+    },
+    "K=joint | R=raw (779 pc) | gauss": {
+     "planet": 4.1689972435269667e-11,
+     "brown dwarf": 3.3184853758657884e-06,
+     "star": 3.3185040572232146e-06,
+     "P_age_lt_0p3_and_bd": 3.1598056195482878e-06,
+     "P_age_lt_0p3": 5.3236587162817956e-05
+    },
+    "K=joint | R=raw (779 pc) | student_t4": {
+     "planet": 8.760320340961451e-07,
+     "brown dwarf": 4.833230064638635e-06,
+     "star": 5.136819915151061e-06,
+     "P_age_lt_0p3_and_bd": 4.505449884153848e-06,
+     "P_age_lt_0p3": 3.496503975842377e-05
+    },
+    "K=prereg | R=corr (741 pc) | gauss": {
+     "planet": 1.6056000032068387e-13,
+     "brown dwarf": 6.846435001167602e-07,
+     "star": 6.846433961871168e-07,
+     "P_age_lt_0p3_and_bd": 5.457601190895317e-07,
+     "P_age_lt_0p3": 6.392048031718845e-05
+    },
+    "K=prereg | R=corr (741 pc) | student_t4": {
+     "planet": 3.2641071173736977e-07,
+     "brown dwarf": 1.5786499393065042e-06,
+     "star": 1.710307711627623e-06,
+     "P_age_lt_0p3_and_bd": 1.4975670055209536e-06,
+     "P_age_lt_0p3": 7.755692554365559e-05
+    },
+    "K=prereg | R=raw (779 pc) | gauss": {
+     "planet": 1.8776753713404897e-13,
+     "brown dwarf": 5.142763114110452e-07,
+     "star": 5.142763336424674e-07,
+     "P_age_lt_0p3_and_bd": 4.975778412693537e-07,
+     "P_age_lt_0p3": 4.53542706538025e-05
+    },
+    "K=prereg | R=raw (779 pc) | student_t4": {
+     "planet": 4.699317351551513e-07,
+     "brown dwarf": 1.190675549148471e-06,
+     "star": 1.130678493983259e-06,
+     "P_age_lt_0p3_and_bd": 1.306328232134584e-06,
+     "P_age_lt_0p3": 7.253210247059519e-05
+    },
+    "K=prereg_target_jitter | R=corr (741 pc) | gauss": {
+     "planet": 2.0525253023005637e-13,
+     "brown dwarf": 5.464544632103211e-07,
+     "star": 5.464544328678635e-07,
+     "P_age_lt_0p3_and_bd": 4.987401129215722e-07,
+     "P_age_lt_0p3": 6.289956994990773e-05
+    },
+    "K=prereg_target_jitter | R=corr (741 pc) | student_t4": {
+     "planet": 6.17226380059994e-07,
+     "brown dwarf": 1.258083573124247e-06,
+     "star": 1.337655573655813e-06,
+     "P_age_lt_0p3_and_bd": 1.1683412903550361e-06,
+     "P_age_lt_0p3": 5.100724652279357e-05
+    },
+    "K=prereg_target_jitter | R=raw (779 pc) | gauss": {
+     "planet": 1.8197710167666518e-13,
+     "brown dwarf": 4.18742893868338e-07,
+     "star": 4.187428640533587e-07,
+     "P_age_lt_0p3_and_bd": 4.2042403774958894e-07,
+     "P_age_lt_0p3": 6.392240052602043e-05
+    },
+    "K=prereg_target_jitter | R=raw (779 pc) | student_t4": {
+     "planet": 2.2975417346448738e-07,
+     "brown dwarf": 9.534311938077058e-07,
+     "star": 9.133124971967681e-07,
+     "P_age_lt_0p3_and_bd": 9.366053536453243e-07,
+     "P_age_lt_0p3": 9.964931495156856e-05
+    },
+    "K=robust_t | R=corr (741 pc) | gauss": {
+     "planet": 3.63303055419077e-08,
+     "brown dwarf": 7.880514875300353e-06,
+     "star": 7.890868704636592e-06,
+     "P_age_lt_0p3_and_bd": 7.995603578755832e-06,
+     "P_age_lt_0p3": 0.00010288293138084599
+    },
+    "K=robust_t | R=corr (741 pc) | student_t4": {
+     "planet": 1.7779510585576015e-06,
+     "brown dwarf": 6.7814105873599555e-06,
+     "star": 7.010712474663153e-06,
+     "P_age_lt_0p3_and_bd": 6.383031951446326e-06,
+     "P_age_lt_0p3": 4.741577706783168e-05
+    },
+    "K=robust_t | R=raw (779 pc) | gauss": {
+     "planet": 2.8112936914454773e-08,
+     "brown dwarf": 1.1035121136674813e-05,
+     "star": 1.1040067578551426e-05,
+     "P_age_lt_0p3_and_bd": 1.0163429537483724e-05,
+     "P_age_lt_0p3": 6.097534980926839e-05
+    },
+    "K=robust_t | R=raw (779 pc) | student_t4": {
+     "planet": 1.125246716703271e-06,
+     "brown dwarf": 1.3145222858950424e-05,
+     "star": 1.3213271110349062e-05,
+     "P_age_lt_0p3_and_bd": 1.3116536903508807e-05,
+     "P_age_lt_0p3": 2.4593213414527935e-05
+    },
+    "K=spectra_CaT_template | R=corr (741 pc) | gauss": {
+     "planet": 6.831887906736817e-11,
+     "brown dwarf": 3.0116782271061106e-06,
+     "star": 3.0116651380132843e-06,
+     "P_age_lt_0p3_and_bd": 2.6807862323003048e-06,
+     "P_age_lt_0p3": 3.3984848393000124e-05
+    },
+    "K=spectra_CaT_template | R=corr (741 pc) | student_t4": {
+     "planet": 6.57951550165788e-07,
+     "brown dwarf": 3.926900902074735e-06,
+     "star": 3.7831378408122096e-06,
+     "P_age_lt_0p3_and_bd": 3.6512706798309323e-06,
+     "P_age_lt_0p3": 5.235101448910043e-05
+    },
+    "K=spectra_CaT_template | R=raw (779 pc) | gauss": {
+     "planet": 4.8574409895160925e-11,
+     "brown dwarf": 1.373836665665555e-06,
+     "star": 1.373832213120627e-06,
+     "P_age_lt_0p3_and_bd": 1.3700311882310963e-06,
+     "P_age_lt_0p3": 7.450075853245127e-05
+    },
+    "K=spectra_CaT_template | R=raw (779 pc) | student_t4": {
+     "planet": 3.9351768466158e-07,
+     "brown dwarf": 2.3492461236156375e-06,
+     "star": 2.251980476754165e-06,
+     "P_age_lt_0p3_and_bd": 2.357970992225852e-06,
+     "P_age_lt_0p3": 8.336848329451902e-05
+    },
+    "K=spectra_leave_one_out | R=corr (741 pc) | gauss": {
+     "planet": 9.163755961282898e-10,
+     "brown dwarf": 3.4743805541408185e-06,
+     "star": 3.474543143924163e-06,
+     "P_age_lt_0p3_and_bd": 3.5889139712862387e-06,
+     "P_age_lt_0p3": 8.412182003533516e-05
+    },
+    "K=spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+     "planet": 1.6592081937578816e-06,
+     "brown dwarf": 6.760873801401362e-06,
+     "star": 7.324669478824015e-06,
+     "P_age_lt_0p3_and_bd": 6.55750318588437e-06,
+     "P_age_lt_0p3": 8.912712091001117e-05
+    },
+    "K=spectra_leave_one_out | R=raw (779 pc) | gauss": {
+     "planet": 6.970454107815405e-10,
+     "brown dwarf": 7.884940399312139e-06,
+     "star": 7.88506088143559e-06,
+     "P_age_lt_0p3_and_bd": 8.251026403250542e-06,
+     "P_age_lt_0p3": 0.00011765357710013226
+    },
+    "K=spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+     "planet": 7.835503732363539e-07,
+     "brown dwarf": 3.4143611189750087e-06,
+     "star": 3.952289500973204e-06,
+     "P_age_lt_0p3_and_bd": 3.550566701842393e-06,
+     "P_age_lt_0p3": 9.741023025112163e-05
+    },
+    "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | gauss": {
+     "planet": 8.859408591869905e-11,
+     "brown dwarf": 9.841650595533225e-06,
+     "star": 9.841672657963012e-06,
+     "P_age_lt_0p3_and_bd": 8.94959319199593e-06,
+     "P_age_lt_0p3": 0.00011843648844970375
+    },
+    "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | student_t4": {
+     "planet": 9.627983149177078e-07,
+     "brown dwarf": 5.3437109672485905e-06,
+     "star": 5.919058778598462e-06,
+     "P_age_lt_0p3_and_bd": 5.991178211425944e-06,
+     "P_age_lt_0p3": 5.707218305244661e-05
+    },
+    "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | gauss": {
+     "planet": 4.4004972722940815e-11,
+     "brown dwarf": 5.804283781334425e-06,
+     "star": 5.80428404455773e-06,
+     "P_age_lt_0p3_and_bd": 5.928707210229391e-06,
+     "P_age_lt_0p3": 0.00011941110888950525
+    },
+    "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | student_t4": {
+     "planet": 1.1798410160465157e-06,
+     "brown dwarf": 4.882736948328717e-06,
+     "star": 3.798735020597121e-06,
+     "P_age_lt_0p3_and_bd": 5.080564986313336e-06,
+     "P_age_lt_0p3": 5.778007296660779e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=corr (741 pc) | gauss": {
+     "planet": 2.5655620681619763e-11,
+     "brown dwarf": 2.7806059990798684e-06,
+     "star": 2.780598751839308e-06,
+     "P_age_lt_0p3_and_bd": 2.6035106487713775e-06,
+     "P_age_lt_0p3": 7.75001245433024e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=corr (741 pc) | student_t4": {
+     "planet": 3.494221469455041e-07,
+     "brown dwarf": 3.6709510977601325e-06,
+     "star": 3.8446545155788234e-06,
+     "P_age_lt_0p3_and_bd": 3.7725353576486008e-06,
+     "P_age_lt_0p3": 8.004756946495974e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=raw (779 pc) | gauss": {
+     "planet": 2.2031103435248496e-11,
+     "brown dwarf": 1.8652947939711055e-06,
+     "star": 1.8653108421571084e-06,
+     "P_age_lt_0p3_and_bd": 1.983232333661545e-06,
+     "P_age_lt_0p3": 9.851043396020135e-05
+    },
+    "K=outer_fixed/spectra_CaT | R=raw (779 pc) | student_t4": {
+     "planet": 6.950137130203502e-07,
+     "brown dwarf": 2.267087633812443e-06,
+     "star": 2.2627201140639004e-06,
+     "P_age_lt_0p3_and_bd": 2.3397153199215032e-06,
+     "P_age_lt_0p3": 7.793296344652819e-05
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | gauss": {
+     "planet": 1.1471475073862654e-09,
+     "brown dwarf": 4.223283422808954e-06,
+     "star": 4.223675950502773e-06,
+     "P_age_lt_0p3_and_bd": 4.398370905037599e-06,
+     "P_age_lt_0p3": 8.718803364748772e-05
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+     "planet": 9.458130836550026e-07,
+     "brown dwarf": 8.779703411650221e-06,
+     "star": 9.560547698649937e-06,
+     "P_age_lt_0p3_and_bd": 7.603467310686884e-06,
+     "P_age_lt_0p3": 6.350742107255321e-05
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | gauss": {
+     "planet": 8.716296397663751e-10,
+     "brown dwarf": 6.294342670468092e-06,
+     "star": 6.294795400073743e-06,
+     "P_age_lt_0p3_and_bd": 6.160956454176148e-06,
+     "P_age_lt_0p3": 8.705127016996805e-05
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+     "planet": 5.559425793434944e-07,
+     "brown dwarf": 7.591834300719609e-06,
+     "star": 7.674971625839852e-06,
+     "P_age_lt_0p3_and_bd": 6.863610575424022e-06,
+     "P_age_lt_0p3": 0.00010906897092612884
+    }
+   },
+   "brown_dwarf": [
+    5.142763114110452e-07,
+    1.9777465278183097e-06,
+    6.7814105873599555e-06
+   ],
+   "planet": [
+    1.8776753713404897e-13,
+    2.3112721042362603e-07,
+    1.7779510585576015e-06
+   ],
+   "prior_P_age_lt_0p3": 0.00019308856632241207,
+   "posterior_P_age_lt_0p3": [
+    4.138273177580458e-05,
+    2.4592844354855966e-05,
+    0.00011008751880138821
+   ]
+  },
+  "log_uniform": {
+   "rows": {
+    "K=joint | R=corr (741 pc) | gauss": {
+     "planet": 7.836097956385464e-11,
+     "brown dwarf": 1.7579728974493625e-05,
+     "star": 1.7579676514268937e-05,
+     "P_age_lt_0p3_and_bd": 1.7714236025073052e-05,
+     "P_age_lt_0p3": 0.00014830511461670466
+    },
+    "K=joint | R=corr (741 pc) | student_t4": {
+     "planet": 6.589740979642781e-07,
+     "brown dwarf": 7.5129129935662505e-06,
+     "star": 7.524042144540398e-06,
+     "P_age_lt_0p3_and_bd": 6.17779061279031e-06,
+     "P_age_lt_0p3": 0.00012474636057306103
+    },
+    "K=joint | R=raw (779 pc) | gauss": {
+     "planet": 2.6324179067524764e-11,
+     "brown dwarf": 8.813214920321569e-06,
+     "star": 8.813217165220895e-06,
+     "P_age_lt_0p3_and_bd": 9.779809478890584e-06,
+     "P_age_lt_0p3": 0.00012749104122424518
+    },
+    "K=joint | R=raw (779 pc) | student_t4": {
+     "planet": 8.89685217836378e-07,
+     "brown dwarf": 7.868256909760431e-06,
+     "star": 7.852837803362017e-06,
+     "P_age_lt_0p3_and_bd": 8.816062946133696e-06,
+     "P_age_lt_0p3": 0.000116019172926752
+    },
+    "K=prereg | R=corr (741 pc) | gauss": {
+     "planet": 2.4297918160520957e-13,
+     "brown dwarf": 1.7497839877249226e-06,
+     "star": 1.7497841322507105e-06,
+     "P_age_lt_0p3_and_bd": 1.7496618248062616e-06,
+     "P_age_lt_0p3": 0.0001761272135401024
+    },
+    "K=prereg | R=corr (741 pc) | student_t4": {
+     "planet": 9.812538635951402e-07,
+     "brown dwarf": 8.54324463085232e-06,
+     "star": 9.381611489184102e-06,
+     "P_age_lt_0p3_and_bd": 8.629161416189593e-06,
+     "P_age_lt_0p3": 0.00012893978318957977
+    },
+    "K=prereg | R=raw (779 pc) | gauss": {
+     "planet": 1.5459184857444475e-13,
+     "brown dwarf": 1.638113134335113e-06,
+     "star": 1.6381131394596517e-06,
+     "P_age_lt_0p3_and_bd": 1.5806872786368444e-06,
+     "P_age_lt_0p3": 0.000131531716001524
+    },
+    "K=prereg | R=raw (779 pc) | student_t4": {
+     "planet": 4.511912450815325e-07,
+     "brown dwarf": 5.426321829748026e-06,
+     "star": 5.779394636669911e-06,
+     "P_age_lt_0p3_and_bd": 5.347661195325881e-06,
+     "P_age_lt_0p3": 0.0001994421256471153
+    },
+    "K=prereg_target_jitter | R=corr (741 pc) | gauss": {
+     "planet": 2.611571010401334e-13,
+     "brown dwarf": 2.803403982437379e-06,
+     "star": 2.803403990738e-06,
+     "P_age_lt_0p3_and_bd": 2.9032141243180486e-06,
+     "P_age_lt_0p3": 0.00016980277052753523
+    },
+    "K=prereg_target_jitter | R=corr (741 pc) | student_t4": {
+     "planet": 8.171923230728047e-07,
+     "brown dwarf": 9.491030019943474e-06,
+     "star": 9.782634443937067e-06,
+     "P_age_lt_0p3_and_bd": 9.781301745575304e-06,
+     "P_age_lt_0p3": 0.00014196891037615794
+    },
+    "K=prereg_target_jitter | R=raw (779 pc) | gauss": {
+     "planet": 1.724891133785424e-13,
+     "brown dwarf": 8.194648437475114e-07,
+     "star": 8.194646857517202e-07,
+     "P_age_lt_0p3_and_bd": 8.621088871246327e-07,
+     "P_age_lt_0p3": 0.00014139577450782303
+    },
+    "K=prereg_target_jitter | R=raw (779 pc) | student_t4": {
+     "planet": 2.5900707529131567e-07,
+     "brown dwarf": 9.246915006472488e-06,
+     "star": 9.429448261804007e-06,
+     "P_age_lt_0p3_and_bd": 8.7591905971391e-06,
+     "P_age_lt_0p3": 0.00013838398095231466
+    },
+    "K=robust_t | R=corr (741 pc) | gauss": {
+     "planet": 2.7206722541271726e-08,
+     "brown dwarf": 2.2179263430459977e-05,
+     "star": 2.2192676235596813e-05,
+     "P_age_lt_0p3_and_bd": 2.5939184290057946e-05,
+     "P_age_lt_0p3": 0.00019483328623420338
+    },
+    "K=robust_t | R=corr (741 pc) | student_t4": {
+     "planet": 2.644938205566018e-06,
+     "brown dwarf": 3.096681458162785e-05,
+     "star": 3.217541067999615e-05,
+     "P_age_lt_0p3_and_bd": 3.121581113591139e-05,
+     "P_age_lt_0p3": 0.00020215994111778091
+    },
+    "K=robust_t | R=raw (779 pc) | gauss": {
+     "planet": 2.7205373466865265e-08,
+     "brown dwarf": 2.1907296054301102e-05,
+     "star": 2.190053442914695e-05,
+     "P_age_lt_0p3_and_bd": 2.2867144378908795e-05,
+     "P_age_lt_0p3": 0.00017042859701740928
+    },
+    "K=robust_t | R=raw (779 pc) | student_t4": {
+     "planet": 1.9155141597417073e-06,
+     "brown dwarf": 3.416411303719254e-05,
+     "star": 3.574128541726824e-05,
+     "P_age_lt_0p3_and_bd": 3.378591823670746e-05,
+     "P_age_lt_0p3": 0.00016667929137452017
+    },
+    "K=spectra_CaT_template | R=corr (741 pc) | gauss": {
+     "planet": 6.514028370265481e-11,
+     "brown dwarf": 3.4863799936812126e-06,
+     "star": 3.4863771105438663e-06,
+     "P_age_lt_0p3_and_bd": 3.6470161923372918e-06,
+     "P_age_lt_0p3": 0.00012636134305875124
+    },
+    "K=spectra_CaT_template | R=corr (741 pc) | student_t4": {
+     "planet": 1.6386260830027555e-06,
+     "brown dwarf": 1.0846156685744085e-05,
+     "star": 1.1794645772812782e-05,
+     "P_age_lt_0p3_and_bd": 1.1462660683605464e-05,
+     "P_age_lt_0p3": 0.0001701106154748807
+    },
+    "K=spectra_CaT_template | R=raw (779 pc) | gauss": {
+     "planet": 4.36195943743086e-11,
+     "brown dwarf": 1.0972660131052592e-05,
+     "star": 1.0972655280676069e-05,
+     "P_age_lt_0p3_and_bd": 1.0723242970714732e-05,
+     "P_age_lt_0p3": 0.00011283557888964847
+    },
+    "K=spectra_CaT_template | R=raw (779 pc) | student_t4": {
+     "planet": 6.730770189014703e-07,
+     "brown dwarf": 1.5201168242053422e-05,
+     "star": 1.5054995273089155e-05,
+     "P_age_lt_0p3_and_bd": 1.5208411641215037e-05,
+     "P_age_lt_0p3": 0.00023130167083216434
+    },
+    "K=spectra_leave_one_out | R=corr (741 pc) | gauss": {
+     "planet": 1.867396630123671e-09,
+     "brown dwarf": 7.75154085430436e-06,
+     "star": 7.752262079521052e-06,
+     "P_age_lt_0p3_and_bd": 8.308868943170941e-06,
+     "P_age_lt_0p3": 0.00016168482731889839
+    },
+    "K=spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+     "planet": 1.439507720630773e-06,
+     "brown dwarf": 1.593629481678745e-05,
+     "star": 1.704667118096858e-05,
+     "P_age_lt_0p3_and_bd": 1.5392714468288336e-05,
+     "P_age_lt_0p3": 0.00022608054428606314
+    },
+    "K=spectra_leave_one_out | R=raw (779 pc) | gauss": {
+     "planet": 8.020400854314619e-10,
+     "brown dwarf": 1.7897107236945837e-05,
+     "star": 1.7897456798820915e-05,
+     "P_age_lt_0p3_and_bd": 1.8002695493280017e-05,
+     "P_age_lt_0p3": 0.00027432555247600045
+    },
+    "K=spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+     "planet": 1.637304768272877e-06,
+     "brown dwarf": 2.1745864300592568e-05,
+     "star": 2.2809378259696126e-05,
+     "P_age_lt_0p3_and_bd": 2.2139643018276506e-05,
+     "P_age_lt_0p3": 0.00021707252132820474
+    },
+    "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | gauss": {
+     "planet": 6.786271137193215e-11,
+     "brown dwarf": 1.751392630706662e-05,
+     "star": 1.7513917263136896e-05,
+     "P_age_lt_0p3_and_bd": 1.9237168852258428e-05,
+     "P_age_lt_0p3": 3.961452234182165e-05
+    },
+    "K=outer_fixed/gaia_pipeline | R=corr (741 pc) | student_t4": {
+     "planet": 1.201501895819889e-06,
+     "brown dwarf": 1.8890750044357224e-05,
+     "star": 1.9511152163331855e-05,
+     "P_age_lt_0p3_and_bd": 1.8014169603640523e-05,
+     "P_age_lt_0p3": 0.0001366141415728946
+    },
+    "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | gauss": {
+     "planet": 5.883122817294119e-11,
+     "brown dwarf": 1.0618078394110169e-05,
+     "star": 1.061811643165654e-05,
+     "P_age_lt_0p3_and_bd": 1.0768269745606507e-05,
+     "P_age_lt_0p3": 0.0002048967042854014
+    },
+    "K=outer_fixed/gaia_pipeline | R=raw (779 pc) | student_t4": {
+     "planet": 8.074332000311836e-07,
+     "brown dwarf": 1.753305489078623e-05,
+     "star": 1.805265619848592e-05,
+     "P_age_lt_0p3_and_bd": 1.7222099239833553e-05,
+     "P_age_lt_0p3": 0.00011527162219495333
+    },
+    "K=outer_fixed/spectra_CaT | R=corr (741 pc) | gauss": {
+     "planet": 7.419904528006112e-11,
+     "brown dwarf": 1.1024590338687732e-05,
+     "star": 1.1024615892512012e-05,
+     "P_age_lt_0p3_and_bd": 1.0819210821963151e-05,
+     "P_age_lt_0p3": 0.00015081600482135392
+    },
+    "K=outer_fixed/spectra_CaT | R=corr (741 pc) | student_t4": {
+     "planet": 7.287793051785042e-07,
+     "brown dwarf": 1.037721610539098e-05,
+     "star": 1.0626975883050255e-05,
+     "P_age_lt_0p3_and_bd": 1.0155152560265756e-05,
+     "P_age_lt_0p3": 0.0001349882689688037
+    },
+    "K=outer_fixed/spectra_CaT | R=raw (779 pc) | gauss": {
+     "planet": 4.6690245848236865e-11,
+     "brown dwarf": 6.694143902500559e-06,
+     "star": 6.694159186336932e-06,
+     "P_age_lt_0p3_and_bd": 6.392437555434518e-06,
+     "P_age_lt_0p3": 0.0003623413315109788
+    },
+    "K=outer_fixed/spectra_CaT | R=raw (779 pc) | student_t4": {
+     "planet": 1.1431922664282645e-06,
+     "brown dwarf": 8.958506601974862e-06,
+     "star": 9.0481172586772e-06,
+     "P_age_lt_0p3_and_bd": 9.104487046079892e-06,
+     "P_age_lt_0p3": 0.0002100078000865134
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | gauss": {
+     "planet": 1.6869418230335486e-09,
+     "brown dwarf": 2.338397040076873e-05,
+     "star": 2.3384728126517008e-05,
+     "P_age_lt_0p3_and_bd": 2.2755429217585835e-05,
+     "P_age_lt_0p3": 0.0002493079686677618
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | student_t4": {
+     "planet": 1.238761603442968e-06,
+     "brown dwarf": 1.2306813050098871e-05,
+     "star": 1.2658789975063846e-05,
+     "P_age_lt_0p3_and_bd": 1.2837798336603091e-05,
+     "P_age_lt_0p3": 0.00011863294690599799
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | gauss": {
+     "planet": 1.4229265261182426e-09,
+     "brown dwarf": 1.7962971844652813e-05,
+     "star": 1.7963961898980742e-05,
+     "P_age_lt_0p3_and_bd": 1.768789556855469e-05,
+     "P_age_lt_0p3": 0.00013358786632237458
+    },
+    "K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | student_t4": {
+     "planet": 1.362481438568951e-06,
+     "brown dwarf": 1.695453177044101e-05,
+     "star": 1.7279347865678454e-05,
+     "P_age_lt_0p3_and_bd": 1.7440267730616433e-05,
+     "P_age_lt_0p3": 0.00025777045168942636
+    }
+   },
+   "brown_dwarf": [
+    1.638113134335113e-06,
+    1.2728711633593003e-05,
+    3.096681458162785e-05
+   ],
+   "planet": [
+    1.5459184857444475e-13,
+    2.3072816848960225e-07,
+    2.644938205566018e-06
+   ],
+   "prior_P_age_lt_0p3": 0.00020399388947819837,
+   "posterior_P_age_lt_0p3": [
+    0.00012399391312589334,
+    9.013323212461895e-05,
+    0.00011527162219495333
+   ]
+  }
+ },
+ "radius_systematic_fraction": 0.0,
+ "radius_shift_fraction": 0.0,
+ "flags": [
+  "prior_corr",
+  "radius_sys"
+ ],
+ "mc": {
+  "seeds": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "N_main": 2000000,
+  "N_age": 2000000,
+  "what": "standard error of the mean (sd / sqrt(S)); the summary entries of this file are NOT errors of the recomputed summaries, use the rows"
+ }
+}

@@ -1,0 +1,85 @@
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 23701 B, 112 s
+worker 0/1 chunk 1/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21007 B, 102 s
+worker 0/1 chunk 2/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 27398 B, 109 s
+worker 0/1 chunk 3/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21144 B, 111 s
+worker 0/1 chunk 4/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 20235 B, 109 s
+worker 0/1 chunk 5/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21013 B, 94 s
+worker 0/1 chunk 6/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 22288 B, 116 s
+worker 0/1 chunk 7/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 24229 B, 109 s
+worker 0/1 chunk 8/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 26369 B, 108 s
+worker 0/1 chunk 9/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21078 B, 104 s
+worker 0/1 chunk 10/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 16726 B, 109 s
+worker 0/1 chunk 11/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 17812 B, 107 s
+worker 0/1 chunk 12/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 17460 B, 125 s
+worker 0/1 chunk 13/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 17742 B, 115 s
+worker 0/1 chunk 14/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 15585 B, 121 s
+worker 0/1 chunk 15/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 18355 B, 120 s
+worker 0/1 chunk 16/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21777 B, 108 s
+worker 0/1 chunk 17/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 18069 B, 117 s
+worker 0/1 chunk 18/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21377 B, 121 s
+worker 0/1 chunk 19/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21711 B, 123 s
+worker 0/1 chunk 20/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 20755 B, 139 s
+worker 0/1 chunk 21/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 15524 B, 113 s
+worker 0/1 chunk 22/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 16391 B, 128 s
+worker 0/1 chunk 23/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 24906 B, 122 s
+worker 0/1 chunk 24/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA] attempt 1: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 20070 B, 111 s
+worker 0/1 chunk 25/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 20927 B, 140 s
+worker 0/1 chunk 26/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 19421 B, 130 s
+worker 0/1 chunk 27/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 21862 B, 111 s
+worker 0/1 chunk 28/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 19321 B, 123 s
+worker 0/1 chunk 29/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 17012 B, 143 s
+worker 0/1 chunk 30/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 18866 B, 112 s
+worker 0/1 chunk 31/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 22219 B, 108 s
+worker 0/1 chunk 32/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 19987 B, 103 s
+worker 0/1 chunk 33/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 23411 B, 108 s
+worker 0/1 chunk 34/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 19150 B, 104 s
+worker 0/1 chunk 35/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 18455 B, 108 s
+worker 0/1 chunk 36/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 19907 B, 154 s
+worker 0/1 chunk 37/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 27368 B, 113 s
+worker 0/1 chunk 38/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 19833 B, 104 s
+worker 0/1 chunk 39/40: ok
+  EPOCH_PARAMETERS_RVS_SINGLE [DATAMODEL_GAIA]: 1 file(s), 24460 B, 100 s
+worker 0/1 chunk 40/40: ok
+worker 0/1 done: 40 chunks ok

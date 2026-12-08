@@ -1,0 +1,85 @@
+{
+ "final": false,
+ "masses_adopted": [
+  1.25,
+  0.10211660286067012,
+  0.2632780355689692
+ ],
+ "masses_of_reviewed_runs": [
+  1.25,
+  0.10651247004436709,
+  0.27144792347594415
+ ],
+ "scripts_seconds": {
+  "night2_advisor_checks": 67.38875460624695,
+  "night2_mimics": 2.270129442214966,
+  "night2_ecc_mimic": 12.02608847618103,
+  "night3_ecc": 0.31209254264831543,
+  "night2_drift_probability": 1.4118421077728271,
+  "night3_duration": 0.13204669952392578
+ },
+ "files_written_to_shadow": [
+  "paper/v4/numbers.tex",
+  "paper/v4/numbers_listing.txt",
+  "paper/v4/tab_injmap.tex",
+  "paper/v4/tab_pred.tex",
+  "paper/v4/tab_ttimes.tex",
+  "results/dr4_night2_advisor_checks.json",
+  "results/dr4_night2_drift_probability.json",
+  "results/dr4_night2_ecc_mimic.json",
+  "results/dr4_night2_mimics.json",
+  "results/dr4_night3_duration.json",
+  "results/dr4_night3_ecc.json"
+ ],
+ "shadow_files_read": [
+  "results/dr4_night2_advisor_checks.json",
+  "results/dr4_night2_drift_probability.json",
+  "results/dr4_night2_ecc_mimic.json",
+  "results/dr4_night2_mimics.json",
+  "results/dr4_night3_duration.json",
+  "results/dr4_night3_ecc.json"
+ ],
+ "tables_script_error": null,
+ "n_macros": 1703,
+ "n_changed": 9,
+ "changed": {
+  "nEccMimicMaxBig": [
+   "0.04\\%",
+   "0.03\\%"
+  ],
+  "nApsRate": [
+   "0.29",
+   "0.28"
+  ],
+  "nKozaiLo": [
+   "624",
+   "637"
+  ],
+  "nKozaiHi": [
+   "778",
+   "795"
+  ],
+  "nKozaiEmaxSafe": [
+   "0.36",
+   "0.35"
+  ],
+  "nDynETVfortyfive": [
+   "2.9",
+   "2.8"
+  ],
+  "nPlenPre": [
+   "89\\%",
+   "88\\%"
+  ],
+  "nKozaiTA": [
+   "778",
+   "795"
+  ],
+  "nKozaiTB": [
+   "624",
+   "637"
+  ]
+ },
+ "only_old": [],
+ "only_new": []
+}

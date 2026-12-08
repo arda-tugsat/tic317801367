@@ -1,0 +1,32 @@
+{
+ "query": "SELECT main_id, otype, ra, dec, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 89.19579, -17.24894)) * 3600 AS sep FROM basic WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 89.19579, -17.24894, 0.00834)) = 1 ORDER BY sep",
+ "date": "2026-12-04",
+ "host": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+ "rows": [
+  [
+   "1RXS J055646.6-171507",
+   "X",
+   89.19417083333335,
+   -17.251938888888887,
+   12.146722024775746
+  ]
+ ],
+ "columns": [
+  "main_id",
+  "otype",
+  "ra",
+  "dec",
+  "sep"
+ ],
+ "identifiers": [
+  [
+   "1RXS J055646.6-171507"
+  ]
+ ],
+ "positive_control": [
+  [
+   "* alf CMa B",
+   "WD*"
+  ]
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "shape": {
+  "b": 0.7717922030308374,
+  "aR": 18.85410909035756
+ },
+ "fracA": {
+  "6": 0.8664795014224951,
+  "33": 0.785310564252535,
+  "107": 0.6474032461495598,
+  "108": 0.8260426230107417
+ },
+ "modes": {
+  "harm": {
+   "by_sector": {
+    "6": {
+     "real_over_adopted": [
+      0.9750324513212527,
+      0.9588511532475826
+     ],
+     "recovery_mean": 0.9935725478128055,
+     "n_fake": 50,
+     "fake_measured_sd": 0.09722806943936366,
+     "corrected": 0.9731969793378337
+    },
+    "33": {
+     "real_over_adopted": [
+      1.135862445461945,
+      1.322971295116315
+     ],
+     "recovery_mean": 1.007104297193539,
+     "n_fake": 64,
+     "fake_measured_sd": 0.11153890892609193,
+     "corrected": 1.2207443397025526
+    },
+    "107": {
+     "real_over_adopted": [
+      1.161126864925373,
+      0.9757845423094161
+     ],
+     "recovery_mean": 0.9851940581669423,
+     "n_fake": 54,
+     "fake_measured_sd": 0.11334909928337562,
+     "corrected": 1.0845129391110715
+    },
+    "108": {
+     "real_over_adopted": [
+      0.9999613040316835,
+      0.9231370055646467
+     ],
+     "recovery_mean": 0.9945729939327516,
+     "n_fake": 53,
+     "fake_measured_sd": 0.12437934691120205,
+     "corrected": 0.9667959623516388
+    }
+   },
+   "n_real": 8,
+   "real_over_adopted_mean": 1.056590882747277,
+   "real_scatter_between_transits": 0.1372805365217788,
+   "sd_one_transit_from_copies": 0.11216931298559178,
+   "sem_real": 0.0396578409265741,
+   "recovery": 0.9956839376944684,
+   "recovery_sem": 0.004274550019058454,
+   "n_copies": 221,
+   "corrected": 1.0611709627392807,
+   "corrected_err": 0.04008943993529882,
+   "corrected_err_from_real_scatter": 0.04895880937925096
+  },
+  "pre": {
+   "by_sector": {
+    "6": {
+     "real_over_adopted": [
+      0.7922223521329996,
+      0.8361625497456076
+     ],
+     "recovery_mean": 0.8978831046593244,
+     "n_fake": 50,
+     "fake_measured_sd": 0.16711599243248862,
+     "corrected": 0.9067911476608363
+    },
+    "33": {
+     "real_over_adopted": [
+      0.9941281089960797,
+      1.16386587433743
+     ],
+     "recovery_mean": 0.8956223426638956,
+     "n_fake": 64,
+     "fake_measured_sd": 0.12064657632877186,
+     "corrected": 1.2047455051840696
+    },
+    "107": {
+     "real_over_adopted": [
+      1.018393035805628,
+      0.5626881694266342
+     ],
+     "recovery_mean": 0.8846663128862302,
+     "n_fake": 54,
+     "fake_measured_sd": 0.1390408906664326,
+     "corrected": 0.8936031485555119
+    },
+    "108": {
+     "real_over_adopted": [
+      0.878064503846135,
+      0.8362741198116549
+     ],
+     "recovery_mean": 0.9000856315776641,
+     "n_fake": 53,
+     "fake_measured_sd": 0.09440412256142829,
+     "corrected": 0.952319736874873
+    }
+   },
+   "n_real": 8,
+   "real_over_adopted_mean": 0.8852248392627711,
+   "real_scatter_between_transits": 0.17919200984602085,
+   "sd_one_transit_from_copies": 0.13103345611113423,
+   "sem_real": 0.046327322689246435,
+   "recovery": 0.8945271698322542,
+   "recovery_sem": 0.006183318834722462,
+   "n_copies": 221,
+   "corrected": 0.9896008406639817,
+   "corrected_err": 0.0522395337147587,
+   "corrected_err_from_real_scatter": 0.07115352152329917
+  }
+ },
+ "summary": {
+  "corrected_harm": 1.0611709627392807,
+  "corrected_pre": 0.9896008406639817,
+  "mean": 1.0253859017016311,
+  "half_difference": 0.0357850610376495,
+  "depth_uncertainty_fraction": 0.06117096273928069,
+  "note": "the two treatments use the same photometry, so their errors are not independent and are not combined",
+  "k_uncertainty_fraction": 0.030585481369640344,
+  "sector_corrected_min": 0.8936031485555119,
+  "sector_corrected_max": 1.2207443397025526,
+  "gaia_depth_ratio": 1.0587298680865576,
+  "gaia_depth_ratio_err": 0.10884920756022134,
+  "k_uncertainty_dilution": 0.05442460378011067,
+  "k_uncertainty_total": 0.06243003417614516
+ }
+}

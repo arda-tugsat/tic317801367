@@ -1,0 +1,585 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: radial_velocity_single_is_valid
+#   datatype: bool
+#   description: Radial velocity validity flag for the single star model
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: rv_invalid_reason
+#   datatype: int64
+#   description: The reason why the radial velocity is set as invalid
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+# - name: vbroad_is_valid
+#   datatype: bool
+#   description: vbroad validity flag
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: vbroad_invalid_reason
+#   datatype: int16
+#   description: The reason why vbroad is set as invalid
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+# - name: grvs_mag_is_valid
+#   datatype: bool
+#   description: Validity flag for the Grvs magnitude
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: grvs_mag_invalid_reason
+#   datatype: int16
+#   description: The reason why the Grvs magnitude is set as invalid
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: designation
+#   datatype: string
+#   description: Unique source designation (unique across all Data Releases)
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: random_index_as
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: in_gaia_source
+#   datatype: bool
+#   description: Flag indicating presence in the main Gaia source catalogue
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: nb_transits_total
+#   datatype: int32
+#   description: Total number of transits available
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_assumed_sb2
+#   datatype: bool
+#   description: The star is assumed to be an SB2
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: fraction_double_lined
+#   datatype: float32
+#   description: Ratio of occurrences of multiple components in radial velocity
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: fraction_emission_lines
+#   datatype: float32
+#   description: ratio of occurrences of emission lines
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: radial_velocity_single
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity for the single star model
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: radial_velocity_single_error
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity error for the single star model
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: raw_rad_vel_single_error
+#   unit: km / s
+#   datatype: float32
+#   description: The uncertainty provided by the model
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc}
+# - name: rv_single_method_used
+#   datatype: int16
+#   description: Method used to obtain the radial velocity for the single star model
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+# - name: rv_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute the radial velocity
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_nb_deblended_transits
+#   datatype: int16
+#   description: Number of valid transits that have undergone deblending
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_visibility_periods_used
+#   datatype: int16
+#   description: Number of visibility periods used to estimate the radial velocity
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_expected_sig_to_noise
+#   datatype: float32
+#   description: Expected signal to noise in spectrum used to obtain radial velocity
+#   meta: !!omap
+#   - {ucd: stat.snr}
+# - name: rv_single_outlier_probability
+#   datatype: float32
+#   description: Probability for radial velocity to be an outlier
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: rv_renormalised_gof
+#   datatype: float32
+#   description: Radial velocity renormalised goodness of fit
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: rv_chisq_pvalue
+#   datatype: float32
+#   description: P-value for radial velocity constancy using a chi-squared criterion
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: rv_template_teff
+#   unit: K
+#   datatype: float32
+#   description: Teff of the template used to compute the radial velocity
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: rv_template_logg
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Logg of the template used to compute the radial velocity
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: rv_template_fe_h
+#   unit: dex
+#   datatype: float32
+#   description: '[Fe/H] of the template used to compute the radial velocityy'
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: rv_template_vsini
+#   unit: km / s
+#   datatype: float32
+#   description: vsini of the template used to estimate the radial velocity
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: rv_atm_param_origin
+#   datatype: int16
+#   description: Origin of the atmospheric parameters associated with the template
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+# - name: rv_atm_param_gb_catalogue
+#   datatype: int16
+#   description: The catalogue from where the ground based params are extracted
+#   meta: !!omap
+#   - {ucd: meta.dataset}
+# - name: rv_atm_param_star_teff
+#   unit: K
+#   datatype: float32
+#   description: Teff associated with the star
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective}
+# - name: rv_atm_param_star_logg
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: logg associated with the star
+#   meta: !!omap
+#   - {ucd: phys.gravity}
+# - name: rv_atm_param_star_fe_h
+#   unit: dex
+#   datatype: float32
+#   description: Fe/H associated with the star
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe}
+# - name: redetermine_ap_hot_stars
+#   datatype: bool
+#   description: Are the template atmospheric parameters redetermined?
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: astrometric_motion_corrected
+#   datatype: bool
+#   description: The epoch radial velocities are corrected by astrometric motion
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: has_systemic_rv
+#   datatype: bool
+#   description: Indicates whether the source has a systemic radial velocity
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: radial_velocity_sys
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity for the System
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: radial_velocity_sys_error
+#   unit: km / s
+#   datatype: float32
+#   description: Systemic radial velocity error
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: radial_velocity_scan_angle
+#   unit: km / s
+#   datatype: float32
+#   description: Spectroscopic barycentric velocity from the scan angle signal
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc}
+# - name: radial_velocity_scan_angle_error
+#   unit: km / s
+#   datatype: float32
+#   description: Error on radial_velocity_scan_angle
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc}
+# - name: scan_angle_signal_significance
+#   unit: km / s
+#   datatype: float32
+#   description: Scan angle signal significance
+#   meta: !!omap
+#   - {ucd: stat.snr}
+# - name: scan_angle_signal_amplitude
+#   unit: km / s
+#   datatype: float32
+#   description: Scan angle signal amplitude
+#   meta: !!omap
+#   - {ucd: pos.posAng}
+# - name: scan_angle_signal_phase
+#   unit: deg
+#   datatype: float32
+#   description: Scan angle signal phase
+#   meta: !!omap
+#   - {ucd: pos.phaseAng}
+# - name: vbroad
+#   unit: km / s
+#   datatype: float32
+#   description: Spectral line broadening parameter
+#   meta: !!omap
+#   - {ucd: spect.line.broad;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: vbroad_error
+#   unit: km / s
+#   datatype: float32
+#   description: Uncertainty on the spectral line broadening
+#   meta: !!omap
+#   - {ucd: stat.error;spect.line.broad;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: vbroad_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute vbroad
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: grvs_flux
+#   unit: electron / s
+#   datatype: float32
+#   description: Integrated flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.I}
+# - name: grvs_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on the integrated flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt.I}
+# - name: grvs_mag
+#   unit: mag
+#   datatype: float32
+#   description: Grvs magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: grvs_mag_error
+#   unit: mag
+#   datatype: float32
+#   description: Grvs magnitude uncertainty
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: grvs_mag_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute Grvs
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: external_apparent_grvs
+#   unit: mag
+#   datatype: float32
+#   description: Apparent Grvs obtained from non-RVS data
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: external_apparent_grvs_origin
+#   datatype: int16
+#   description: Origin of externalApparentGrvs
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+# - name: rvs_spec_sig_to_noise
+#   datatype: float32
+#   description: Signal to noise ratio in the mean RVS spectrum
+#   meta: !!omap
+#   - {ucd: stat.snr}
+# - name: rv_time_duration
+#   unit: d
+#   datatype: float32
+#   description: Time coverage of the radial velocity time series
+#   meta: !!omap
+#   - {ucd: time.duration}
+# - name: rv_nb_stat_transits
+#   datatype: int32
+#   description: Number of transits of the RV time series
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_min
+#   unit: km / s
+#   datatype: float32
+#   description: Minimum value of the RV time series
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc;stat.min}
+# - name: rv_max
+#   unit: km / s
+#   datatype: float32
+#   description: Maximum value of the RV time series
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc;stat.max}
+# - name: rv_amplitude
+#   unit: km / s
+#   datatype: float32
+#   description: Amplitude of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_mean
+#   unit: km / s
+#   datatype: float32
+#   description: Mean value of the RV time series
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc;stat.mean}
+# - name: rv_median
+#   unit: km / s
+#   datatype: float32
+#   description: Median value of the RV time series
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc;stat.median}
+# - name: rv_median_error
+#   unit: km / s
+#   datatype: float32
+#   description: Uncertainty on the median of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.stdev;spect.dopplerVeloc}
+# - name: rv_mad
+#   unit: km / s
+#   datatype: float32
+#   description: Median absolute deviation of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_std_dev
+#   unit: km / s
+#   datatype: float32
+#   description: Standard deviation of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.stdev;spect.dopplerVeloc}
+# - name: rv_skewness
+#   unit: km / s
+#   datatype: float32
+#   description: Skewness of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_kurtosis
+#   unit: km / s
+#   datatype: float32
+#   description: Kurtosis of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_abbe_value
+#   unit: km / s
+#   datatype: float32
+#   description: Abbe value of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_interquartile_range
+#   unit: km / s
+#   datatype: float32
+#   description: Interquartile range of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_uwe
+#   datatype: float32
+#   description: Unit weight error of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_pc05
+#   unit: km / s
+#   datatype: float32
+#   description: 5th percentile of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_pc95
+#   unit: km / s
+#   datatype: float32
+#   description: 95th percentile of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_mean_of_errors
+#   unit: km / s
+#   datatype: float32
+#   description: Mean of the errors of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_mean_ccf_max
+#   datatype: float32
+#   description: Mean value of CCF maximum of the RV time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_nb_stat_transits_robust
+#   datatype: int32
+#   description: Number of transits of the RV time series after outlier removal
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_min_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Minimum value of the RV time series after outliers removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_max_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Maximum value of the RV time series after outliers removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_amplitude_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Amplitude of the RV time series after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt;em.opt.I}
+# - name: rv_mean_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Mean value of the radial velocity after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_median_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Median value of the radial velocity after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_std_dev_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Standard deviation of the radial velocity after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_interquartile_range_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Interquartile range of the radial velocity after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_uwe_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Unit weight error of the radial velocity after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_pc05_robust
+#   unit: km / s
+#   datatype: float32
+#   description: 5th percentile of radial velocity values after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_pc95_robust
+#   unit: km / s
+#   datatype: float32
+#   description: 95th percentile of radial velocity values after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_mean_of_errors_robust
+#   unit: km / s
+#   datatype: float32
+#   description: Mean error of the radial velocity time series after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: rv_mean_ccf_max_robust
+#   datatype: float32
+#   description: Mean of the CCF maximum values after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.value;spect.dopplerVeloc}
+# - name: vbroad_mean
+#   unit: km / s
+#   datatype: float32
+#   description: Mean value of the vbroad time series
+#   meta: !!omap
+#   - {ucd: spect.line.broad;stat.mean}
+# - name: vbroad_mad
+#   unit: km / s
+#   datatype: float32
+#   description: Median absolute deviation of the vbroad time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.line.broad}
+# - name: vbroad_std_dev
+#   unit: km / s
+#   datatype: float32
+#   description: Standard deviation of the vbroad time series
+#   meta: !!omap
+#   - {ucd: stat.stdev;spect.line.broad}
+# - name: vbroad_pc05
+#   unit: km / s
+#   datatype: float32
+#   description: 5th percentile of the vbroad time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.line.broad}
+# - name: vbroad_pc95
+#   unit: km / s
+#   datatype: float32
+#   description: 95th percentile of the vbroad time series
+#   meta: !!omap
+#   - {ucd: stat.value;spect.line.broad}
+# - name: grvs_mag_mean
+#   unit: mag
+#   datatype: float32
+#   description: Mean value of the Grvs time series
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.mean}
+# - name: grvs_mag_median
+#   unit: mag
+#   datatype: float32
+#   description: Median value of the Grvs time series
+#   meta: !!omap
+#   - {ucd: stat.value;phot.mag}
+# - name: grvs_mag_mad
+#   unit: mag
+#   datatype: float32
+#   description: Median absolute deviation of the Grvs time series
+#   meta: !!omap
+#   - {ucd: stat.value;phot.mag}
+# - name: grvs_mag_std_dev
+#   unit: mag
+#   datatype: float32
+#   description: Standard deviation of the Grvs time series
+#   meta: !!omap
+#   - {ucd: stat.stdev;phot.mag}
+# - name: grvs_mag_pc05
+#   unit: mag
+#   datatype: float32
+#   description: 5th percentile of the Grvs time series
+#   meta: !!omap
+#   - {ucd: stat.value;phot.mag}
+# - name: grvs_mag_pc95
+#   unit: mag
+#   datatype: float32
+#   description: 95th percentile of the Grvs time series
+#   meta: !!omap
+#   - {ucd: stat.value;phot.mag}
+# - name: grvs_mag_amplitude_robust
+#   unit: mag
+#   datatype: float32
+#   description: Amplitude of the Grvs time series after outlier removal
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt;em.opt.I}
+# - name: grvs_mag_nb_stat_transits_robust
+#   datatype: int32
+#   description: Number of transits of the Grvs time series after outlier removal
+#   meta: !!omap
+#   - {ucd: meta.number}
+# schema: astropy-2.0
+solution_id source_id radial_velocity_single_is_valid rv_invalid_reason vbroad_is_valid vbroad_invalid_reason grvs_mag_is_valid grvs_mag_invalid_reason designation random_index_as in_gaia_source nb_transits_total rv_assumed_sb2 fraction_double_lined fraction_emission_lines radial_velocity_single radial_velocity_single_error raw_rad_vel_single_error rv_single_method_used rv_nb_transits rv_nb_deblended_transits rv_visibility_periods_used rv_expected_sig_to_noise rv_single_outlier_probability rv_renormalised_gof rv_chisq_pvalue rv_template_teff rv_template_logg rv_template_fe_h rv_template_vsini rv_atm_param_origin rv_atm_param_gb_catalogue rv_atm_param_star_teff rv_atm_param_star_logg rv_atm_param_star_fe_h redetermine_ap_hot_stars astrometric_motion_corrected has_systemic_rv radial_velocity_sys radial_velocity_sys_error radial_velocity_scan_angle radial_velocity_scan_angle_error scan_angle_signal_significance scan_angle_signal_amplitude scan_angle_signal_phase vbroad vbroad_error vbroad_nb_transits grvs_flux grvs_flux_error grvs_mag grvs_mag_error grvs_mag_nb_transits external_apparent_grvs external_apparent_grvs_origin rvs_spec_sig_to_noise rv_time_duration rv_nb_stat_transits rv_min rv_max rv_amplitude rv_mean rv_median rv_median_error rv_mad rv_std_dev rv_skewness rv_kurtosis rv_abbe_value rv_interquartile_range rv_uwe rv_pc05 rv_pc95 rv_mean_of_errors rv_mean_ccf_max rv_nb_stat_transits_robust rv_min_robust rv_max_robust rv_amplitude_robust rv_mean_robust rv_median_robust rv_std_dev_robust rv_interquartile_range_robust rv_uwe_robust rv_pc05_robust rv_pc95_robust rv_mean_of_errors_robust rv_mean_ccf_max_robust vbroad_mean vbroad_mad vbroad_std_dev vbroad_pc05 vbroad_pc95 grvs_mag_mean grvs_mag_median grvs_mag_mad grvs_mag_std_dev grvs_mag_pc05 grvs_mag_pc95 grvs_mag_amplitude_robust grvs_mag_nb_stat_transits_robust
+1636464728270176265 2991678303464551808 True 0 False 194 True 0 """Gaia DR4 2991678303464551808""" 2285468476 True 76 False 0.0 0.0 53.422276 0.9827379 0.7476094 2 69 6 33 25.01136 0.0 "" 4.359232e-08 6500.0 4.0 -0.5 12.913357 111 0 6491.2036 4.2196 -0.6184 False True True 52.560467 2.5900292 48.378517 6.6990147 0.9629619 8.01574 122.25516 "" "" 0 3386.9846 49.944412 12.493934 0.016134681 63 12.473528 4 25.224487 1944.8729 69 -833.13385 93.39986 926.5337 40.56632 51.634937 16.198723 9.439696 107.36071 -8.155546 67.31642 0.99282414 13.459363 7.9266024 29.981281 72.22002 7.904656 0.11912434 67 25.09334 93.39986 68.30652 53.157276 51.634937 11.618883 12.862308 1.4919376 33.96934 72.2733 7.783378 0.12097322 "" "" "" "" "" 12.489518 12.493934 0.054955218 0.101221256 12.337433 12.648285 0.6564753 63

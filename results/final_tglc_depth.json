@@ -1,0 +1,13 @@
+{
+ "file": "HLSP\\hlsp_tglc_tess_ffi_gaiaid-2991678303464551808-s0006-cam2-ccd4_tess_v1_llc\\hlsp_tglc_tess_ffi_gaiaid-2991678303464551808-s0006-cam2-ccd4_tess_v1_llc.fits",
+ "cadence_min": 29.9995904528987,
+ "n_points": 75,
+ "n_transits": 2,
+ "depth_scale": 1.3385720520975701,
+ "depth_scale_err_formal": 0.1680836092714466,
+ "null_scale_sd": 0.24989890587737074,
+ "null_scale_mean": -0.017773369323565325,
+ "n_null": 161,
+ "depth_scale_err": 0.24989890587737074,
+ "adopted_depth_ppm": 11527.075420330271
+}

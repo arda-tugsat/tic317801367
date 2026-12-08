@@ -1,0 +1,4 @@
+ADQL identical to the frozen functions: True
+controls attempt 1 RuntimeError('controls: job ended in phase ABORTED: <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">\n<RESOURCE type="results">\n<INFO name="QUERY_STATUS" value="ERROR">\n(TAP) Can
+controls attempt 2 RuntimeError('controls: job ended in phase ABORTED: <VOTABLE version="1.2" xmlns="http://www.ivoa.net/xml/VOTable/v1.2">\n<RESOURCE type="results">\n<INFO name="QUERY_STATUS" value="ERROR">\n(TAP) Can
+exit 127

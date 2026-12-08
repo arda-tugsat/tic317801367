@@ -1,0 +1,68 @@
+class probabilities for the 11.62-d companion  (planet / brown dwarf / star)
+  K=joint | R=corr (741 pc) | gauss                                  K only: 8.6e-08 / 0.0092 / 0.9908   K + radius: 7.7e-08 / 0.00000 / 1.00000   mass 0.113 (0.105-0.122)
+  K=joint | R=corr (741 pc) | student_t4                             K only: 2.3e-03 / 0.0194 / 0.9782   K + radius: 2.1e-03 / 0.00000 / 0.99787   mass 0.113 (0.105-0.122)
+  K=joint | R=raw (779 pc) | gauss                                   K only: 8.6e-08 / 0.0092 / 0.9908   K + radius: 6.0e-08 / 0.00000 / 1.00000   mass 0.118 (0.110-0.128)
+  K=joint | R=raw (779 pc) | student_t4                              K only: 2.3e-03 / 0.0195 / 0.9782   K + radius: 1.7e-03 / 0.00000 / 0.99829   mass 0.118 (0.109-0.128)
+  K=prereg | R=corr (741 pc) | gauss                                 K only: 2.7e-10 / 0.0010 / 0.9990   K + radius: 2.2e-10 / 0.00000 / 1.00000   mass 0.117 (0.108-0.126)
+  K=prereg | R=corr (741 pc) | student_t4                            K only: 1.2e-03 / 0.0075 / 0.9913   K + radius: 1.0e-03 / 0.00000 / 0.99898   mass 0.117 (0.108-0.126)
+  K=prereg | R=raw (779 pc) | gauss                                  K only: 2.7e-10 / 0.0010 / 0.9990   K + radius: 1.4e-10 / 0.00000 / 1.00000   mass 0.122 (0.113-0.132)
+  K=prereg | R=raw (779 pc) | student_t4                             K only: 1.2e-03 / 0.0075 / 0.9913   K + radius: 6.5e-04 / 0.00000 / 0.99935   mass 0.122 (0.113-0.132)
+  K=prereg_target_jitter | R=corr (741 pc) | gauss                   K only: 3.7e-10 / 0.0011 / 0.9989   K + radius: 2.9e-10 / 0.00000 / 1.00000   mass 0.117 (0.108-0.126)
+  K=prereg_target_jitter | R=corr (741 pc) | student_t4              K only: 1.3e-03 / 0.0076 / 0.9911   K + radius: 1.1e-03 / 0.00000 / 0.99893   mass 0.117 (0.108-0.126)
+  K=prereg_target_jitter | R=raw (779 pc) | gauss                    K only: 3.8e-10 / 0.0011 / 0.9989   K + radius: 1.9e-10 / 0.00000 / 1.00000   mass 0.122 (0.113-0.132)
+  K=prereg_target_jitter | R=raw (779 pc) | student_t4               K only: 1.3e-03 / 0.0076 / 0.9911   K + radius: 6.7e-04 / 0.00000 / 0.99933   mass 0.122 (0.113-0.132)
+  K=robust_t | R=corr (741 pc) | gauss                               K only: 6.7e-05 / 0.0245 / 0.9755   K + radius: 6.9e-05 / 0.00000 / 0.99993   mass 0.114 (0.105-0.123)
+  K=robust_t | R=corr (741 pc) | student_t4                          K only: 6.6e-03 / 0.0362 / 0.9572   K + radius: 6.9e-03 / 0.00000 / 0.99309   mass 0.114 (0.105-0.123)
+  K=robust_t | R=raw (779 pc) | gauss                                K only: 6.7e-05 / 0.0244 / 0.9755   K + radius: 5.2e-05 / 0.00000 / 0.99995   mass 0.120 (0.110-0.130)
+  K=robust_t | R=raw (779 pc) | student_t4                           K only: 6.6e-03 / 0.0369 / 0.9564   K + radius: 5.3e-03 / 0.00000 / 0.99469   mass 0.119 (0.110-0.130)
+  K=spectra_CaT_template | R=corr (741 pc) | gauss                   K only: 1.2e-07 / 0.0050 / 0.9950   K + radius: 1.0e-07 / 0.00000 / 1.00000   mass 0.115 (0.106-0.125)
+  K=spectra_CaT_template | R=corr (741 pc) | student_t4              K only: 2.4e-03 / 0.0147 / 0.9829   K + radius: 2.1e-03 / 0.00000 / 0.99794   mass 0.115 (0.106-0.125)
+  K=spectra_CaT_template | R=raw (779 pc) | gauss                    K only: 1.2e-07 / 0.0051 / 0.9949   K + radius: 7.3e-08 / 0.00000 / 1.00000   mass 0.121 (0.111-0.131)
+  K=spectra_CaT_template | R=raw (779 pc) | student_t4               K only: 2.4e-03 / 0.0147 / 0.9829   K + radius: 1.4e-03 / 0.00000 / 0.99857   mass 0.121 (0.111-0.131)
+  K=spectra_leave_one_out | R=corr (741 pc) | gauss                  K only: 1.9e-06 / 0.0105 / 0.9895   K + radius: 1.8e-06 / 0.00000 / 1.00000   mass 0.115 (0.106-0.124)
+  K=spectra_leave_one_out | R=corr (741 pc) | student_t4             K only: 3.5e-03 / 0.0217 / 0.9748   K + radius: 3.3e-03 / 0.00000 / 0.99673   mass 0.114 (0.106-0.124)
+  K=spectra_leave_one_out | R=raw (779 pc) | gauss                   K only: 1.9e-06 / 0.0105 / 0.9895   K + radius: 1.3e-06 / 0.00000 / 1.00000   mass 0.120 (0.111-0.130)
+  K=spectra_leave_one_out | R=raw (779 pc) | student_t4              K only: 3.5e-03 / 0.0219 / 0.9746   K + radius: 2.4e-03 / 0.00000 / 0.99762   mass 0.120 (0.111-0.130)
+  K=outer_fixed/gaia_pipeline | R=corr (741 pc) | gauss              K only: 9.0e-08 / 0.0127 / 0.9873   K + radius: 8.8e-08 / 0.00000 / 1.00000   mass 0.112 (0.104-0.121)
+  K=outer_fixed/gaia_pipeline | R=corr (741 pc) | student_t4         K only: 2.4e-03 / 0.0231 / 0.9745   K + radius: 2.4e-03 / 0.00000 / 0.99760   mass 0.112 (0.104-0.121)
+  K=outer_fixed/gaia_pipeline | R=raw (779 pc) | gauss               K only: 9.1e-08 / 0.0127 / 0.9873   K + radius: 7.6e-08 / 0.00000 / 1.00000   mass 0.117 (0.109-0.127)
+  K=outer_fixed/gaia_pipeline | R=raw (779 pc) | student_t4          K only: 2.4e-03 / 0.0234 / 0.9743   K + radius: 2.0e-03 / 0.00000 / 0.99798   mass 0.117 (0.108-0.127)
+  K=outer_fixed/spectra_CaT | R=corr (741 pc) | gauss                K only: 7.9e-08 / 0.0061 / 0.9939   K + radius: 6.6e-08 / 0.00000 / 1.00000   mass 0.114 (0.106-0.124)
+  K=outer_fixed/spectra_CaT | R=corr (741 pc) | student_t4           K only: 2.2e-03 / 0.0158 / 0.9819   K + radius: 1.9e-03 / 0.00000 / 0.99806   mass 0.114 (0.106-0.124)
+  K=outer_fixed/spectra_CaT | R=raw (779 pc) | gauss                 K only: 7.9e-08 / 0.0062 / 0.9938   K + radius: 4.8e-08 / 0.00000 / 1.00000   mass 0.120 (0.111-0.129)
+  K=outer_fixed/spectra_CaT | R=raw (779 pc) | student_t4            K only: 2.2e-03 / 0.0159 / 0.9819   K + radius: 1.4e-03 / 0.00000 / 0.99857   mass 0.120 (0.111-0.129)
+  K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | gauss      K only: 2.5e-06 / 0.0127 / 0.9873   K + radius: 2.3e-06 / 0.00000 / 1.00000   mass 0.114 (0.105-0.123)
+  K=outer_fixed/spectra_leave_one_out | R=corr (741 pc) | student_t4 K only: 3.7e-03 / 0.0241 / 0.9723   K + radius: 3.5e-03 / 0.00000 / 0.99650   mass 0.114 (0.105-0.123)
+  K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | gauss       K only: 2.5e-06 / 0.0126 / 0.9874   K + radius: 1.7e-06 / 0.00000 / 1.00000   mass 0.119 (0.110-0.129)
+  K=outer_fixed/spectra_leave_one_out | R=raw (779 pc) | student_t4  K only: 3.7e-03 / 0.0240 / 0.9723   K + radius: 2.6e-03 / 0.00000 / 0.99735   mass 0.119 (0.110-0.129)
+summary (min / median / max over all 36 combinations): {"P_brown_dwarf_K_and_R": [4.4387422446889363e-10, 1.2590639296658024e-08, 2.471054176541053e-07], "P_planet_K_and_R": [1.3635760039832794e-10, 0.000362104134725429, 0.006912301489497597], "P_brown_dwarf_K_only": [0.0009950103965380788, 0.012695454867278843, 0.03692864445572161], "P_planet_K_only": [2.727584213978675e-10, 0.0006417137751324929, 0.006632112932494879], "mass_median_range": [0.11212751339192042, 0.12235985492803408]}
+mass from the radius alone [corr (741 pc)]: 0.115 (0.106-0.126) Msun; radius of a 0.075-Msun object at 1/3/8 Gyr: 0.097, 0.092, 0.091 Rsun vs measured 0.145 +- 0.008
+mass from the radius alone [raw (779 pc)]: 0.122 (0.112-0.134) Msun; radius of a 0.075-Msun object at 1/3/8 Gyr: 0.097, 0.092, 0.091 Rsun vs measured 0.152 +- 0.009
+
+fourth star, from Gaia's raw images (M_G of the F star = 3.50; BHAC15 3 Gyr):
+     120 mas =    89 au: brighter than dG 5.2 excluded -> stars above 0.53 Msun
+     180 mas =   133 au: brighter than dG 5.9 excluded -> stars above 0.45 Msun
+     255 mas =   189 au: brighter than dG 6.6 excluded -> stars above 0.36 Msun
+     300 mas =   222 au: brighter than dG 7.2 excluded -> stars above 0.28 Msun
+     345 mas =   256 au: brighter than dG 8.2 excluded -> stars above 0.19 Msun
+     495 mas =   367 au: brighter than dG 7.8 excluded -> stars above 0.22 Msun
+     645 mas =   478 au: brighter than dG 7.4 excluded -> stars above 0.27 Msun
+     750 mas =   556 au: brighter than dG 6.7 excluded -> stars above 0.35 Msun
+     800 mas =   593 au: brighter than dG 6.7 excluded -> stars above 0.34 Msun
+     900 mas =   667 au: brighter than dG 7.4 excluded -> stars above 0.26 Msun
+    1000 mas =   741 au: brighter than dG 7.9 excluded -> stars above 0.21 Msun
+    1250 mas =   926 au: brighter than dG 8.4 excluded -> stars above 0.18 Msun
+    1500 mas =  1112 au: brighter than dG 8.3 excluded -> stars above 0.18 Msun
+    2000 mas =  1482 au: brighter than dG 8.3 excluded -> stars above 0.18 Msun
+
+age sensitivity of the class probabilities (planet / brown dwarf / star), K + radius:
+  age prior gaia_flame   (prior P(age < 0.3 Gyr) = 0.000): brown dwarf min/median/max = 1.01e-07 / 2.96e-06 / 2.44e-05;  planet 1.4e-10 / 3.5e-04 / 6.9e-03;  posterior P(age < 0.3 Gyr) median 0.0006
+  age prior uniform      (prior P(age < 0.3 Gyr) = 0.042): brown dwarf min/median/max = 5.83e-05 / 1.02e-03 / 3.03e-03;  planet 1.4e-10 / 3.6e-04 / 6.9e-03;  posterior P(age < 0.3 Gyr) median 0.0335
+  age prior log_uniform  (prior P(age < 0.3 Gyr) = 0.374): brown dwarf min/median/max = 8.19e-04 / 1.15e-02 / 3.58e-02;  planet 1.8e-10 / 4.5e-04 / 7.8e-03;  posterior P(age < 0.3 Gyr) median 0.2268
+  BHAC15 radius (Rsun) of 0.060 / 0.075 / 0.090 / 0.115 Msun at 0.1, 0.2, 0.5, 1, 3 Gyr:
+      0.1 Gyr: 0.148 / 0.162 / 0.176 / 0.198
+      0.2 Gyr: 0.123 / 0.132 / 0.143 / 0.162
+      0.5 Gyr: 0.102 / 0.107 / 0.118 / 0.142
+      1.0 Gyr: 0.094 / 0.097 / 0.113 / 0.140
+      3.0 Gyr: 0.090 / 0.092 / 0.113 / 0.140
+written C:/Users/tugsat/Documents/Hermes Agent/projects/exoplanet-hunt/results/class_mc/dr4_night3_synthesis_seed5_Norig.json

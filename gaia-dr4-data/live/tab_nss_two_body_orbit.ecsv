@@ -1,0 +1,667 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: source_id
+#   datatype: int64
+#   description: Source Identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+#   - values: {'null': -9223372036854775808}
+# - name: arg_periastron
+#   unit: deg
+#   datatype: float64
+#   description: Argument of periastron
+#   meta: !!omap
+#   - {ucd: src.orbital.periastron}
+# - name: arg_periastron_error
+#   unit: deg
+#   datatype: float32
+#   description: Standard error of Argument of periastron
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.periastron}
+# - name: astrometric_jitter
+#   unit: mas
+#   datatype: float32
+#   description: Astrometric jitter term
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: astrometric_jitter_error
+#   unit: mas
+#   datatype: float32
+#   description: Astrometric jitter standard error
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: astrometric_n_good_obs_al
+#   datatype: int32
+#   description: Total astrometric CCD observations in AL actually used
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: astrometric_n_obs_al
+#   datatype: int32
+#   description: Total astrometric CCD observations in AL considered
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: a_thiele_innes
+#   unit: mas
+#   datatype: float64
+#   description: Thiele-Innes element A
+#   meta: !!omap
+#   - {ucd: phys.angSize}
+# - name: a_thiele_innes_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of Thiele-Innes element A
+#   meta: !!omap
+#   - {ucd: stat.error;phys.angSize}
+# - name: bic
+#   datatype: float32
+#   description: Bayesian Information Criterion
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: bit_index
+#   datatype: int64
+#   description: boolean mask for the fields in the correlation matrix
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+#   - values: {'null': -9223372036854775808}
+# - name: bootstrap_probability
+#   datatype: float32
+#   description: Probability of the period being robust to a bootstrap procedure
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: bp_rank
+#   datatype: float32
+#   description: Rank of the BP-band solution
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: b_thiele_innes
+#   unit: mas
+#   datatype: float64
+#   description: Thiele-Innes element B
+#   meta: !!omap
+#   - {ucd: phys.angSize}
+# - name: b_thiele_innes_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of Thiele-Innes element B
+#   meta: !!omap
+#   - {ucd: stat.error;phys.angSize}
+# - name: center_of_mass_velocity
+#   unit: km / s
+#   datatype: float64
+#   description: The velocity of the centre of mass
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt}
+# - name: center_of_mass_velocity_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of the velocity of the centre of mass
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt}
+# - name: conf_spectro_period
+#   datatype: float32
+#   description: The probability of the period for not being due to (gaussian white) noise.
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: correlations
+#   datatype: string
+#   description: Vector form of the upper triangle of the correlation matrix (column-major ordered)
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+#   subtype: float32[null]
+# - name: dec
+#   unit: deg
+#   datatype: float64
+#   description: Declination
+#   meta: !!omap
+#   - {ucd: pos.eq.dec;meta.main}
+# - name: dec_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of declination
+#   meta: !!omap
+#   - {ucd: stat.error;pos.eq.dec}
+# - name: eccentricity
+#   datatype: float64
+#   description: eccentricity
+#   meta: !!omap
+#   - {ucd: src.orbital.eccentricity}
+# - name: eccentricity_error
+#   datatype: float32
+#   description: Standard error of eccentricity
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.eccentricity}
+# - name: eclipse_duration_primary
+#   unit: d
+#   datatype: float64
+#   description: Duration of primary eclipse assuming spherical components
+#   meta: !!omap
+#   - {ucd: time.duration}
+# - name: eclipse_duration_secondary
+#   unit: d
+#   datatype: float64
+#   description: Duration of secondary eclipse assuming spherical components
+#   meta: !!omap
+#   - {ucd: time.duration}
+# - name: eclipse_time_primary
+#   unit: d
+#   datatype: float64
+#   description: Time of mid-eclipse of the primary by the secondary
+#   meta: !!omap
+#   - {ucd: time.crossing}
+# - name: eclipse_time_secondary
+#   unit: d
+#   datatype: float64
+#   description: Time of mid-eclipse of the secondary by the primary
+#   meta: !!omap
+#   - {ucd: time.crossing}
+# - name: ecosw
+#   datatype: float64
+#   description: Eccentricity times the cosinus of the argument of periastron
+#   meta: !!omap
+#   - {ucd: src.orbital.eccentricity}
+# - name: ecosw_error
+#   datatype: float32
+#   description: Standard error on ecosw
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.eccentricity}
+# - name: efficiency
+#   datatype: float32
+#   description: Efficiency of the solution
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: esinw
+#   datatype: float64
+#   description: Eccentricity times the sinus of the argument of periastron
+#   meta: !!omap
+#   - {ucd: src.orbital.eccentricity}
+# - name: esinw_error
+#   datatype: float32
+#   description: Standard error on esinw
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.eccentricity}
+# - name: fill_factor_primary
+#   datatype: float64
+#   description: Fill factor of primary
+#   meta: !!omap
+#   - {ucd: src.morph.param}
+# - name: fill_factor_primary_error
+#   datatype: float32
+#   description: Standard error of Fill factor of primary
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: fill_factor_secondary
+#   datatype: float64
+#   description: Fill factor of secondary
+#   meta: !!omap
+#   - {ucd: src.morph.param}
+# - name: fill_factor_secondary_error
+#   datatype: float32
+#   description: Standard error of Fill factor of secondary
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: flags
+#   datatype: int64
+#   description: Quality flag for the achieved NSS solution
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+#   - values: {'null': -9223372036854775808}
+# - name: flux_factor_cms_vim
+#   datatype: float64
+#   description: Fcms / Fg flux factor
+#   meta: !!omap
+#   - {ucd: phot.flux;arith.ratio}
+# - name: flux_factor_cms_vim_error
+#   datatype: float32
+#   description: Standard error of reference flux factor
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux}
+# - name: f_statistics
+#   datatype: float32
+#   description: An F-statistic between the solution chi-square and the variance of Vrads
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: f_thiele_innes
+#   unit: mas
+#   datatype: float64
+#   description: Thiele-Innes element F
+#   meta: !!omap
+#   - {ucd: phys.angSize}
+# - name: f_thiele_innes_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of Thiele-Innes element F
+#   meta: !!omap
+#   - {ucd: stat.error;phys.angSize}
+# - name: g_luminosity_ratio
+#   datatype: float32
+#   description: Ratio of the G-band luminosity of the secondary over the primary
+#   meta: !!omap
+#   - {ucd: phys.luminosity;arith.ratio}
+# - name: gof
+#   datatype: float32
+#   description: goodness of fit in the Hipparcos sense
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: g_rank
+#   datatype: float32
+#   description: Rank of the G-band solution
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: g_thiele_innes
+#   unit: mas
+#   datatype: float64
+#   description: Thiele-Innes element G
+#   meta: !!omap
+#   - {ucd: phys.angSize}
+# - name: g_thiele_innes_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of Thiele-Innes element G
+#   meta: !!omap
+#   - {ucd: stat.error;phys.angSize}
+# - name: highest_peaks_ratio
+#   datatype: string
+#   description: The ratio of two highest significant peaks in the peridogram
+#   meta: !!omap
+#   - {ucd: time.period;arith.ratio}
+#   subtype: float64[null]
+# - name: inclination
+#   unit: deg
+#   datatype: float64
+#   description: Orbital inclination
+#   meta: !!omap
+#   - {ucd: src.orbital.inclination}
+# - name: inclination_error
+#   unit: deg
+#   datatype: float32
+#   description: Standard error of Orbital inclination
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.inclination}
+# - name: largest_gap_in_phase
+#   datatype: float64
+#   description: The width of the largest gap in the phase
+#   meta: !!omap
+#   - {ucd: time.phase}
+# - name: mass_function
+#   unit: solMass
+#   datatype: string
+#   description: The spectroscopic mass function of the SB1 solution
+#   meta: !!omap
+#   - {ucd: phys.mass}
+#   subtype: float64[null]
+# - name: mass_ratio
+#   datatype: float64
+#   description: Mass ratio
+#   meta: !!omap
+#   - {ucd: phys.mass;arith.ratio}
+# - name: mass_ratio_error
+#   datatype: float32
+#   description: Standard error of Mass ratio
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: n_edge_observations
+#   datatype: int32
+#   description: The number of observations at the edge
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: n_significant_periods
+#   datatype: string
+#   description: The number of significant peaks in the peridogram
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   subtype: float64[null]
+# - name: n_sucessive_empty_bins
+#   datatype: int32
+#   description: The number of empty bins when splitting RV into bins
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: obj_func_value
+#   datatype: float32
+#   description: value of the objective function at the solution
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: original_solution_types
+#   datatype: string
+#   description: Original types of the solutions before combination
+#   meta: !!omap
+#   - {ucd: meta.record}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: parallax
+#   unit: mas
+#   datatype: float64
+#   description: Parallax
+#   meta: !!omap
+#   - {ucd: pos.parallax.trig}
+# - name: parallax_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of parallax
+#   meta: !!omap
+#   - {ucd: stat.error;pos.parallax.trig}
+# - name: period
+#   unit: d
+#   datatype: float64
+#   description: Orbital Period
+#   meta: !!omap
+#   - {ucd: time.period}
+# - name: period_error
+#   unit: d
+#   datatype: float32
+#   description: Standard error of Orbital Period
+#   meta: !!omap
+#   - {ucd: stat.error;time.period}
+# - name: phot_g_n_good_obs
+#   datatype: int32
+#   description: Total number of G photometry measurements actually used
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: phot_g_n_obs
+#   datatype: int32
+#   description: Total number of G photometry measurements considered
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: pmdec
+#   unit: mas / yr
+#   datatype: float64
+#   description: Proper motion in declination direction
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq.dec}
+# - name: pmdec_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Standard error of proper motion in declination direction
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm;pos.eq.dec}
+# - name: pmra
+#   unit: mas / yr
+#   datatype: float64
+#   description: Proper motion in right ascension direction
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq.ra}
+# - name: pmra_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Standard error of proper motion in right ascension direction
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm;pos.eq.ra}
+# - name: pos_ascending_node
+#   unit: deg
+#   datatype: float64
+#   description: Position angle of the ascending node
+#   meta: !!omap
+#   - {ucd: pos.posAng;src.orbital.node}
+# - name: pos_ascending_node_error
+#   unit: deg
+#   datatype: float32
+#   description: Standard error of the ascending node
+#   meta: !!omap
+#   - {ucd: stat.error;src.orbital.node}
+# - name: ra
+#   unit: deg
+#   datatype: float64
+#   description: Right ascension
+#   meta: !!omap
+#   - {ucd: pos.eq.ra;meta.main}
+# - name: ra_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of right ascension
+#   meta: !!omap
+#   - {ucd: stat.error;pos.eq.ra}
+# - name: ref_flux_g
+#   unit: kelectron / s
+#   datatype: float32
+#   description: Reference flux in the G band
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt}
+# - name: r_l1_point_sum
+#   datatype: float64
+#   description: L1-pointing radii of primary and secondary (in units of the semi-major axis)
+#   meta: !!omap
+#   - {ucd: phys.size.radius}
+# - name: r_pole_sum
+#   datatype: float64
+#   description: Sum of the polar radii of primary and secondary (in units of the semi-major axis)
+#   meta: !!omap
+#   - {ucd: phys.size.radius}
+# - name: rp_rank
+#   datatype: float32
+#   description: Rank of the RP-band solution
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: r_sphere_sum
+#   datatype: float64
+#   description: Sum of the radii of sphere having the same volume as the primary and secondary (in units of the semi-major axis
+#   meta: !!omap
+#   - {ucd: phys.size.radius}
+# - name: rv_n_good_obs_primary
+#   datatype: int32
+#   description: Total number of radial velocities actually used for the primary
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: rv_n_good_obs_secondary
+#   datatype: int32
+#   description: Total number of radial velocities actually used for the secondary in the case of SB2
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: rv_n_obs_primary
+#   datatype: int32
+#   description: Total number of radial velocities considered for the primary
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: rv_n_obs_secondary
+#   datatype: int32
+#   description: Total number of radial velocities considered for the secondary in the case of SB2
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: rv_used
+#   datatype: int32
+#   description: Availability and use of radial velocity
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+#   - values: {'null': -2147483648}
+# - name: rv_used_in_astrometry
+#   unit: km / s
+#   datatype: float32
+#   description: Assumed radial velocity of the source used in the astrometric solution
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+# - name: sb2_orth_corr_coeff
+#   datatype: float32
+#   description: The orthogonal correlation coefficient V2 vs V1
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: semi_amplitude_primary
+#   unit: km / s
+#   datatype: float64
+#   description: Semi-amplitude of the radial velocity curve for first component
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt}
+# - name: semi_amplitude_primary_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of semi-amplitude of the primary
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt}
+# - name: semi_amplitude_secondary
+#   unit: km / s
+#   datatype: float64
+#   description: The semiamplitude of the radial velocity curve for second component
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt}
+# - name: semi_amplitude_secondary_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of The semiamplitude of the radial velocity curve for second component
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt}
+# - name: semi_major_axis
+#   unit: mas
+#   datatype: float64
+#   description: Angular semi-major axis of the photocentre or of the variable component
+#   meta: !!omap
+#   - {ucd: src.orbital;phys.angSize.smajAxis}
+# - name: semi_major_axis_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of Angular semi-major axis of the photocentre or of the variable component
+#   meta: !!omap
+#   - {ucd: stat.error;phys.angSize.smajAxis}
+# - name: significance
+#   datatype: float32
+#   description: The significance of the solution (i.e. how worth keeping a model is)
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+#   - values: {'null': -9223372036854775808}
+# - name: solution_type
+#   datatype: string
+#   description: NSS model adopted
+#   meta: !!omap
+#   - {ucd: meta.note}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: subtype
+#   datatype: string
+#   description: NSS model sub-type
+#   meta: !!omap
+#   - {ucd: meta.note}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: temperature_primary
+#   unit: K
+#   datatype: float64
+#   description: Effective temperature of primary
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective}
+# - name: temperature_primary_error
+#   unit: K
+#   datatype: float32
+#   description: Standard error of effective temperature of primary
+#   meta: !!omap
+#   - {ucd: stat.error;phys.temperature.effective}
+# - name: temperature_ratio
+#   datatype: float64
+#   description: Ratio of the effective temperatures
+#   meta: !!omap
+#   - {ucd: phys.temperature;arith.ratio}
+# - name: temperature_ratio_definition
+#   datatype: int32
+#   description: Code defining which fitting scenario did apply to the effective temperature
+#   meta: !!omap
+#   - {ucd: meta.number}
+#   - values: {'null': -2147483648}
+# - name: temperature_ratio_error
+#   datatype: float32
+#   description: Standard error of the ratio of the effective temperatures
+#   meta: !!omap
+#   - {ucd: stat.error;phys.temperature}
+# - name: temperature_secondary
+#   unit: K
+#   datatype: float64
+#   description: Effective temperature of secondary
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective}
+# - name: temperature_secondary_error
+#   unit: K
+#   datatype: float32
+#   description: Standard error of effective temperature of secondary
+#   meta: !!omap
+#   - {ucd: stat.error;phys.temperature.effective}
+# - name: t_periastron
+#   unit: d
+#   datatype: float64
+#   description: Periastron epoch
+#   meta: !!omap
+#   - {ucd: time.epoch}
+# - name: t_periastron_error
+#   unit: d
+#   datatype: float32
+#   description: Standard error of Periastron epoch
+#   meta: !!omap
+#   - {ucd: stat.error;time.epoch}
+# - name: tuwe
+#   datatype: float32
+#   description: Transit unit-weight error
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: tuwe_uncertainty_rescaled
+#   datatype: int16
+#   description: Have the transit-binned uncertainties been multiplied by the TUWE?
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+#   - values: {'null': -32768}
+# - name: velocity_scan_angle_cosine1
+#   unit: km / s
+#   datatype: float64
+#   description: Fitted cosine value of the radial velocity scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_cosine1_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of fitted cosine value of the RV scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_cosine2
+#   unit: km / s
+#   datatype: float64
+#   description: Fitted cosine value of the radial velocity double scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_cosine2_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of fitted cosine value of the RV double scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_sine1
+#   unit: km / s
+#   datatype: float64
+#   description: Fitted sine value of the radial velocity scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_sine1_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of fitted sine value of the RV scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_sine2
+#   unit: km / s
+#   datatype: float64
+#   description: Fitted sine value of the radial velocity double scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# - name: velocity_scan_angle_sine2_error
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error of fitted sine value of the RV double scan angle model
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+# meta: !!omap
+# - {ID: result_S1796218254502}
+# - {name: result_S1796218254502}
+# schema: astropy-2.0
+source_id arg_periastron arg_periastron_error astrometric_jitter astrometric_jitter_error astrometric_n_good_obs_al astrometric_n_obs_al a_thiele_innes a_thiele_innes_error bic bit_index bootstrap_probability bp_rank b_thiele_innes b_thiele_innes_error center_of_mass_velocity center_of_mass_velocity_error conf_spectro_period correlations dec dec_error eccentricity eccentricity_error eclipse_duration_primary eclipse_duration_secondary eclipse_time_primary eclipse_time_secondary ecosw ecosw_error efficiency esinw esinw_error fill_factor_primary fill_factor_primary_error fill_factor_secondary fill_factor_secondary_error flags flux_factor_cms_vim flux_factor_cms_vim_error f_statistics f_thiele_innes f_thiele_innes_error g_luminosity_ratio gof g_rank g_thiele_innes g_thiele_innes_error highest_peaks_ratio inclination inclination_error largest_gap_in_phase mass_function mass_ratio mass_ratio_error n_edge_observations n_significant_periods n_sucessive_empty_bins obj_func_value original_solution_types parallax parallax_error period period_error phot_g_n_good_obs phot_g_n_obs pmdec pmdec_error pmra pmra_error pos_ascending_node pos_ascending_node_error ra ra_error ref_flux_g r_l1_point_sum r_pole_sum rp_rank r_sphere_sum rv_n_good_obs_primary rv_n_good_obs_secondary rv_n_obs_primary rv_n_obs_secondary rv_used rv_used_in_astrometry sb2_orth_corr_coeff semi_amplitude_primary semi_amplitude_primary_error semi_amplitude_secondary semi_amplitude_secondary_error semi_major_axis semi_major_axis_error significance solution_id solution_type subtype temperature_primary temperature_primary_error temperature_ratio temperature_ratio_definition temperature_ratio_error temperature_secondary temperature_secondary_error t_periastron t_periastron_error tuwe tuwe_uncertainty_rescaled velocity_scan_angle_cosine1 velocity_scan_angle_cosine1_error velocity_scan_angle_cosine2 velocity_scan_angle_cosine2_error velocity_scan_angle_sine1 velocity_scan_angle_sine1_error velocity_scan_angle_sine2 velocity_scan_angle_sine2_error
+2991678303464551808 330.61270745789705 65.40307 0.0 "" "" "" "" "" 0.0 127 0.9677419 "" "" "" 52.345730457233586 1.0912809 0.98128426 [0.29626649618148804,0.09123523533344269,-0.08206342905759811,-0.06738707423210144,-0.3261604905128479,0.18744587898254395,0.17127154767513275,-0.03426986187696457,0.0610378198325634,0.3337092101573944,0.16618934273719788,-0.07589522004127502,0.07730758190155029,0.32491135597229004,0.9911299347877502] "" "" 0.13713393403032306 0.16102001 "" "" "" "" "" "" 0.4636762 "" "" "" "" "" "" 0 "" "" 0.99999744 "" "" "" 1.9488363 "" "" "" [null,null] "" "" 0.08453105246481085 [0.0012114907149225473,null] "" "" 0 [1,0] 4 78.4227 """""" "" "" 11.613571698929244 0.005492135 "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" 62 0 68 0 "" "" "" 10.119121263464153 1.5612396 "" "" "" "" 6.481466 4329405996008423489 """SB1""" """Elliptical""" "" "" "" "" "" "" "" 0.7366635773940244 2.0585766 "" "" "" "" "" "" "" "" "" ""
+2991678303464551808 313.8537313392238 36.638977 0.020685228 "" 1045 1100 "" "" -356.7346 8191 "" "" "" "" "" "" "" [0.7916608452796936,0.4303397834300995,0.28917887806892395,-0.2601521909236908,-0.14062248170375824,-0.21848951280117035,-0.13901874423027039,-0.1661154329776764,-0.12537015974521637,0.34399062395095825,0.34100764989852905,0.2745397984981537,0.003778150537982583,0.12653610110282898,0.0910913497209549,0.8572381734848022,0.5190255045890808,0.36067646741867065,-0.2104131579399109,-0.16082507371902466,0.3061782717704773,0.04550886154174805,-0.17636866867542267,0.12435419857501984,0.11279921978712082,-0.029781827703118324,-0.1667121797800064,0.011840020306408405,-0.028148507699370384,0.12474952638149261,-0.11916932463645935,-0.044325586408376694,0.2895156443119049,0.23101986944675446,-0.061088018119335175,-0.16120557487010956,0.5759581923484802,0.8601246476173401,0.28758370876312256,-0.15334075689315796,-0.09508005529642105,0.09147713333368301,0.16453027725219727,-0.11934790760278702,0.13907486200332642,-0.18493351340293884,-0.04834985360503197,-0.10705433785915375,0.7467126250267029,0.4887406527996063,0.16848565638065338,-0.2700306177139282,0.1347920298576355,0.16125431656837463,0.05614441633224487,0.8558956384658813,0.5091492533683777,0.36019250750541687,-0.20128613710403442,-0.15676620602607727,0.30900442600250244,0.9992742538452148,0.034223347902297974,-0.06280304491519928,0.15151850879192352,-0.2587392330169678] -17.24890004719035 0.02063701 0.06432395957571735 0.042281613 "" "" "" "" "" "" 0.28037378 "" "" "" "" "" "" 0 "" "" "" "" "" "" 2.3084867 "" "" "" [] 73.89085360702786 1.3310304 "" [] "" "" "" [] "" 149.41542 """""" 1.2841602893874506 0.010540515 790.9547974685648 3.9636095 "" "" 6.127911431391408 0.0048579336 1.475366975029782 0.004555008 53.50380542626038 1.2760464 89.19579105713467 0.02532417 "" "" "" "" "" "" "" "" "" 1 "" "" "" "" "" "" 0.4325862887661128 0.009996893 43.27207 4329405996008423489 """Orbital""" """Elliptical""" "" "" "" "" "" "" "" 159.78005840735705 79.656685 0.8828496 0 "" "" "" "" "" "" "" ""

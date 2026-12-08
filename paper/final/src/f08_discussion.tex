@@ -1,0 +1,42 @@
+\headroom{7.5}
+\section{Discussion} \label{sec:discussion}
+
+\subsection{The system} \label{sec:kind}
+
+\target\ is a compact hierarchical triple: an F dwarf with a $0.1\,\msun$ M dwarf on an 11.62-day orbit and, most probably, a larger M dwarf \nAoutInt\,au away. The inner pair is of the kind studied by the EBLM project, in which an F or G dwarf is eclipsed by an M dwarf that contributes almost no light \citep{vonboetticher2019,davis2026}; such pairs are common impostors among transiting giant-planet candidates. Many eclipsing binaries have third bodies \citep{borkovits2016,czavalinga2023}, but \target\ could not appear in such samples: its eclipses were unknown and DR3 held no orbit for it. If the orbits revolve in the same sense, their tilt of \nImutMin--$\nImutUpHi^\circ$ is typical of triples with outer separations below about 50\,au \citep{tokovinin2017}. In compact triples with such tilts eclipses change on human time scales \citep{borkovits2022}, and \citet{duan2026} describe a 12-day binary whose eclipses stopped between 2021 and 2023. If the lengthening of the transits is confirmed, \target\ belongs to this group at an earlier and slower stage.
+
+\subsection{Weighing transiting companions with \gaia\ epoch velocities} \label{sec:why}
+
+From the light curve alone, Ab was a giant planet with a probability of \nPriGPcorr, a figure set by occurrence rates rather than by the data. The \nNrvGood\ RVS epochs exclude a planet without a new observation, because a semi-amplitude of several \kms\ is measurable at $G=\nGmag$ while a planet's is not; to exclude a brown dwarf as well, the radius and the age prior were needed (Section~\ref{sec:nature}). Two features of this case should carry over to other candidates with several dozen epochs. The test is most sensitive at the period and phase that the transits fix: the velocities alone do not single out the period (Section~\ref{sec:ksig}), but with the phase fixed the signal ranks above all controls. And at a signal-to-noise ratio of a few per spectral sample, a template that contains the noise of the spectrum being measured biases the amplitude towards zero (Section~\ref{sec:kexp}); a leave-one-out template avoids this. Catalogue orbits of \gaia\ have served this purpose before \citep{tarrants2023,schmidt2023}, and for \target\ the DR4 catalogue holds one as well (Section~\ref{sec:dr4data}). The epoch velocities extend the test to candidates for which the pipeline found no orbit, because the transits supply the period and phase that a blind search has to find; how many candidates this settles remains to be measured on a larger sample.
+
+\subsection{Limitations} \label{sec:limits}
+
+Only the two detection tests (Sections~\ref{sec:orbit} and \ref{sec:ksig}) and the dimming expected at the two \gaia\ visits of 2017 were fixed before the release; the rest of the analysis, including the reading of the velocity test as a rank, the classification of Ab and the tests of the alternatives, was designed with the data in hand, and its probabilities deserve less trust than their formal values suggest. Both detections rest on ranks among control stars, because both noise models failed the check that was fixed with them, and \nNctlRV\ controls cannot give a false-alarm probability below \nRVCfapSigned. The class probabilities of Ab and the probabilities of H2 and H3 scale with priors from occurrence rates. The velocities come from spectra with a signal-to-noise ratio of \nSpecSNR, so the mass of Ab is uncertain by \nMbPipeRelErr, and its eccentricity is unknown. The radius of Ab carries a systematic \nKtotPct\ from the modulation of the red dwarf and from the dilution correction, based on a Gaussian model of two stars; a model with the PRF of the mission and all catalogued neighbours raises it by \nPrfKpct. The age of the F star is poorly constrained, which matters for the brown-dwarf alternative. That B is faint is an inference from a prior, a colour test against stars near the Sun and an extinction estimated from neighbouring stars, and I have not tested whether B is itself double. The mutual inclination, and with it the precession and the end of the transits, rests on the astrometric inclination alone, and the change of the duration is a hint.
+
+\subsection{Follow-up} \label{sec:tests}
+
+Ten spectra at a resolving power of several tens of thousands, spread over two orbits, would measure $K$ to a few per cent, constrain the eccentricity, show a second set of lines if B is bright, and give the lithium content as a check on the age; a few more over two years would show the \nKoutPred\,\kms\ motion on the outer orbit. At $G=\nGmag$ this is within reach of 2--4-m telescopes. With $K$ and the radius at a few per cent, Ab would test the radii of stars near $0.1\,\msun$; at present it lies about one standard deviation above the eclipsing M dwarfs of similar mass \citep{davis2026}. Ground-based photometry can exclude the red dwarf, $\nMdSep''$ away, from the aperture, which removes the largest systematic error of the \tess\ durations; two durations measured alike, one now and one in 2030, would test the drift, which predicts \nFvDTgroundLo--\nFvDTgroundHi\,min between them. The transit lasts about four hours and the star is southern; Table~\ref{tab:pred} lists the next transits and those observable in full from Sutherland (SAAO). \gaia\ DR5, covering about ten years, will add velocities and constrain an acceleration of the centre of mass.
+
+\begingroup\setlength{\tabcolsep}{2.5pt}
+\begin{deluxetable}{cccccc}
+\tabletypesize{\footnotesize}
+\tablecaption{Coming transits of \target, from \nToday\label{tab:pred}}
+\tablehead{\colhead{Epoch} & \colhead{Mid-transit (UTC)} & \colhead{BJD$_{\rm TDB}$} & \colhead{$\sigma$} & \colhead{LTT} & \colhead{SAAO} \\[-9pt] & & & \colhead{(min)} & \colhead{(min)} & }
+\startdata
+\input{final/tab_pred.tex}
+\enddata
+\tablecomments{Upper block: the next six transits. Lower block: later transits observable in full from Sutherland, with the star more than $30^\circ$ above the horizon and the Sun more than $12^\circ$ below it. Epoch counts orbits from the epoch of Table~\ref{tab:transit}, and $\sigma$ is the uncertainty of that linear ephemeris. LTT is the light-travel-time shift predicted for the faint B relative to the linear ephemeris; it is not included in the listed times. UTC times are at the Earth.}
+\end{deluxetable}
+\endgroup
+
+\section{Conclusions} \label{sec:summary}
+
+% the list is set ragged right: in the narrow, indented lines of a column the long values (which may not break) would otherwise stretch the word spaces
+\begin{enumerate}\raggedright
+\item \target, an F dwarf at $\nDist\pm\nDistErr$\,pc, shows an 11.62-day transit of depth \nDepthPct\% in eight \tess\ sectors from 2018 to 2026, and \gaia\ observed one transit in 2017. The transiting body has $\nRbJ\pm\nRbJErr\,\rjup$, with a further systematic uncertainty of \nKtotPct.
+\item The epoch velocities of \gaia\ DR4 vary with the period and phase of the transits, with a semi-amplitude of $\nKfixPipe\pm\nKfixPipeErr$\,\kms\ and a false-alarm probability of at most \nRVCfap\ against \nNctlRV\ control stars. Two re-extractions from the same spectra agree, and the spectroscopic orbit of the catalogue, found in the same velocities without the transits, lies \nGsbDP\ standard deviations from the \tess\ period. The transiting companion has $\nMbPipe\pm\nMbPipeErr\,\msun$ and is a star with a probability of at least \nFvStarLogSys\ under every age prior tried.
+\item The epoch astrometry contains a \nPoutInt-day orbit, stronger than in any of \nNctlAst\ control stars; the catalogue pipeline finds it in the same positions. The third body has $\nMB\pm\nMBerr\,\msun$ at \nAout\,au if it is faint, which the prior, the transit times and above all the colour of the system favour, with a probability of about \nPfaint.
+\item The two orbital planes are inclined to each other by at least $\nImutMin\pm\nImutMinErr^\circ$. Three-body integrations predict a precession period of \nNodLo--\nNodHi\,yr and transits during \nFracEclLo--\nFracEclHi\ of each cycle. A lengthening of the transit is hinted at (\nBdotPreZ--\nBdotHarmZ\ standard deviations) and can be tested from the ground by 2030.
+\item No planet and no fourth star are detected.
+\end{enumerate}
+

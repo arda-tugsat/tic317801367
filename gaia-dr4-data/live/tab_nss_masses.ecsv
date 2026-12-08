@@ -1,0 +1,108 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: m1
+#   unit: solMass
+#   datatype: float32
+#   description: Primary mass
+#   meta: !!omap
+#   - {ucd: phys.mass}
+# - name: m1_lower
+#   unit: solMass
+#   datatype: float32
+#   description: Lower confidence level (16th percentile) of the primary mass
+#   meta: !!omap
+#   - {ucd: phys.mass;stat.value}
+# - name: m1_upper
+#   unit: solMass
+#   datatype: float32
+#   description: Upper confidence level (84th percentile) of the primary mass
+#   meta: !!omap
+#   - {ucd: phys.mass;stat.value}
+# - name: m2
+#   unit: solMass
+#   datatype: float32
+#   description: Secondary mass
+#   meta: !!omap
+#   - {ucd: phys.mass}
+# - name: m2_lower
+#   unit: solMass
+#   datatype: float32
+#   description: Lower confidence level (16th percentile) of the secondary mass
+#   meta: !!omap
+#   - {ucd: phys.mass;stat.value}
+# - name: m2_upper
+#   unit: solMass
+#   datatype: float32
+#   description: Upper confidence level (84th percentile) of the secondary mass
+#   meta: !!omap
+#   - {ucd: phys.mass;stat.value}
+# - name: fluxratio
+#   datatype: float32
+#   description: Flux ratio of the secondary to the primary in the G-band
+#   meta: !!omap
+#   - {ucd: phys.luminosity;arith.ratio}
+# - name: fluxratio_lower
+#   datatype: float32
+#   description: Lower value of the flux ratio
+#   meta: !!omap
+#   - {ucd: stat.value;phys.luminosity;arith.ratio}
+# - name: fluxratio_upper
+#   datatype: float32
+#   description: Upper value of the flux ratio
+#   meta: !!omap
+#   - {ucd: stat.value;phys.luminosity;arith.ratio}
+# - name: combination_method
+#   datatype: string
+#   description: Combination of NSS solutions used
+#   meta: !!omap
+#   - {ucd: meta.code}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: m1_ref
+#   datatype: string
+#   description: Reference for the primary mass
+#   meta: !!omap
+#   - {ucd: meta.record}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: flag
+#   datatype: string
+#   description: Flag
+#   meta: !!omap
+#   - {ucd: meta.record}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: exoplanet_candidate_hrd_proba
+#   datatype: float32
+#   description: Exoplanet candidate mass range probability
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: lowmass_candidate_hrd_proba
+#   datatype: float32
+#   description: Brown dwarf candidate mass limit probability
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: correlations
+#   datatype: string
+#   description: correlations
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+#   subtype: float64[null]
+# schema: astropy-2.0
+solution_id source_id m1 m1_lower m1_upper m2 m2_lower m2_upper fluxratio fluxratio_lower fluxratio_upper combination_method m1_ref flag exoplanet_candidate_hrd_proba lowmass_candidate_hrd_proba correlations
+4329405996008407073 2991678303464551808 1.3486675 1.2533449 1.4399644 "" 0.2505754 0.27716202 "" 0.0 "" """ORBITAL_M1""" """MultipleLower""" """M""" "" "" ""
+4329405996008407073 2991678303464551808 1.2185265 1.1304463 1.2994937 "" 0.10736519 "" "" "" "" """SB1_M1""" """FLAME_GSPPHOT""" """""" "" "" ""

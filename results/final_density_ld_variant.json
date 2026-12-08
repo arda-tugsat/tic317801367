@@ -1,0 +1,97 @@
+{
+ "N": 2000000,
+ "branches": {
+  "corr": {
+   "fixed": {
+    "ld": [
+     0.22,
+     0.31
+    ],
+    "third_light_rho_factor": 1.2824814800503688,
+    "third_light_rho_factor_recomputed": 1.2824814800503688,
+    "rho_fit_under_H1": 1.2033052980603922,
+    "LR": 1.01379580799121,
+    "LR_K_k_only": 0.9124375394879645
+   },
+   "free": {
+    "ld": [
+     0.464123133997341,
+     0.14988550123290278
+    ],
+    "third_light_rho_factor": 1.2818328699898476,
+    "third_light_rho_factor_recomputed": 1.2818328699898476,
+    "rho_fit_under_H1": 1.430650511279477,
+    "LR": 0.9784841200620732,
+    "LR_K_k_only": 0.8340933072585504,
+    "factor_vs_fixed": 0.9651688361198639,
+    "LR_K_k_rho": 0.9699052229101993,
+    "P_H1_adopted_choices": 0.008461328473132785
+   },
+   "prior": {
+    "ld": [
+     0.23867717991304188,
+     0.32150566479943843
+    ],
+    "third_light_rho_factor": 1.2805055872458577,
+    "third_light_rho_factor_recomputed": 1.2805055872458577,
+    "rho_fit_under_H1": 1.2389586644624908,
+    "LR": 0.994867464579582,
+    "LR_K_k_only": 0.8875106587263357,
+    "factor_vs_fixed": 0.9813292348790299,
+    "LR_K_k_rho": 0.9861449258246021,
+    "P_H1_adopted_choices": 0.008601782912490625
+   }
+  },
+  "raw": {
+   "fixed": {
+    "ld": [
+     0.22,
+     0.31
+    ],
+    "third_light_rho_factor": 1.27188668276785,
+    "third_light_rho_factor_recomputed": 1.27188668276785,
+    "rho_fit_under_H1": 1.1933645886620547,
+    "LR": 1.724609471526898,
+    "LR_K_k_only": 1.4327741998227226
+   },
+   "free": {
+    "ld": [
+     0.464123133997341,
+     0.14988550123290278
+    ],
+    "third_light_rho_factor": 1.2712628931117025,
+    "third_light_rho_factor_recomputed": 1.2712628931117025,
+    "rho_fit_under_H1": 1.4188533861011765,
+    "LR": 1.562484569440482,
+    "LR_K_k_only": 1.2708883975153173,
+    "factor_vs_fixed": 0.9059932670189517,
+    "LR_K_k_rho": 1.546015589926268,
+    "P_H1_adopted_choices": 0.030863235191086746
+   },
+   "prior": {
+    "ld": [
+     0.23867717991304188,
+     0.32150566479943843
+    ],
+    "third_light_rho_factor": 1.2699950100660409,
+    "third_light_rho_factor_recomputed": 1.2699950100660409,
+    "rho_fit_under_H1": 1.228789110502602,
+    "LR": 1.6650594847475328,
+    "LR_K_k_only": 1.3854052606364338,
+    "factor_vs_fixed": 0.9654704512746053,
+    "LR_K_k_rho": 1.6475093398817346,
+    "P_H1_adopted_choices": 0.03282285987572428
+   }
+  }
+ },
+ "H2_light_conserving": {
+  "LR_stored": 0.20503305642361877,
+  "LR_without_m_recomputed": 0.2082441241082916,
+  "LR_with_m_recomputed": 0.18373166171890737,
+  "factor": 0.8822897765094337,
+  "LR_fixed": 0.18089856952904074,
+  "P_without_colour_before": 0.0020860645773890484,
+  "P_without_colour": 0.0018409655009234917,
+  "LR_K_alone": 0.8757359636448842
+ }
+}

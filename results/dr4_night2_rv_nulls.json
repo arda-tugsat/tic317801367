@@ -1,0 +1,38 @@
+{
+ "prereg (quadratic trend)": {
+  "K": 9.387259499579184,
+  "sigma_K": 1.3672600282112823,
+  "z": 6.865745583054939,
+  "null_wrongP_raw_sd": 1.9638583049189804,
+  "null_wrongP_after_removing_signal_sd": 1.1338639297372801,
+  "null_wrongP_after_removal_maxabs": 3.7981093455232093,
+  "null_white_synthetic_sd": 1.0163309427494265,
+  "null_synthetic_with_signal_sd": 1.7996401497433214,
+  "perm_n": 200000,
+  "perm_n_ge": 0,
+  "perm_p_upper": 4.9999750001249995e-06,
+  "perm_K_max": 7.806955189881284,
+  "perm_K_sd": null,
+  "resid_kurtosis": 3.506601428444501,
+  "chi2": 68.94042128430897,
+  "dof": 60
+ },
+ "joint (outer orbit)": {
+  "K": 8.161970973419288,
+  "sigma_K": 1.37720056770056,
+  "z": 5.926494052385489,
+  "null_wrongP_raw_sd": 1.6206312871316912,
+  "null_wrongP_after_removing_signal_sd": 0.9881859074412416,
+  "null_wrongP_after_removal_maxabs": 3.333078659715944,
+  "null_white_synthetic_sd": 0.9541509954485615,
+  "null_synthetic_with_signal_sd": 1.5798135363155068,
+  "perm_n": 200000,
+  "perm_n_ge": 0,
+  "perm_p_upper": 4.9999750001249995e-06,
+  "perm_K_max": 7.026222648850514,
+  "perm_K_sd": null,
+  "resid_kurtosis": 6.680137881160247,
+  "chi2": 68.92756415419859,
+  "dof": 61
+ }
+}

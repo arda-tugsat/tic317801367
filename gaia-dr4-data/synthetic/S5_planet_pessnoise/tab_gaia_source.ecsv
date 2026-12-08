@@ -1,0 +1,16 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: source_id, datatype: int64}
+# - {name: ruwe, datatype: float64}
+# - {name: astrometric_excess_noise, datatype: float64}
+# - {name: parallax, datatype: float64}
+# - {name: pmra, datatype: float64}
+# - {name: pmdec, datatype: float64}
+# - {name: phot_g_mean_mag, datatype: float64}
+# - {name: radial_velocity, datatype: float64}
+# - {name: rv_nb_transits, datatype: int32}
+# - {name: external_apparent_grvs, datatype: float64}
+# schema: astropy-2.0
+source_id ruwe astrometric_excess_noise parallax pmra pmdec phot_g_mean_mag radial_velocity rv_nb_transits external_apparent_grvs
+2991678303464551808 nan nan 1.379 1.5 6.1 13.0735 55.6 74 12.47

@@ -1,0 +1,161 @@
+{
+ "injected_ppm": 250.0,
+ "phases": [
+  0.5,
+  0.1825,
+  0.3,
+  0.7
+ ],
+ "dur_ratios": [
+  1.0
+ ],
+ "sectors": {
+  "6": {
+   "filter_actions": 0,
+   "runs": {
+    "0.5|1.0": {
+     "early": 1.1444129193916364,
+     "late": 1.3434415515245062,
+     "ratio": 0.8518516626889969
+    },
+    "0.1825|1.0": {
+     "early": 0.5863845703592259,
+     "late": 0.7379364215608154,
+     "ratio": 0.7946274953050279
+    },
+    "0.3|1.0": {
+     "early": 0.7334858091417484,
+     "late": 0.9303354996212068,
+     "ratio": 0.7884099977270488
+    },
+    "0.7|1.0": {
+     "early": 0.446968704383143,
+     "late": 0.6300767388351605,
+     "ratio": 0.7093877250721331
+    }
+   }
+  },
+  "33": {
+   "filter_actions": 0,
+   "runs": {
+    "0.5|1.0": {
+     "early": 0.7932639582720239,
+     "late": 0.986197634271002,
+     "ratio": 0.8043661135512712
+    },
+    "0.1825|1.0": {
+     "early": 1.0214382895526464,
+     "late": 1.2158960784613375,
+     "ratio": 0.8400703873025326
+    },
+    "0.3|1.0": {
+     "early": 0.14239503164931377,
+     "late": 0.9894955788942524,
+     "ratio": 0.14390668810106078
+    },
+    "0.7|1.0": {
+     "early": 0.7528781511289396,
+     "late": 0.9282912772052834,
+     "ratio": 0.8110365459810814
+    }
+   }
+  },
+  "107": {
+   "filter_actions": 0,
+   "runs": {
+    "0.5|1.0": {
+     "early": 0.40154152854944636,
+     "late": 0.8707647622993835,
+     "ratio": 0.46113663062009586
+    },
+    "0.1825|1.0": {
+     "early": 0.4311868543597383,
+     "late": 1.4394035234245042,
+     "ratio": 0.2995593989751365
+    },
+    "0.3|1.0": {
+     "early": 0.5514499001298994,
+     "late": 0.8043391921913712,
+     "ratio": 0.6855937215088439
+    },
+    "0.7|1.0": {
+     "early": 0.6412814327649048,
+     "late": 0.8206548812820476,
+     "ratio": 0.7814264526923655
+    }
+   }
+  },
+  "108": {
+   "filter_actions": 0,
+   "runs": {
+    "0.5|1.0": {
+     "early": 0.54885047375602,
+     "late": 1.1527500755764448,
+     "ratio": 0.47612269596387713
+    },
+    "0.1825|1.0": {
+     "early": 0.5685193236942847,
+     "late": 0.7433231416688622,
+     "ratio": 0.7648346887436883
+    },
+    "0.3|1.0": {
+     "early": 0.7271209834067347,
+     "late": 0.8062133414382863,
+     "ratio": 0.901896490709952
+    },
+    "0.7|1.0": {
+     "early": 0.6807247054053018,
+     "late": 0.8444573910533277,
+     "ratio": 0.8061090027955169
+    }
+   }
+  }
+ },
+ "note": "EXPLORATORY (2026-12-04, after the third referee round; NOT pre-registered).\n\nThe search for a secondary eclipse (src/secondary_eclipse.py, first analysis) and its injection test (src/occ_injection.py) start,\nfor the four 2-min sectors, from results/apA_317801367_s*.npz. Those light curves were already flattened by src/two_aperture.py\n(0.75-d Savitzky-Golay filter, only the TRANSIT masked). A real occultation at another phase went through that filter; the\ninjected occultations of occ_injection.py did not, because they were added afterwards. This script measures what the filter\nremoves: the occultation is injected into the raw aperture sums (live/night2_raw_lcs.npz, which reproduce the stored light curves\nexactly, see night3_excess_null.py), the stored reduction is repeated, and the result goes through the identical preparation and\namplitude fit of occ_injection.py. \"late\" = injection after the first flattening (what the first analysis did).\nThe 200-s sectors were never pre-flattened, so their calibration stands.",
+ "weight_of_2min_sectors": 0.5923048841127356,
+ "summary": {
+  "r1.0": {
+   "by_phase": {
+    "0.5": {
+     "two_min": 0.6810025000331724,
+     "all_sectors": 0.8110562227498957
+    },
+    "0.1825": {
+     "two_min": 0.7139299864541759,
+     "all_sectors": 0.8305593337786119
+    },
+    "0.3": {
+     "two_min": 0.6339357394456477,
+     "all_sectors": 0.7831783505745401
+    },
+    "0.7": {
+     "two_min": 0.7712891943961167,
+     "all_sectors": 0.8645334727914615
+    }
+   },
+   "ratio_two_min_mean": 0.7000393550822781,
+   "ratio_all_mean": 0.8223318449736272,
+   "ratio_all_min": 0.7831783505745401,
+   "ratio_all_max": 0.8645334727914615,
+   "recovery_first_analysis": 0.9593122410630535,
+   "recovery_corrected": 0.7888730050991658,
+   "recovery_corrected_phase_0p5": 0.7780561626743375
+  }
+ },
+ "two_min_recovery_raw_by_phase": {
+  "r1.0": {
+   "0.5": 0.7819715621119535,
+   "0.1825": 0.6664058692362956,
+   "0.3": 0.549810907854919,
+   "0.7": 0.6154187912766894
+  }
+ },
+ "two_min_recovery_late_by_phase": {
+  "r1.0": {
+   "0.5": 1.1245810448514935,
+   "0.1825": 0.981714429148918,
+   "0.3": 0.893526161928914,
+   "0.7": 0.7911967640724716
+  }
+ }
+}

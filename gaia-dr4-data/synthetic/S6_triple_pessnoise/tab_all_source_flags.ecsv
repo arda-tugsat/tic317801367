@@ -1,0 +1,10 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: source_id, datatype: int64}
+# - {name: has_epoch_rv, datatype: bool}
+# - {name: has_epoch_astrometry, datatype: bool}
+# - {name: non_single_star, datatype: int32}
+# schema: astropy-2.0
+source_id has_epoch_rv has_epoch_astrometry non_single_star
+2991678303464551808 True True 0

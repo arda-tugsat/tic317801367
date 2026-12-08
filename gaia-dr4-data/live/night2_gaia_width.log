@@ -1,0 +1,20 @@
+windows 961, width scatter per window 0.0368; second moment of the mean profile (within +-300 mas) 5957 mas^2 (sigma 77.2 mas)
+REAL: {"n_transits": 125, "sd_per_transit": 0.017909280672783686, "amp": 0.0017459121552404078, "pa_of_widest_deg": 129.33892830760539, "null_median": 0.002857777009892299, "null_95": 0.006220541427899335, "null_99p7": 0.008674152813229342, "p": 0.772, "coeff": [-0.0003427664005063055, -0.0017119347091814445]}
+  injection {"s_mas": 40.0, "f": 0.03, "theta": 30.0, "fs2_mas2": 45.24460363842021, "amp": 0.001407719056638172, "pa_of_widest_deg": 15.5886978822778, "p": 0.83, "amp_per_fs2": 3.111352389973827e-05}
+  injection {"s_mas": 40.0, "f": 0.1, "theta": 120.0, "fs2_mas2": 132.23140495867767, "amp": 0.007921631101573689, "pa_of_widest_deg": 121.78705245221636, "p": 0.006666666666666667, "amp_per_fs2": 5.990733520565103e-05}
+  injection {"s_mas": 60.0, "f": 0.03, "theta": 75.0, "fs2_mas2": 101.80035818644548, "amp": 0.004387973741294352, "pa_of_widest_deg": 85.82776919677349, "p": 0.23333333333333334, "amp_per_fs2": 4.3103716130918316e-05}
+  injection {"s_mas": 25.0, "f": 0.1, "theta": 160.0, "fs2_mas2": 51.652892561983464, "amp": 0.004535253745943027, "pa_of_widest_deg": 155.2897640308723, "p": 0.17666666666666667, "amp_per_fs2": 8.780251252145702e-05}
+  injection {"s_mas": 80.0, "f": 0.02, "theta": 10.0, "fs2_mas2": 123.02960399846212, "amp": 0.004323825531180331, "pa_of_widest_deg": 0.47278776235989567, "p": 0.21666666666666667, "amp_per_fs2": 3.5144594395625135e-05}
+  injection {"s_mas": 60.0, "f": 0.01, "theta": 50.0, "fs2_mas2": 35.29065777864915, "amp": 0.0005825990948221496, "pa_of_widest_deg": 74.97300374956191, "p": 0.9833333333333333, "amp_per_fs2": 1.650859268411319e-05}
+calibration: width amplitude = 4.310e-05 x f s^2[mas^2];  observed amplitude 0.00175 (p = 0.7720) = f s^2 of 40.5 mas^2;  99.7 % null level -> f s^2 < 201.2 mas^2
+   separation  15 mas (  11 au): flux ratio < 0.8944  (delta G > 0.1 mag)
+   separation  20 mas (  15 au): flux ratio < 0.5031  (delta G > 0.7 mag)
+   separation  30 mas (  22 au): flux ratio < 0.2236  (delta G > 1.6 mag)
+   separation  40 mas (  30 au): flux ratio < 0.1258  (delta G > 2.3 mag)
+   separation  50 mas (  37 au): flux ratio < 0.0805  (delta G > 2.7 mag)
+   separation  60 mas (  44 au): flux ratio < 0.0559  (delta G > 3.1 mag)
+   separation  80 mas (  59 au): flux ratio < 0.0314  (delta G > 3.8 mag)
+
+real	0m30.326s
+user	0m0.000s
+sys	0m0.030s

@@ -1,0 +1,27 @@
+Warning: 29% (5976/20656) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 27% (5286/19702) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+S6: 940 30-min bins, fracA 0.87, rms 7552 ppm
+S33: 1117 30-min bins, fracA 0.79, rms 22988 ppm
+S107: 958 30-min bins, fracA 0.65, rms 9905 ppm
+S108: 942 30-min bins, fracA 0.83, rms 6684 ppm
+{
+ "alpha_beam": 0.7571272954848887,
+ "A_beam_expected_star_ppm": 84.82665564837673,
+ "A_beam_fit_ppm": 1176.3012729114325,
+ "A_beam_formal_err_ppm": 150.34422647988305,
+ "A_ref_fit_ppm": 826.805722905091,
+ "A_ell_fit_ppm": 134.2325722447165,
+ "bin_rms_ppm": 2211.6367680854773,
+ "null_sd_ppm": 2570.0450175398046,
+ "null_n": 278,
+ "z_emp": 0.4576967581826469,
+ "injection_recovered_ppm": [
+  84.35388969879523,
+  84.35388969879523,
+  84.35388969879523,
+  84.35388969879523,
+  84.35388969879523
+ ],
+ "recovery_fraction": 0.9944266817314924,
+ "lnLR_star_vs_planet": 0.014483860016367256
+}

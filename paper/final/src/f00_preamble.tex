@@ -1,0 +1,49 @@
+\documentclass[twocolumn,twocolappendix]{aastex631}
+\usepackage{amsmath}
+\usepackage{array}
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\tess}{\textit{TESS}}
+\newcommand{\gaia}{\textit{Gaia}}
+\newcommand{\rjup}{R_{\rm J}}
+\newcommand{\mjup}{M_{\rm J}}
+\newcommand{\rearth}{R_\oplus}
+\newcommand{\rsun}{R_\odot}
+\newcommand{\msun}{M_\odot}
+\newcommand{\target}{TIC~317801367}
+\newcommand{\mdwarf}{TIC~317801371}
+\newcommand{\kms}{km\,s$^{-1}$}
+\newcommand{\dmu}{\Delta\mu}
+\input{final/numbers.tex}
+\input{final/numbers_new.tex}
+% aastex631 numbers the acknowledgments whenever lineno's internallinenumbers exists; this preprint has no line numbers
+\AtBeginDocument{\expandafter\let\csname internallinenumbers\endcsname\relax}
+% aastex631 sets the acknowledgments in one unbreakable box, which leaves a half-empty column before the references; let the box break
+\makeatletter
+\def\endacknowledgments{\egroup\unvbox\ackbox\vskip6pt}
+\makeatother
+
+% ragged column bottoms: aastex631 stretches the white space above headings to fill each column, which leaves gaps inside the text
+\makeatletter\def\raggedcolumn@sw#1#2{#1}\makeatother
+\AtBeginDocument{\raggedbottom}
+% aastex631 ends every deluxetable with \null (needed only for tables that run over several pages); for a floating table that is an empty line in the text
+\usepackage{etoolbox}
+\patchcmd{\enddeluxetable}{\null}{}{}{\errmessage{patch of enddeluxetable failed}}
+\patchcmd{\enddeluxetable}{\vspace*{24pt}}{\vspace*{6pt}}{}{\errmessage{patch of the space below tables failed}}
+\expandafter\patchcmd\csname enddeluxetable*\endcsname{\null}{}{}{\errmessage{patch of enddeluxetable* failed}}
+
+% line breaks: no break inside a value at a relation or operator sign, none after the dash of a range, and no paragraph that ends
+% with a hyphenated fragment
+\relpenalty=10000 \binoppenalty=10000 \exhyphenpenalty=10000 \finalhyphendemerits=10000
+\AtBeginDocument{\relpenalty=10000 \binoppenalty=10000 \exhyphenpenalty=10000 \finalhyphendemerits=10000}
+% the space around binary operators (the +- of every value) is fixed: with TeX's default it shrinks to nothing in tight lines
+\medmuskip=3mu \AtBeginDocument{\medmuskip=3mu}
+
+% a heading that would start within the last lines of a column goes to the next column
+% (the penalty makes TeX carry out a column break that is already due; without it the test can see a column that is overfull by the
+% last lines of the paragraph, and the break then lands after those lines, at the top of the next column)
+\newcommand{\headroom}[1]{\par\penalty0\relax\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\baselineskip \newpage\fi}
+% every section and subsection heading asks for room first, so that none is left with fewer than about five lines under it at the
+% foot of a column; a section heading that is followed at once by a subsection heading has an explicit \headroom{7.5} in the source
+\AtBeginDocument{\let\origsection\section \let\origsubsection\subsection
+  \renewcommand{\section}{\headroom{7}\origsection}\renewcommand{\subsection}{\headroom{5}\origsubsection}}
+

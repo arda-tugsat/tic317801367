@@ -1,0 +1,531 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: num_segments
+#   datatype: int16
+#   description: Number of segments
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: segments_start_time
+#   unit: d
+#   datatype: string
+#   description: Times at which segments start
+#   meta: !!omap
+#   - {ucd: meta.dataset;time.start}
+#   - {utype: 'stc:AstroCoords.Time.TimeInstant'}
+#   subtype: float64[null]
+# - name: segments_end_time
+#   unit: d
+#   datatype: string
+#   description: Times at which segments end
+#   meta: !!omap
+#   - {ucd: meta.dataset;time.end}
+#   - {utype: 'stc:AstroCoords.Time.TimeInstant'}
+#   subtype: float64[null]
+# - name: segments_colour_mag_intercept
+#   datatype: string
+#   description: Colour-Magnitude Intercept in segments
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_colour_mag_intercept_error
+#   datatype: string
+#   description: Colour-Magnitude Intercept uncertainty in segments
+#   meta: !!omap
+#   - {ucd: stat.error;stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_colour_mag_slope
+#   datatype: string
+#   description: Colour-Magnitude Slope in segments
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_colour_mag_slope_error
+#   datatype: string
+#   description: Colour-Magnitude Slope uncertainty in segments
+#   meta: !!omap
+#   - {ucd: stat.error;stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_correlation_coefficient
+#   datatype: string
+#   description: Correlation coefficient in segments
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+#   subtype: float32[null]
+# - name: segments_correlation_significance
+#   datatype: string
+#   description: Correlation coefficient significance in segments
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+#   subtype: float32[null]
+# - name: num_outliers
+#   datatype: int16
+#   description: Number of outliers
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: outliers_time
+#   unit: d
+#   datatype: string
+#   description: Times at which outliers occurs
+#   meta: !!omap
+#   - {ucd: meta.dataset;time}
+#   - {utype: 'stc:AstroCoords.Time.TimeInstant'}
+#   subtype: float64[null]
+# - name: segments_rotation_period
+#   unit: d
+#   datatype: string
+#   description: Rotation period in segment
+#   meta: !!omap
+#   - {ucd: phys.veloc.rotat;time.period}
+#   subtype: float64[null]
+# - name: segments_rotation_period_error
+#   unit: d
+#   datatype: string
+#   description: Rotation period uncertainty in segment
+#   meta: !!omap
+#   - {ucd: stat.error;phys.veloc.rotat;time.period}
+#   subtype: float32[null]
+# - name: segments_rotation_period_fap
+#   datatype: string
+#   description: FAP on rotation period in segment
+#   meta: !!omap
+#   - {ucd: stat.probability}
+#   subtype: float32[null]
+# - name: best_rotation_period
+#   unit: d
+#   datatype: float64
+#   description: Best rotation period
+#   meta: !!omap
+#   - {ucd: phys.veloc.rotat;time.period}
+# - name: best_rotation_period_error
+#   unit: d
+#   datatype: float32
+#   description: Error on best rotation period
+#   meta: !!omap
+#   - {ucd: stat.error;phys.veloc.rotat;time.period}
+# - name: best_rotation_period_fap
+#   datatype: float64
+#   description: Fap associated with the best rotation period
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: num_valid_segments
+#   datatype: int16
+#   description: Number of segments considered valid for deriving the best rotation period
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: min_fit_amplitude
+#   unit: mag
+#   datatype: float32
+#   description: Minimum amplitude among all sinusoids fitted to individual segments
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.min}
+# - name: max_fit_amplitude
+#   unit: mag
+#   datatype: float32
+#   description: Maximum amplitude among all sinusoids fitted to individual segments
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.max}
+# - name: mean_fit_amplitude
+#   unit: mag
+#   datatype: float32
+#   description: Mean amplitude among all sinusoids fitted to individual segments
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.mean}
+# - name: min_chi_square
+#   datatype: float32
+#   description: Minimum value of the chi-square statistics among all segments
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2;stat.min}
+# - name: max_chi_square
+#   datatype: float32
+#   description: Maximum value of the chi-square statistics  among all valid segments
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2;stat.max}
+# - name: min_phase_coverage
+#   datatype: float32
+#   description: Minimum phase coverage among all valid segments
+#   meta: !!omap
+#   - {ucd: time.phase;stat.min}
+# - name: max_phase_coverage
+#   datatype: float32
+#   description: Maximum phase coverage among all valid segments
+#   meta: !!omap
+#   - {ucd: time.phase;stat.max}
+# - name: min_residuals_over_amplitude
+#   datatype: float32
+#   description: Minimum value of residuals over amplitude among all valid segments
+#   meta: !!omap
+#   - {ucd: stat.fit.residual;stat.min}
+# - name: max_residuals_over_amplitude
+#   datatype: float32
+#   description: Maximum value of residuals over amplitude among all valid segments
+#   meta: !!omap
+#   - {ucd: stat.fit.residual;stat.max}
+# - name: segments_g_unspotted
+#   unit: mag
+#   datatype: string
+#   description: The unspotted G mags in segment
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+#   subtype: float32[null]
+# - name: segments_g_unspotted_error
+#   unit: mag
+#   datatype: string
+#   description: The unspotted G mag uncertainties in segment
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt}
+#   subtype: float32[null]
+# - name: segments_bp_unspotted
+#   unit: mag
+#   datatype: string
+#   description: The unspotted BP mag in segment
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.B}
+#   subtype: float32[null]
+# - name: segments_bp_unspotted_error
+#   unit: mag
+#   datatype: string
+#   description: The unspotted BP mag uncertainties in segment
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.B}
+#   subtype: float32[null]
+# - name: segments_rp_unspotted
+#   unit: mag
+#   datatype: string
+#   description: The unspotted RP mag in segment
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.R}
+#   subtype: float32[null]
+# - name: segments_rp_unspotted_error
+#   unit: mag
+#   datatype: string
+#   description: The unspotted RP mag uncertainties in segment
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.R}
+#   subtype: float32[null]
+# - name: g_unspotted
+#   unit: mag
+#   datatype: float32
+#   description: Unspotted G mag
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: g_unspotted_error
+#   unit: mag
+#   datatype: float32
+#   description: Unspotted G mag uncertainty
+#   meta: !!omap
+#   - {ucd: stat.error;em.opt;phot.mag}
+# - name: bp_unspotted
+#   unit: mag
+#   datatype: float32
+#   description: Unspotted BP mag
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.B}
+# - name: bp_unspotted_error
+#   unit: mag
+#   datatype: float32
+#   description: Unspotted BP mag uncertainty
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.B}
+# - name: rp_unspotted
+#   unit: mag
+#   datatype: float32
+#   description: Unspotted RP mag
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.R}
+# - name: rp_unspotted_error
+#   unit: mag
+#   datatype: float32
+#   description: Unspotted RP mag uncertainty
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.R}
+# - name: segments_g_cos_term
+#   unit: mag
+#   datatype: string
+#   description: Coefficient of cosine term of linear fit in segment in the G band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_g_cos_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on cosine terms in the G band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_g_sin_term
+#   unit: mag
+#   datatype: string
+#   description: Coefficient of sine term of linear fit in segment in the G band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_g_sin_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on sine terms in the G band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_g_a0_term
+#   unit: mag
+#   datatype: string
+#   description: Constant term (A0) of linear fit in segment in the G band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_g_a0_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on constant terms in the G band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_bp_cos_term
+#   unit: mag
+#   datatype: string
+#   description: Coefficient of cosine term of linear fit in segment in the BP band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_bp_cos_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on cosine terms in the BP band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_bp_sin_term
+#   unit: mag
+#   datatype: string
+#   description: Coefficient of sine term of linear fit in segment in the BP band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_bp_sin_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on sine terms in the BP band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_bp_a0_term
+#   unit: mag
+#   datatype: string
+#   description: Constant term (A0) of linear fit in segment in the BP band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_bp_a0_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on constant terms in the BP band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_rp_cos_term
+#   unit: mag
+#   datatype: string
+#   description: Coefficient of cosine term of linear fit in segment in the RP band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_rp_cos_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on cosine terms in the RP band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_rp_sin_term
+#   unit: mag
+#   datatype: string
+#   description: Coefficient of sine term of linear fit in segment in the RP band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_rp_sin_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on sine terms in the RP band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_rp_a0_term
+#   unit: mag
+#   datatype: string
+#   description: Constant term (A0) of linear fit in segment in the RP band
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_rp_a0_term_error
+#   unit: mag
+#   datatype: string
+#   description: Errors on constant terms in the RP band
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_g_activity_index
+#   unit: mag
+#   datatype: string
+#   description: Activity Index in segment (computed in G band)
+#   meta: !!omap
+#   - {ucd: src.var.amplitude}
+#   subtype: float32[null]
+# - name: segments_g_activity_index_error
+#   unit: mag
+#   datatype: string
+#   description: error on Activity index in segment (computed in G band)
+#   meta: !!omap
+#   - {ucd: stat.error;src.var.amplitude}
+#   subtype: float32[null]
+# - name: segments_bp_activity_index
+#   unit: mag
+#   datatype: string
+#   description: Activity Index in segment (computed in BP band)
+#   meta: !!omap
+#   - {ucd: src.var.amplitude}
+#   subtype: float32[null]
+# - name: segments_bp_activity_index_error
+#   unit: mag
+#   datatype: string
+#   description: error on Activity index in segment (computed in BP band)
+#   meta: !!omap
+#   - {ucd: stat.error;src.var.amplitude}
+#   subtype: float32[null]
+# - name: segments_rp_activity_index
+#   unit: mag
+#   datatype: string
+#   description: Activity Index in segment (computed in RP band)
+#   meta: !!omap
+#   - {ucd: src.var.amplitude}
+#   subtype: float32[null]
+# - name: segments_rp_activity_index_error
+#   unit: mag
+#   datatype: string
+#   description: error on Activity index in segment (computed in RP band)
+#   meta: !!omap
+#   - {ucd: stat.error;src.var.amplitude}
+#   subtype: float32[null]
+# - name: max_activity_index_g
+#   unit: mag
+#   datatype: float32
+#   description: The maximum Activity Index in the G band
+#   meta: !!omap
+#   - {ucd: src.var.amplitude}
+# - name: max_activity_index_g_error
+#   unit: mag
+#   datatype: float32
+#   description: Error on maximum activity index in the G band
+#   meta: !!omap
+#   - {ucd: stat.error;src.var.amplitude}
+# - name: segments_bp_rp_corr_coeff
+#   datatype: string
+#   description: Pearson coefficient between BP and RP in segment
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+#   subtype: float32[null]
+# - name: segments_bp_rp_corr_signif
+#   datatype: string
+#   description: Significance associated with Pearson coefficient
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_bp_rp_intercept
+#   unit: mag
+#   datatype: string
+#   description: Intercept of regression fit of RP vs BP magnitudes in the segment
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_bp_rp_intercept_error
+#   unit: mag
+#   datatype: string
+#   description: Error on intercept of regression fit of RP vs BP magnitudes in the segment
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_bp_rp_slope
+#   datatype: string
+#   description: Slope of regression fit of RP vs BP magnitudes in the segment
+#   meta: !!omap
+#   - {ucd: stat.fit.param}
+#   subtype: float32[null]
+# - name: segments_bp_rp_slope_error
+#   datatype: string
+#   description: Error on slope of regression fit of RP vs BP magnitudes in the segment
+#   meta: !!omap
+#   - {ucd: stat.error}
+#   subtype: float32[null]
+# - name: segments_model_reference_time
+#   unit: d
+#   datatype: string
+#   description: Time used as reference time for the period search procedure in the segment
+#   meta: !!omap
+#   - {ucd: time.epoch}
+#   subtype: float64[null]
+# - name: segments_g_chi_square
+#   datatype: string
+#   description: Array of chisquares for linear models (G band)
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+#   subtype: float32[null]
+# - name: segments_bp_chi_square
+#   datatype: string
+#   description: Array of chisquares for linear models (BP band)
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+#   subtype: float32[null]
+# - name: segments_rp_chi_square
+#   datatype: string
+#   description: Array of chisquares for linear models (RP band)
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+#   subtype: float32[null]
+# - name: cycle_period
+#   unit: d
+#   datatype: float32
+#   description: Period of the stellar cycle
+#   meta: !!omap
+#   - {ucd: time.period}
+# - name: cycle_period_error
+#   unit: d
+#   datatype: float32
+#   description: Error associated with the period from the stellar cycle
+#   meta: !!omap
+#   - {ucd: stat.error;time.period}
+# - name: cycle_period_fap
+#   datatype: float64
+#   description: FAP associated with the period from the stellar cycle
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: rv_period
+#   unit: d
+#   datatype: float32
+#   description: Period detected in the radial velocity time series
+#   meta: !!omap
+#   - {ucd: time.period}
+# - name: rv_period_error
+#   unit: d
+#   datatype: float32
+#   description: Error associated with the period from the radial velocity time series
+#   meta: !!omap
+#   - {ucd: stat.error;time.period}
+# - name: rv_period_fap
+#   datatype: float64
+#   description: FAP associated with period from the radial velocity time series
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# schema: astropy-2.0
+solution_id source_id num_segments segments_start_time segments_end_time segments_colour_mag_intercept segments_colour_mag_intercept_error segments_colour_mag_slope segments_colour_mag_slope_error segments_correlation_coefficient segments_correlation_significance num_outliers outliers_time segments_rotation_period segments_rotation_period_error segments_rotation_period_fap best_rotation_period best_rotation_period_error best_rotation_period_fap num_valid_segments min_fit_amplitude max_fit_amplitude mean_fit_amplitude min_chi_square max_chi_square min_phase_coverage max_phase_coverage min_residuals_over_amplitude max_residuals_over_amplitude segments_g_unspotted segments_g_unspotted_error segments_bp_unspotted segments_bp_unspotted_error segments_rp_unspotted segments_rp_unspotted_error g_unspotted g_unspotted_error bp_unspotted bp_unspotted_error rp_unspotted rp_unspotted_error segments_g_cos_term segments_g_cos_term_error segments_g_sin_term segments_g_sin_term_error segments_g_a0_term segments_g_a0_term_error segments_bp_cos_term segments_bp_cos_term_error segments_bp_sin_term segments_bp_sin_term_error segments_bp_a0_term segments_bp_a0_term_error segments_rp_cos_term segments_rp_cos_term_error segments_rp_sin_term segments_rp_sin_term_error segments_rp_a0_term segments_rp_a0_term_error segments_g_activity_index segments_g_activity_index_error segments_bp_activity_index segments_bp_activity_index_error segments_rp_activity_index segments_rp_activity_index_error max_activity_index_g max_activity_index_g_error segments_bp_rp_corr_coeff segments_bp_rp_corr_signif segments_bp_rp_intercept segments_bp_rp_intercept_error segments_bp_rp_slope segments_bp_rp_slope_error segments_model_reference_time segments_g_chi_square segments_bp_chi_square segments_rp_chi_square cycle_period cycle_period_error cycle_period_fap rv_period rv_period_error rv_period_fap
+375733909536726933 2991678303464551808 12 [1872.7388208608309,1901.4773479968687,1972.7400873893178,2455.110187787869,2489.34607770354,3348.248968452606,3377.48440348483,3418.5126375129867,3427.9429221604155,3479.944703311571,3535.2669028823757,1721.61698067314] [1975.4918287430069,2037.4255614538713,2078.8860876251456,2586.605317455325,2625.2152536620774,3483.1968732974897,3508.552394755162,3535.2669028823757,3564.819660479374,3614.001090318863,3666.5681608435084,3666.5681608435084] [-1.8989644050598145,-10.461784362792969,-30.636560440063477,1.1750867366790771,7.754895210266113,2.0350561141967773,-4.81036901473999,-4.412162780761719,-7.456229209899902,-5.306392192840576,1.0225285291671753,-0.04106620326638222] [10.896713256835938,9.726571083068848,8.635188102722168,9.962803840637207,7.615084171295166,4.905755996704102,3.4782700538635254,8.015202522277832,7.220958709716797,7.121307849884033,10.597949981689453,2.160367727279663] [0.19860050082206726,0.8527491092681885,2.394223213195801,-0.036328788846731186,-0.539030909538269,-0.10194359719753265,0.4210924804210663,0.3906504511833191,0.6232085227966309,0.4589534103870392,-0.02460300549864769,0.05660594627261162] [0.8324904441833496,0.7431022524833679,0.6597356796264648,0.7611652612686157,0.5817880034446716,0.3748154640197754,0.2657490074634552,0.612397313117981,0.5517116785049438,0.5440968871116638,0.8097344040870667,0.1650519222021103] [0.06602080911397934,0.29321593046188354,0.7539293766021729,-0.015091155655682087,-0.26905158162117004,-0.07005329430103302,0.3899615705013275,0.16251637041568756,0.2890125513076782,0.21991944313049316,-0.009607834741473198,0.03480105847120285] [0.8151646256446838,0.27038583159446716,0.004619724582880735,0.9628728628158569,0.37406349182128906,0.7893427610397339,0.13539107143878937,0.533154308795929,0.27763181924819946,0.4131217896938324,0.9763586521148682,0.7323718667030334] 13 [1974.9175164355013,2037.4255614538713,1973.666704076343,1974.4911944285072,3428.2670768723797,3480.1948504688785,3481.121571740996,3482.9467286472623,3483.1229070815316,3418.5126375129867,3480.695220685124,3564.819660479374,3207.8393041321683] [0.4741078746339899,0.47131135475245384,0.47197105943274287,0.3853808927302738,0.34203064111478065,55.783611194425006,33.607344552871105,31.588495342299115,32.972185012395066,12.25383612964375,3.8059602017627845,31.25012949659756] [1.3459944057103712e-06,2.2899050236446783e-05,1.353841525997268e-06,3.693305927754409e-07,2.077459248539526e-05,1.0828312468902368e-07,0.24334432184696198,0.2543693780899048,0.210473895072937,0.011263060383498669,0.00035216452670283616,0.0008948765462264419] [1.0,1.0,1.0,0.01577700860798359,1.0,0.21793366968631744,0.017233924940228462,8.170776709448546e-05,0.00019377931312192231,3.7960518966428936e-05,0.0350811593234539,2.008318915613927e-06] 32.60988635395458 1.2196561 0.005809904499532382 3 0.0037791585 0.0052812234 0.0044765277 0.14444757 0.49883628 0.6 1.0 0.17622668 0.62264365 [13.087424278259277,13.087424278259277,13.087424278259277,13.087878227233887,13.087878227233887,13.08654499053955,13.08654499053955,13.08654499053955,13.08654499053955,13.08654499053955,13.086770057678223,13.08654499053955] [0.001397828571498394,0.001397828571498394,0.001397828571498394,0.001529766945168376,0.001529766945168376,0.0013815468410030007,0.0013815468410030007,0.0013815468410030007,0.0013815468410030007,0.0013815468410030007,0.0014494844945147634,0.0013815468410030007] [13.35666561126709,13.35666561126709,13.35666561126709,13.352707862854004,13.352707862854004,13.351611137390137,13.351611137390137,13.351611137390137,13.351611137390137,13.351611137390137,13.352431297302246,13.351611137390137] [0.00336605217307806,0.00336605217307806,0.00336605217307806,0.0032661831937730312,0.0032661831937730312,0.003342553274706006,0.003342553274706006,0.003342553274706006,0.003342553274706006,0.003342553274706006,0.003330803709104657,0.003342553274706006] [null,null,null,12.655059814453125,12.655059814453125,12.65728759765625,12.65728759765625,12.65728759765625,12.65728759765625,12.65728759765625,null,12.65728759765625] [null,null,null,0.0026137572713196278,0.0026137572713196278,0.0026345455553382635,0.0026345455553382635,0.0026345455553382635,0.0026345455553382635,0.0026345455553382635,null,0.0026345455553382635] 13.086545 0.0013815468 13.351611 0.0033425533 12.657288 0.0026345456 [null,null,null,-7.144972187234089e-05,null,null,0.001883970689959824,-0.001078036380931735,0.002179282484576106,0.0020811038557440042,null,0.00043612971785478294] [null,null,null,0.00018417065439280123,null,null,0.00036009063478559256,0.00040374629315920174,0.00028902353369630873,0.0003652011218946427,null,0.00022268615430220962] [null,null,null,0.0008476902148686349,null,null,0.00014547906175721437,0.0024105326738208532,0.0001523387763882056,0.0021744712721556425,null,-0.0009806154994294047] [null,null,null,0.00018156615260522813,null,null,0.0005527875619009137,0.0002555583487264812,0.0003045506600756198,0.0003383778966963291,null,0.00020008838328067213] [null,null,null,13.089068412780762,null,null,13.088640213012695,13.089577674865723,13.088911056518555,13.09013843536377,null,13.089095115661621] [null,null,null,6.550526450155303e-05,null,null,0.00017507524171378464,0.0001897370530059561,0.00014228891814127564,0.00022642998374067247,null,0.00010303577437298372] [null,null,null,-4.572812395053916e-05,null,null,0.0002936027885880321,0.00014688012015540153,0.0007476193713955581,-0.0010544516844674945,null,0.00027305950061418116] [null,null,null,5.7987806940218434e-05,null,null,0.0009964513592422009,0.00040267998701892793,0.0009535799035802484,0.0017242295434698462,null,0.00016083571244962513] [null,null,null,0.0005425253184512258,null,null,2.2671827537124045e-05,-0.0003284298290964216,5.22609734616708e-05,-0.0011017590295523405,null,-0.0006139603792689741] [null,null,null,0.00068797601852566,null,null,7.694536907365546e-05,0.0009004085441119969,6.665826367679983e-05,0.0018015860114246607,null,0.0003616308968048543] [null,null,null,13.354153633117676,null,null,13.353897094726562,13.353157043457031,13.352636337280273,13.352360725402832,null,13.354846000671387] [null,null,null,0.00047547303256578743,null,null,0.0009317362564615905,0.0008793658344075084,0.0008118187543004751,0.0018664890667423606,null,0.00030204173526726663] [null,null,null,3.124492650385946e-05,null,null,-0.0008189656655304134,-5.8940076996805146e-05,-0.0007885865634307265,0.003058486385270953,null,0.0005109742633067071] [null,null,null,5.184373731026426e-05,null,null,0.002019969280809164,0.0008783707162365317,0.0021709150169044733,0.0036097278352826834,null,0.0001814859133446589] [null,null,null,-0.0003706945281010121,null,null,-6.324002606561407e-05,0.00013179237430449575,-5.512471034307964e-05,0.0031957034952938557,null,-0.0011488996678963304] [null,null,null,0.0006150818662717938,null,null,0.00015598078607581556,0.001964071998372674,0.00015175386215560138,0.0037716762162745,null,0.00040806183824315667] [null,null,null,12.654681205749512,null,null,12.652352333068848,12.652873992919922,12.653470039367676,12.656420707702637,null,12.65499210357666] [null,null,null,0.00042507637408562005,null,null,0.0018882156582549214,0.0019179044757038355,0.0018479300197213888,0.003909784834831953,null,0.00034033803967759013] [0.0032711438834667206,0.0040925173088908195,0.0028774221427738667,0.0016279839910566807,0.0016279839910566807,0.0044525787234306335,0.0021847605239599943,0.0036097350530326366,0.0036097350530326366,0.003094579791650176,0.00307290768250823,0.0037960682529956102] [0.0022232120390981436,0.0021315906196832657,0.002178629394620657,0.0020508836023509502,0.0020508836023509502,0.002144827274605632,0.0022205705754458904,0.0020294436253607273,0.0020294436253607273,0.002151758410036564,0.0021380127873271704,0.002205262426286936] [0.007599132135510445,0.010329460725188255,0.010329460725188255,0.004902299959212542,0.0035790568217635155,0.007324445527046919,0.006668215151876211,0.0066283708438277245,0.006472035776823759,0.006274833343923092,0.007365200202912092,0.008749651722609997] [0.004773613531142473,0.004744678270071745,0.004744678270071745,0.004627554211765528,0.004620278254151344,0.00467317970469594,0.004689703695476055,0.004672658164054155,0.00467769056558609,0.004697954282164574,0.004679741337895393,0.004936390556395054] [0.004313430283218622,0.006478100083768368,0.006752836983650923,0.0036787320859730244,0.0036787320859730244,0.008319360204041004,0.007627752143889666,0.007627752143889666,0.007627752143889666,0.008142855018377304,0.005519427824765444,0.007038248237222433] [0.0037678193766623735,0.0037946109659969807,0.003793370444327593,0.0036999976728111506,0.0036999976728111506,0.0037523480132222176,0.003748066257685423,0.003748066257685423,0.003748066257685423,0.003740662941709161,0.0037132177967578173,0.003727172501385212] 0.0040925173 0.0021315906 [0.30785924196243286,-0.1750359833240509,-0.27411267161369324,-0.11700771003961563,-0.05517988279461861,0.32777512073516846,0.3068506121635437,0.2714170515537262,0.2608412206172943,0.3171260952949524,0.44515347480773926,0.28297850489616394] [0.2460515797138214,0.5016232132911682,0.3042515516281128,0.7172433137893677,0.8579050898551941,0.13644598424434662,0.15439870953559875,0.23399491608142853,0.25343751907348633,0.16129417717456818,0.12742945551872253,0.003953225910663605] [10.497790336608887,14.233051300048828,15.283838272094727,14.033557891845703,13.459339141845703,3.7057065963745117,4.3972063064575195,4.84141206741333,4.8939900398254395,3.789022922515869,8.379634857177734,8.322911262512207] [1.7822332382202148,2.290381908416748,2.4639861583709717,3.7011020183563232,4.388784408569336,5.76686954498291,5.587889671325684,6.354737758636475,6.587973594665527,6.081608295440674,2.592921018600464,1.4682286977767944] [0.1615600734949112,-0.11808311194181442,-0.19676072895526886,-0.10325721651315689,-0.06023650988936424,0.6700480580329895,0.6182400584220886,0.5849732756614685,0.5810632109642029,0.6638196110725403,0.3201197385787964,0.3243667483329773] [0.1334429234266281,0.17149753868579865,0.18449465930461884,0.27714845538139343,0.32864007353782654,0.4318515956401825,0.4184532165527344,0.4758889675140381,0.49336621165275574,0.45543378591537476,0.1941555291414261,0.10994073748588562] [null,null,null,1721.61698067314,null,null,1721.61698067314,1721.61698067314,1721.61698067314,1721.61698067314,null,1721.61698067314] [null,null,null,0.026584649458527565,null,null,0.16345325112342834,0.12828724086284637,0.14444756507873535,0.13242366909980774,null,0.4988362789154053] [null,null,null,2.9722864627838135,null,null,9.04202651977539,7.1670823097229,3.311784267425537,1.7887609004974365,null,4.376568794250488] [null,null,null,3.887406826019287,null,null,6.518024444580078,38.62745666503906,7.0816264152526855,1.279685378074646,null,2.6183342933654785] "" "" "" "" "" ""

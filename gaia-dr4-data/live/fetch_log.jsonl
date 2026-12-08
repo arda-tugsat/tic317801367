@@ -1,0 +1,503 @@
+{"service": "ESA", "availability": true, "n_tables": 120, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T11:03:13+00:00"}
+{"service": "ESA", "availability": true, "n_tables": 120, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T11:03:15+00:00"}
+{"dr3_source_id": 2991678303464551808, "source_id": 2991678303464551808, "via": "dr3_neighbourhood", "n_matches": 1, "angular_distance": 0.1818183809518814, "magnitude_difference": 0.015444755554199219, "step": "resolve", "utc": "2026-12-02T11:03:18+00:00"}
+{"table": "gaia_source", "rows": 1, "step": "tables", "utc": "2026-12-02T11:03:21+00:00"}
+{"table": "all_source_flags", "rows": 1, "step": "tables", "utc": "2026-12-02T11:03:24+00:00"}
+{"table": "all_source_rvs", "rows": 1, "step": "tables", "utc": "2026-12-02T11:03:27+00:00"}
+{"table": "all_source_astrometry", "rows": 1, "step": "tables", "utc": "2026-12-02T11:03:30+00:00"}
+{"table": "all_source_photometry", "rows": 1, "step": "tables", "utc": "2026-12-02T11:03:33+00:00"}
+{"table": "spurious_signal", "rows": 1, "step": "tables", "utc": "2026-12-02T11:03:36+00:00"}
+{"what": "nss_two_body_orbit", "attempt": 1, "error": "DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types')", "wait_s": 5.0, "step": "retry", "utc": "2026-12-02T11:03:38+00:00"}
+{"what": "nss_two_body_orbit", "attempt": 2, "error": "DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types')", "wait_s": 10.0, "step": "retry", "utc": "2026-12-02T11:03:45+00:00"}
+{"what": "nss_two_body_orbit", "attempt": 3, "error": "DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types')", "wait_s": 20.0, "step": "retry", "utc": "2026-12-02T11:03:57+00:00"}
+{"table": "nss_two_body_orbit", "status": "error", "error": "RuntimeError(\"nss_two_body_orbit: gave up after 3 tries: DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_s", "step": "tables", "utc": "2026-12-02T11:04:17+00:00"}
+{"table": "nss_acceleration_astro", "rows": 0, "step": "tables", "utc": "2026-12-02T11:04:19+00:00"}
+{"table": "nss_masses", "rows": 2, "step": "tables", "utc": "2026-12-02T11:04:22+00:00"}
+{"table": "nss_multiple_orbits", "rows": 0, "step": "tables", "utc": "2026-12-02T11:04:24+00:00"}
+{"table": "nss_non_linear_spectro", "rows": 0, "step": "tables", "utc": "2026-12-02T11:04:27+00:00"}
+{"table": "nss_resolved_pair", "rows": 0, "step": "tables", "utc": "2026-12-02T11:04:29+00:00"}
+{"table": "rvs_two_body_orbit", "rows": 1, "step": "tables", "utc": "2026-12-02T11:04:30+00:00"}
+{"table": "rvs_transit_description", "rows": 76, "step": "tables", "utc": "2026-12-02T11:04:33+00:00"}
+{"what": "vari_summary", "attempt": 1, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 5.0, "step": "retry", "utc": "2026-12-02T11:05:34+00:00"}
+{"what": "vari_summary", "attempt": 2, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 10.0, "step": "retry", "utc": "2026-12-02T11:06:40+00:00"}
+{"what": "vari_summary", "attempt": 3, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 20.0, "step": "retry", "utc": "2026-12-02T11:07:52+00:00"}
+{"table": "vari_summary", "status": "error", "error": "RuntimeError('vari_summary: gave up after 3 tries: DALQueryError: Job timeout/aborted.')", "step": "tables", "utc": "2026-12-02T11:08:12+00:00"}
+{"table": "vari_planetary_transit", "rows": 0, "step": "tables", "utc": "2026-12-02T11:08:16+00:00"}
+{"table": "vari_eclipsing_binary", "rows": 0, "step": "tables", "utc": "2026-12-02T11:08:24+00:00"}
+{"table": "vari_rad_vel_statistics", "rows": 1, "step": "tables", "utc": "2026-12-02T11:08:29+00:00"}
+{"table": "vari_classifier_result", "rows": 1, "step": "tables", "utc": "2026-12-02T11:08:39+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T13:15:13+00:00"}
+{"service": "ARI", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.ari.uni-heidelberg.de', port=443): Read timed out. (read ti", "step": "status", "utc": "2026-12-02T13:15:43+00:00"}
+{"service": "AIP", "availability": true, "schema_query_error": "DALQueryError: QUERY: Too many active jobs. Please abort some of your active jobs or wait until they are completed.", "step": "status", "utc": "2026-12-02T13:16:17+00:00"}
+{"result": "no TAP service exposes gaiadr4.gaia_source yet", "step": "status", "utc": "2026-12-02T13:16:17+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T13:30:13+00:00"}
+{"service": "ARI", "availability": true, "n_tables": 58, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T13:30:15+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T13:30:20+00:00"}
+{"service": "ARI", "availability": false, "n_tables": 58, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T13:31:03+00:00"}
+{"table": "nss_two_body_orbit", "rows": 2, "step": "tables", "utc": "2026-12-02T13:31:10+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T15:38:46+00:00"}
+{"service": "ARI", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.ari.uni-heidelberg.de', port=443): Read timed out. (read ti", "step": "status", "utc": "2026-12-02T15:39:16+00:00"}
+{"service": "AIP", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.aip.de', port=443): Read timed out. (read timeout=30)\"))", "step": "status", "utc": "2026-12-02T15:39:46+00:00"}
+{"result": "no TAP service exposes gaiadr4.gaia_source yet", "step": "status", "utc": "2026-12-02T15:39:46+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T15:54:32+00:00"}
+{"service": "ARI", "availability": true, "schema_query_error": "DALFormatError: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "step": "status", "utc": "2026-12-02T15:54:41+00:00"}
+{"service": "AIP", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.aip.de', port=443): Read timed out. (read timeout=30)\"))", "step": "status", "utc": "2026-12-02T15:55:11+00:00"}
+{"result": "no TAP service exposes gaiadr4.gaia_source yet", "step": "status", "utc": "2026-12-02T15:55:11+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T16:00:33+00:00"}
+{"service": "ARI", "availability": true, "n_tables": 58, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T16:01:11+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T16:01:14+00:00"}
+{"service": "ARI", "availability": true, "n_tables": 58, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T16:02:48+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T18:15:32+00:00"}
+{"service": "ARI", "availability": true, "n_tables": 58, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T18:16:30+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T18:16:33+00:00"}
+{"service": "ARI", "availability": true, "schema_query_error": "DALFormatError: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))", "step": "status", "utc": "2026-12-02T18:16:39+00:00"}
+{"service": "AIP", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.aip.de', port=443): Read timed out. (read timeout=30)\"))", "step": "status", "utc": "2026-12-02T18:17:09+00:00"}
+{"result": "no TAP service exposes gaiadr4.gaia_source yet", "step": "status", "utc": "2026-12-02T18:17:09+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T18:30:32+00:00"}
+{"service": "ARI", "availability": true, "n_tables": 58, "has_gaia_source": true, "step": "status", "utc": "2026-12-02T18:31:30+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T18:31:33+00:00"}
+{"service": "ESA", "availability": true, "schema_query_error": "DALRateLimitError: Rate limit exceeded (HTTP 429) for https://gea.esac.esa.int/tap-server/tap/sync", "step": "status", "utc": "2026-12-02T20:45:33+00:00"}
+{"service": "ARI", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.ari.uni-heidelberg.de', port=443): Read timed out. (read ti", "step": "status", "utc": "2026-12-02T20:46:03+00:00"}
+{"service": "AIP", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='gaia.aip.de', port=443): Read timed out. (read timeout=30)\"))", "step": "status", "utc": "2026-12-02T20:46:33+00:00"}
+{"result": "no TAP service exposes gaiadr4.gaia_source yet", "step": "status", "utc": "2026-12-02T20:46:33+00:00"}
+{"service": "ESA", "availability": true, "n_tables": 120, "has_gaia_source": true, "step": "status", "utc": "2026-12-03T17:58:18+00:00"}
+{"service": "ESA", "availability": true, "n_tables": 120, "has_gaia_source": true, "step": "status", "utc": "2026-12-03T17:58:24+00:00"}
+{"what": "recheck_nss", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 2, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:22:42+00:00"}
+{"what": "nss_two_body_orbit_supp", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types')", "step": "live_tap_error", "utc": "2026-12-03T19:23:00+00:00"}
+{"what": "nss_two_body_orbit_supp", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 2, "error": "DALFormatError: E01: None:?:?: E01: Invalid size specifier '50x' for a char field (in field 'original_solution_types')", "step": "live_tap_error", "utc": "2026-12-03T19:23:29+00:00"}
+{"what": "nss_multiplicity", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:23:54+00:00"}
+{"what": "nss_masses_supp", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:23:59+00:00"}
+{"what": "gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:24:06+00:00"}
+{"what": "rv_combined_orbital_solutions", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:24:23+00:00"}
+{"what": "rv_constrained_multiple_systems", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:24:37+00:00"}
+{"what": "rv_constrained_single_systems", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:24:58+00:00"}
+{"what": "nss_orbital_alternative_validation_criteria_k1_a0", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:03+00:00"}
+{"what": "nss_orbital_alternative_validation_criteria_k1_a23", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:08+00:00"}
+{"what": "nss_orbital_alternative_validation_criteria_k2_a0", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:10+00:00"}
+{"what": "resolved_pair_orbit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:13+00:00"}
+{"what": "vari_rotation_modulation", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:39+00:00"}
+{"what": "nss_vim_fl", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:44+00:00"}
+{"what": "optical_pair", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:50+00:00"}
+{"what": "all_source_match", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:25:56+00:00"}
+{"what": "xp_summary", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:01+00:00"}
+{"what": "gbms", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:23+00:00"}
+{"what": "gbms_multiples", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALQueryError: Cannot parse query 'SELECT * FROM gaiadr4.gbms_multiples WHERE source_id = 2991678303464551808' for job '6980439e-ef4f-11f1-8bc2-bc97e148b76b-O': 1 unresolved identifiers: source_id [l.1 c.44 - l.1 c.53] !\n - Unknown column \"", "step": "live_tap_error", "utc": "2026-12-03T19:26:25+00:00"}
+{"what": "vari_short_timescale", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:29+00:00"}
+{"what": "vari_compact_companion", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:33+00:00"}
+{"what": "vari_unsupervised", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:45+00:00"}
+{"what": "nss_acceleration_astro_supp", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:49+00:00"}
+{"what": "nss_multiple_orbits_supp", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:26:55+00:00"}
+{"what": "nss_resolved_pair_supp", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:27:02+00:00"}
+{"service": "ESA", "availability": true, "n_tables": 120, "has_gaia_source": true, "step": "status", "utc": "2026-12-03T19:27:26+00:00"}
+{"table": "nss_acceleration_astro", "rows": 0, "step": "tables", "utc": "2026-12-03T19:27:35+00:00"}
+{"table": "nss_multiple_orbits", "rows": 0, "step": "tables", "utc": "2026-12-03T19:27:40+00:00"}
+{"table": "nss_non_linear_spectro", "rows": 0, "step": "tables", "utc": "2026-12-03T19:27:42+00:00"}
+{"table": "nss_resolved_pair", "rows": 0, "step": "tables", "utc": "2026-12-03T19:27:47+00:00"}
+{"what": "vari_summary", "attempt": 1, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 5.0, "step": "retry", "utc": "2026-12-03T19:28:50+00:00"}
+{"what": "vari_summary", "attempt": 2, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 10.0, "step": "retry", "utc": "2026-12-03T19:29:58+00:00"}
+{"what": "vari_summary", "attempt": 3, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 20.0, "step": "retry", "utc": "2026-12-03T19:31:12+00:00"}
+{"table": "vari_summary", "status": "error", "error": "RuntimeError('vari_summary: gave up after 3 tries: DALQueryError: Job timeout/aborted.')", "step": "tables", "utc": "2026-12-03T19:31:32+00:00"}
+{"what": "vari_planetary_transit", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.es", "wait_s": 5.0, "step": "retry", "utc": "2026-12-03T19:31:53+00:00"}
+{"table": "vari_planetary_transit", "rows": 0, "step": "tables", "utc": "2026-12-03T19:32:11+00:00"}
+{"table": "vari_eclipsing_binary", "rows": 0, "step": "tables", "utc": "2026-12-03T19:32:15+00:00"}
+{"table": "ap_rvs", "rows": 1, "step": "tables", "utc": "2026-12-03T19:32:24+00:00"}
+{"table": "ap_xp", "rows": 1, "step": "tables", "utc": "2026-12-03T19:32:31+00:00"}
+{"table": "ap_chem", "rows": 1, "step": "tables", "utc": "2026-12-03T19:32:39+00:00"}
+{"table": "dr3_neighbourhood", "rows": 1, "step": "tables", "utc": "2026-12-03T19:32:42+00:00"}
+{"rows": 4, "step": "cone", "utc": "2026-12-03T19:32:50+00:00"}
+{"rows": 0, "step": "environment", "utc": "2026-12-03T19:32:57+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [RAW] 0", "attempt": 1, "error": "RuntimeError('HTTP 500')", "wait_s": 5.0, "step": "retry", "utc": "2026-12-03T19:33:17+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [RAW] 0", "attempt": 2, "error": "RuntimeError('HTTP 500')", "wait_s": 10.0, "step": "retry", "utc": "2026-12-03T19:33:39+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [RAW] 0", "attempt": 3, "error": "RuntimeError('HTTP 500')", "wait_s": 20.0, "step": "retry", "utc": "2026-12-03T19:34:08+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [RAW] 0", "attempt": 4, "error": "RuntimeError('HTTP 500')", "wait_s": 40.0, "step": "retry", "utc": "2026-12-03T19:34:48+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [RAW] 0", "attempt": 5, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "wait_s": 80.0, "step": "retry", "utc": "2026-12-03T19:35:49+00:00"}
+{"type": "EPOCH_ASTROMETRY", "chunk": 0, "structure": "RAW", "status": "error, will retry next run", "error": "RuntimeError('datalink EPOCH_ASTROMETRY [RAW] 0: gave up after 5 tries: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host=\\'gea.esac.esa.int\\', port=443): ", "step": "datalink", "utc": "2026-12-03T19:37:09+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [STANDARD] 0", "attempt": 1, "error": "RuntimeError('HTTP 500')", "wait_s": 5.0, "step": "retry", "utc": "2026-12-03T19:37:28+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [STANDARD] 0", "attempt": 2, "error": "RuntimeError('HTTP 500')", "wait_s": 10.0, "step": "retry", "utc": "2026-12-03T19:37:51+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [STANDARD] 0", "attempt": 3, "error": "RuntimeError('HTTP 500')", "wait_s": 20.0, "step": "retry", "utc": "2026-12-03T19:38:19+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [STANDARD] 0", "attempt": 4, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "wait_s": 40.0, "step": "retry", "utc": "2026-12-03T19:39:00+00:00"}
+{"what": "datalink EPOCH_ASTROMETRY [STANDARD] 0", "attempt": 5, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "wait_s": 80.0, "step": "retry", "utc": "2026-12-03T19:40:01+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_STANDARD", "http": 200, "bytes": 8612, "message": "", "step": "live_datalink", "utc": "2026-12-03T19:41:34+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "http": 200, "bytes": 9200, "message": "", "step": "live_datalink", "utc": "2026-12-03T19:42:09+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "RAW", "http": 500, "bytes": 1623, "message": "The 'RAW' data structure has been deprecated - use 'DATAMODEL_GAIA' instead", "step": "live_datalink", "utc": "2026-12-03T19:42:31+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 1, "attempt": 1, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "step": "live_datalink", "utc": "2026-12-03T19:43:58+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 9200, "seconds": 35.2, "step": "live_datalink", "utc": "2026-12-03T19:44:43+00:00"}
+{"what": "controls", "attempt": 1, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 5.0, "step": "retry", "utc": "2026-12-03T19:45:17+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 8612, "seconds": 34.6, "step": "live_datalink", "utc": "2026-12-03T19:45:21+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 82583, "seconds": 43.6, "step": "live_datalink", "utc": "2026-12-03T19:46:07+00:00"}
+{"what": "controls", "attempt": 2, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 10.0, "step": "retry", "utc": "2026-12-03T19:46:23+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 84229, "seconds": 40.3, "step": "live_datalink", "utc": "2026-12-03T19:46:51+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 12823, "seconds": 38.9, "step": "live_datalink", "utc": "2026-12-03T19:47:33+00:00"}
+{"what": "controls", "attempt": 3, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 20.0, "step": "retry", "utc": "2026-12-03T19:47:36+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "attempt": 1, "http": 500, "message": "<!doctype html><html lang=\"en\"><head><title>HTTP Status 500 \u2013 Internal Server Error</title><style type=\"text/css\">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-colo", "step": "live_datalink", "utc": "2026-12-03T19:48:14+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "attempt": 2, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "step": "live_datalink", "utc": "2026-12-03T19:48:45+00:00"}
+{"what": "controls", "attempt": 4, "error": "DALQueryError: Job timeout/aborted.", "wait_s": 40.0, "step": "retry", "utc": "2026-12-03T19:49:30+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "attempt": 3, "http": 500, "message": "<!doctype html><html lang=\"en\"><head><title>HTTP Status 500 \u2013 Internal Server Error</title><style type=\"text/css\">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-colo", "step": "live_datalink", "utc": "2026-12-03T19:49:49+00:00"}
+{"name": "controls", "attempt": 1, "error": "DALServiceError: Cannot wait for job completion. Job is not active!", "step": "live_controls_error", "utc": "2026-12-03T19:51:07+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "attempt": 4, "http": 500, "message": "<!doctype html><html lang=\"en\"><head><title>HTTP Status 500 \u2013 Internal Server Error</title><style type=\"text/css\">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-colo", "step": "live_datalink", "utc": "2026-12-03T19:51:10+00:00"}
+{"name": "controls", "attempt": 2, "error": "DALServiceError: Cannot wait for job completion. Job is not active!", "step": "live_controls_error", "utc": "2026-12-03T19:52:54+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "attempt": 5, "http": 500, "message": "<!doctype html><html lang=\"en\"><head><title>HTTP Status 500 \u2013 Internal Server Error</title><style type=\"text/css\">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-colo", "step": "live_datalink", "utc": "2026-12-03T19:53:16+00:00"}
+{"what": "controls", "job": "https://gea.esac.esa.int/tap-server/tap/async/2d6c01a6-ef53-11f1-8bc2-bc97e148b76b-O", "step": "live_uws_submit", "utc": "2026-12-03T19:53:23+00:00"}
+{"what": "controls", "job": "https://gea.esac.esa.int/tap-server/tap/async/2d6c01a6-ef53-11f1-8bc2-bc97e148b76b-O", "phase": "ABORTED", "seconds": 66, "step": "live_uws_phase", "utc": "2026-12-03T19:54:29+00:00"}
+{"name": "controls", "attempt": 1, "error": "RuntimeError('controls: job ended in phase ABORTED: <VOTABLE version=\"1.2\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\">\\n<RESOURCE type=\"results\">\\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\\n(TAP) Cannot execute query \\'SELECT gaiadr4.gaia_", "step": "live_controls_error", "utc": "2026-12-03T19:54:33+00:00"}
+{"what": "controls", "job": "https://gea.esac.esa.int/tap-server/tap/async/6bb65f98-ef53-11f1-8bc2-bc97e148b76b-O", "step": "live_uws_submit", "utc": "2026-12-03T19:55:06+00:00"}
+{"what": "controls", "job": "https://gea.esac.esa.int/tap-server/tap/async/6bb65f98-ef53-11f1-8bc2-bc97e148b76b-O", "phase": "ABORTED", "seconds": 65, "step": "live_uws_phase", "utc": "2026-12-03T19:56:11+00:00"}
+{"name": "controls", "attempt": 2, "error": "RuntimeError('controls: job ended in phase ABORTED: <VOTABLE version=\"1.2\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\">\\n<RESOURCE type=\"results\">\\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\\n(TAP) Cannot execute query \\'SELECT gaiadr4.gaia_", "step": "live_controls_error", "utc": "2026-12-03T19:56:15+00:00"}
+{"what": "tile_test", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 53, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:56:24+00:00"}
+{"type": "EPOCH_PHOTOMETRY", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "attempt": 6, "http": 500, "message": "<!doctype html><html lang=\"en\"><head><title>HTTP Status 500 \u2013 Internal Server Error</title><style type=\"text/css\">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-colo", "step": "live_datalink", "utc": "2026-12-03T19:56:40+00:00"}
+{"what": "controls_tile0", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 43, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:57:34+00:00"}
+{"what": "controls_tile1", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 40, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:57:40+00:00"}
+{"what": "controls_tile2", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 29, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:57:46+00:00"}
+{"what": "controls_tile3", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 30, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:57:58+00:00"}
+{"what": "controls_tile4", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 18, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:58:03+00:00"}
+{"what": "controls_tile5", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x14d46ebfc20>", "step": "live_tap_error", "utc": "2026-12-03T19:58:25+00:00"}
+{"what": "controls_tile5", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 41, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T19:58:35+00:00"}
+{"what": "controls_tile6", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 47, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:58:40+00:00"}
+{"what": "controls_tile7", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 56, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:58:45+00:00"}
+{"what": "controls_tile8", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 40, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:58:51+00:00"}
+{"what": "controls_tile9", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 25, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:58:57+00:00"}
+{"what": "controls_tile10", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 23, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:59:04+00:00"}
+{"what": "controls_tile11", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x14d472a9700>", "step": "live_tap_error", "utc": "2026-12-03T19:59:26+00:00"}
+{"what": "controls_tile11", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 23, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T19:59:46+00:00"}
+{"what": "controls_tile12", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 54, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T19:59:55+00:00"}
+{"what": "controls_tile13", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 47, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:00:03+00:00"}
+{"what": "controls_tile14", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x14d46a9af90>", "step": "live_tap_error", "utc": "2026-12-03T20:00:25+00:00"}
+{"what": "controls_tile14", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 48, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:00:39+00:00"}
+{"what": "controls_tile15", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 50, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:00:57+00:00"}
+{"what": "controls_tile16", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 42, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:01:02+00:00"}
+{"what": "controls_tile17", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 37, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:01:12+00:00"}
+{"what": "controls_tile18", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 31, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:01:42+00:00"}
+{"what": "controls_tile19", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 25, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:01:48+00:00"}
+{"what": "controls_tile20", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 7, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:01:54+00:00"}
+{"what": "controls_tile21", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 51, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:02:06+00:00"}
+{"what": "controls_tile22", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 60, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:02:12+00:00"}
+{"what": "controls_tile23", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 57, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:02:18+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_DOUBLE", "structure": "DATAMODEL_GAIA", "status": "empty zip", "step": "live_datalink", "utc": "2026-12-03T20:02:24+00:00"}
+{"what": "controls_tile24", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 44, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:02:40+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_DOUBLE", "structure": "DATAMODEL_STANDARD", "status": "empty zip", "step": "live_datalink", "utc": "2026-12-03T20:02:49+00:00"}
+{"what": "controls_tile25", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 53, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:02:49+00:00"}
+{"what": "controls_tile26", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 46, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:02:55+00:00"}
+{"what": "controls_tile27", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 26, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:03:02+00:00"}
+{"what": "controls_tile28", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 13, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:03:10+00:00"}
+{"what": "controls_tile29", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:03:15+00:00"}
+{"what": "controls_tile30", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 61, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:03:20+00:00"}
+{"what": "controls_tile31", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 62, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:03:24+00:00"}
+{"type": "EPOCH_FLAGS_NSS", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 3787, "seconds": 39.4, "step": "live_datalink", "utc": "2026-12-03T20:03:32+00:00"}
+{"what": "controls_tile32", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 65, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:03:50+00:00"}
+{"what": "controls_tile33", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 55, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:04:08+00:00"}
+{"type": "EPOCH_FLAGS_NSS", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 3895, "seconds": 37.1, "step": "live_datalink", "utc": "2026-12-03T20:04:12+00:00"}
+{"what": "controls_tile34", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 53, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:04:16+00:00"}
+{"what": "controls_tile35", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 32, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:04:24+00:00"}
+{"what": "controls_tile36", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 14, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:04:31+00:00"}
+{"what": "controls_tile37", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 14, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:04:36+00:00"}
+{"what": "controls_tile38", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 2, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:04:41+00:00"}
+{"type": "EPOCH_FLAGS_VARI", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 3335, "seconds": 45.7, "step": "live_datalink", "utc": "2026-12-03T20:05:00+00:00"}
+{"what": "controls_tile39", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x14d472a9c10>", "step": "live_tap_error", "utc": "2026-12-03T20:05:03+00:00"}
+{"what": "controls_tile39", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 58, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:05:14+00:00"}
+{"what": "controls_tile40", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 51, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:05:37+00:00"}
+{"type": "EPOCH_FLAGS_VARI", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 3172, "seconds": 50.1, "step": "live_datalink", "utc": "2026-12-03T20:05:54+00:00"}
+{"what": "controls_tile41", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 69, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:05:57+00:00"}
+{"what": "controls_tile42", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 55, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:06:04+00:00"}
+{"what": "controls_tile43", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 46, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:06:13+00:00"}
+{"what": "controls_tile44", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 28, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:06:21+00:00"}
+{"what": "controls_tile45", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 27, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:06:35+00:00"}
+{"what": "controls_tile46", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 21, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:06:42+00:00"}
+{"type": "EPOCH_PHOTOMETRY_CCD", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 35185, "seconds": 45.6, "step": "live_datalink", "utc": "2026-12-03T20:06:42+00:00"}
+{"what": "controls_tile47", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 4, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:06:50+00:00"}
+{"what": "controls_tile48", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 63, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:07:00+00:00"}
+{"what": "controls_tile49", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 52, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:07:10+00:00"}
+{"what": "controls_tile50", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 71, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:07:19+00:00"}
+{"type": "EPOCH_PHOTOMETRY_CCD", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 35229, "seconds": 39.1, "step": "live_datalink", "utc": "2026-12-03T20:07:24+00:00"}
+{"what": "controls_tile51", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 78, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:07:27+00:00"}
+{"what": "controls_tile52", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 61, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:07:33+00:00"}
+{"what": "controls_tile53", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x14d4728de20>", "step": "live_tap_error", "utc": "2026-12-03T20:07:55+00:00"}
+{"what": "controls_tile53", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 49, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:08:05+00:00"}
+{"what": "controls_tile54", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 52, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:11+00:00"}
+{"what": "controls_tile55", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 22, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:17+00:00"}
+{"what": "controls_tile56", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 15, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:23+00:00"}
+{"what": "controls_tile57", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 65, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:29+00:00"}
+{"type": "MEAN_SPECTRUM_RVS", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 11146, "seconds": 68.3, "step": "live_datalink", "utc": "2026-12-03T20:08:36+00:00"}
+{"what": "controls_tile58", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 75, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:36+00:00"}
+{"what": "controls_tile59", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 84, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:44+00:00"}
+{"what": "controls_tile60", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 59, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:50+00:00"}
+{"what": "controls_tile61", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 60, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:08:57+00:00"}
+{"what": "controls_tile62", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 56, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:05+00:00"}
+{"what": "controls_tile63", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 19, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:12+00:00"}
+{"what": "controls_tile64", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 88, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:19+00:00"}
+{"what": "controls_tile65", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 64, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:28+00:00"}
+{"what": "controls_tile66", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 56, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:34+00:00"}
+{"what": "controls_tile67", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 61, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:41+00:00"}
+{"what": "controls_tile68", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 42, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:09:47+00:00"}
+{"name": "controls", "tiles": 69, "union": 1716, "in_cone": 1067, "kept": 600, "mode": "tiled", "step": "live_controls", "utc": "2026-12-03T20:09:48+00:00"}
+{"type": "MEAN_SPECTRUM_RVS", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 13381, "seconds": 82.2, "step": "live_datalink", "utc": "2026-12-03T20:10:01+00:00"}
+{"type": "EPOCH_SPECTRUM_RVS", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 525818, "seconds": 51.0, "step": "live_datalink", "utc": "2026-12-03T20:10:55+00:00"}
+{"type": "EPOCH_SPECTRUM_RVS", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 69, "bytes": 927741, "seconds": 50.8, "step": "live_datalink", "utc": "2026-12-03T20:11:49+00:00"}
+{"type": "MEAN_SPECTRUM_XP", "structure": "DATAMODEL_GAIA", "n_ids": 1, "files": 1, "bytes": 14551, "seconds": 68.2, "step": "live_datalink", "utc": "2026-12-03T20:13:00+00:00"}
+{"type": "MEAN_SPECTRUM_XP", "structure": "DATAMODEL_STANDARD", "n_ids": 1, "files": 1, "bytes": 14521, "seconds": 59.8, "step": "live_datalink", "utc": "2026-12-03T20:14:03+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 40, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T20:14:51+00:00"}
+{"what": "controls_rv_tile0", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 492, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:18:48+00:00"}
+{"what": "controls_rv_tile1", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 513, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:18:53+00:00"}
+{"what": "controls_rv_tile2", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 545, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:19:00+00:00"}
+{"what": "controls_rv_tile3", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 563, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:19:10+00:00"}
+{"what": "controls_rv_tile4", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 529, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:19:17+00:00"}
+{"what": "controls_rv_tile5", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 560, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:19:23+00:00"}
+{"what": "controls_rv_tile6", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c869131c70>", "step": "live_tap_error", "utc": "2026-12-03T20:19:45+00:00"}
+{"what": "controls_rv_tile6", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 564, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:19:58+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 40, "attempt": 2, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T20:20:01+00:00"}
+{"what": "controls_rv_tile7", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 568, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:20:05+00:00"}
+{"what": "controls_rv_tile8", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 605, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:20:13+00:00"}
+{"what": "controls_rv_tile9", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c8691c0140>", "step": "live_tap_error", "utc": "2026-12-03T20:20:35+00:00"}
+{"what": "controls_rv_tile9", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 575, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:20:47+00:00"}
+{"what": "controls_rv_tile10", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 601, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:20:51+00:00"}
+{"what": "controls_rv_tile11", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 587, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:20:56+00:00"}
+{"what": "controls_rv_tile12", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 594, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:02+00:00"}
+{"what": "controls_rv_tile13", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 635, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:07+00:00"}
+{"what": "controls_rv_tile14", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 658, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:12+00:00"}
+{"what": "controls_rv_tile15", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 667, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:19+00:00"}
+{"what": "controls_rv_tile16", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 660, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:24+00:00"}
+{"what": "controls_rv_tile17", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 649, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:29+00:00"}
+{"what": "controls_rv_tile18", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 658, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:35+00:00"}
+{"what": "controls_rv_tile19", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 506, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:41+00:00"}
+{"what": "controls_rv_tile20", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 438, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:47+00:00"}
+{"what": "controls_rv_tile21", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 690, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:21:51+00:00"}
+{"what": "controls_rv_tile22", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c869132c90>", "step": "live_tap_error", "utc": "2026-12-03T20:22:13+00:00"}
+{"what": "controls_rv_tile22", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 674, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:22:23+00:00"}
+{"what": "controls_rv_tile23", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c8690cc890>", "step": "live_tap_error", "utc": "2026-12-03T20:22:45+00:00"}
+{"what": "controls_rv_tile23", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 700, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:22:55+00:00"}
+{"what": "controls_rv_tile24", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c868d0af30>", "step": "live_tap_error", "utc": "2026-12-03T20:23:17+00:00"}
+{"what": "controls_rv_tile24", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 761, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:23:29+00:00"}
+{"what": "controls_rv_tile25", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 773, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:23:34+00:00"}
+{"what": "controls_rv_tile26", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 753, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:23:39+00:00"}
+{"what": "controls_rv_tile27", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 639, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:23:44+00:00"}
+{"what": "controls_rv_tile28", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c8692fedb0>", "step": "live_tap_error", "utc": "2026-12-03T20:24:06+00:00"}
+{"what": "controls_rv_tile28", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 372, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:24:15+00:00"}
+{"what": "controls_rv_tile29", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 458, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:24:21+00:00"}
+{"what": "controls_rv_tile30", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 769, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:24:27+00:00"}
+{"what": "controls_rv_tile31", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 770, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:24:32+00:00"}
+{"what": "controls_rv_tile32", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 798, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:24:46+00:00"}
+{"what": "controls_rv_tile33", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 853, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:24:57+00:00"}
+{"what": "controls_rv_tile34", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 797, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:25:02+00:00"}
+{"what": "controls_rv_tile35", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 677, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:25:14+00:00"}
+{"what": "controls_rv_tile36", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 634, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:25:25+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 40, "attempt": 3, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T20:25:27+00:00"}
+{"what": "controls_rv_tile37", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 619, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:25:32+00:00"}
+{"what": "controls_rv_tile38", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c869320ef0>", "step": "live_tap_error", "utc": "2026-12-03T20:25:54+00:00"}
+{"what": "controls_rv_tile38", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 739, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:26:09+00:00"}
+{"what": "controls_rv_tile39", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 864, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:26:15+00:00"}
+{"what": "controls_rv_tile40", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 887, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:26:24+00:00"}
+{"what": "controls_rv_tile41", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 905, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:26:39+00:00"}
+{"what": "controls_rv_tile42", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 964, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:26:57+00:00"}
+{"what": "controls_rv_tile43", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 896, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:27:02+00:00"}
+{"what": "controls_rv_tile44", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 857, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:27:22+00:00"}
+{"what": "controls_rv_tile45", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 838, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:27:35+00:00"}
+{"what": "controls_rv_tile46", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 805, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:27:40+00:00"}
+{"what": "controls_rv_tile47", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 748, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:27:51+00:00"}
+{"what": "controls_rv_tile48", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1031, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:27:56+00:00"}
+{"what": "controls_rv_tile49", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1041, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:02+00:00"}
+{"what": "controls_rv_tile50", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1033, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:12+00:00"}
+{"what": "controls_rv_tile51", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1065, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:17+00:00"}
+{"what": "controls_rv_tile52", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1037, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:21+00:00"}
+{"what": "controls_rv_tile53", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1040, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:26+00:00"}
+{"what": "controls_rv_tile54", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 936, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:33+00:00"}
+{"what": "controls_rv_tile55", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 911, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:37+00:00"}
+{"what": "controls_rv_tile56", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1077, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:50+00:00"}
+{"what": "controls_rv_tile57", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1219, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:28:55+00:00"}
+{"what": "controls_rv_tile58", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.esa.int', port=443) at 0x2c8692e1fd0>", "step": "live_tap_error", "utc": "2026-12-03T20:29:17+00:00"}
+{"what": "controls_rv_tile58", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1189, "attempt": 2, "step": "live_tap", "utc": "2026-12-03T20:29:41+00:00"}
+{"what": "controls_rv_tile59", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1176, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:30:00+00:00"}
+{"what": "controls_rv_tile60", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1189, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:30:20+00:00"}
+{"what": "controls_rv_tile61", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1337, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:30:32+00:00"}
+{"what": "controls_rv_tile62", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1128, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:30:42+00:00"}
+{"what": "controls_rv_tile63", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1028, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:30:55+00:00"}
+{"what": "controls_rv_tile64", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1459, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:31:10+00:00"}
+{"what": "controls_rv_tile65", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1306, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:31:22+00:00"}
+{"what": "controls_rv_tile66", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1315, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:31:30+00:00"}
+{"what": "controls_rv_tile67", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1489, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:31:42+00:00"}
+{"what": "controls_rv_tile68", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1510, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T20:31:55+00:00"}
+{"name": "controls_rv", "tiles": 69, "union": 35444, "in_cone": 25040, "kept": 120, "mode": "tiled", "step": "live_controls", "utc": "2026-12-03T20:31:57+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 40, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T20:37:00+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "step": "live_datalink", "utc": "2026-12-03T20:37:20+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 719577, "seconds": 255.0, "step": "live_datalink", "utc": "2026-12-03T20:41:13+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 636991, "seconds": 256.1, "step": "live_datalink", "utc": "2026-12-03T20:41:15+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 636807, "seconds": 263.7, "step": "live_datalink", "utc": "2026-12-03T20:41:22+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 673830, "seconds": 268.2, "step": "live_datalink", "utc": "2026-12-03T20:42:03+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 40, "attempt": 2, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T20:42:13+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 638028, "seconds": 293.3, "step": "live_datalink", "utc": "2026-12-03T20:46:10+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 606791, "seconds": 295.1, "step": "live_datalink", "utc": "2026-12-03T20:46:13+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 667378, "seconds": 297.8, "step": "live_datalink", "utc": "2026-12-03T20:46:23+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 672761, "seconds": 309.6, "step": "live_datalink", "utc": "2026-12-03T20:47:15+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 40, "attempt": 3, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T20:47:35+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 675678, "seconds": 299.2, "step": "live_datalink", "utc": "2026-12-03T20:51:12+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 631474, "seconds": 300.4, "step": "live_datalink", "utc": "2026-12-03T20:51:16+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 574027, "seconds": 300.7, "step": "live_datalink", "utc": "2026-12-03T20:51:27+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 661940, "seconds": 296.6, "step": "live_datalink", "utc": "2026-12-03T20:52:15+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 23701, "seconds": 111.6, "step": "live_datalink", "utc": "2026-12-03T20:52:48+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21007, "seconds": 101.9, "step": "live_datalink", "utc": "2026-12-03T20:54:33+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 679343, "seconds": 285.7, "step": "live_datalink", "utc": "2026-12-03T20:56:01+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 658693, "seconds": 289.3, "step": "live_datalink", "utc": "2026-12-03T20:56:09+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 659588, "seconds": 286.5, "step": "live_datalink", "utc": "2026-12-03T20:56:16+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 27398, "seconds": 109.0, "step": "live_datalink", "utc": "2026-12-03T20:56:25+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 643152, "seconds": 284.7, "step": "live_datalink", "utc": "2026-12-03T20:57:03+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21144, "seconds": 111.3, "step": "live_datalink", "utc": "2026-12-03T20:58:19+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 20235, "seconds": 109.2, "step": "live_datalink", "utc": "2026-12-03T21:00:11+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 678183, "seconds": 290.6, "step": "live_datalink", "utc": "2026-12-03T21:00:54+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 615390, "seconds": 289.5, "step": "live_datalink", "utc": "2026-12-03T21:01:01+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 652480, "seconds": 287.3, "step": "live_datalink", "utc": "2026-12-03T21:01:06+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21013, "seconds": 93.8, "step": "live_datalink", "utc": "2026-12-03T21:01:48+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 620480, "seconds": 283.4, "step": "live_datalink", "utc": "2026-12-03T21:01:49+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 22288, "seconds": 115.7, "step": "live_datalink", "utc": "2026-12-03T21:03:47+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 24229, "seconds": 108.8, "step": "live_datalink", "utc": "2026-12-03T21:05:38+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 677433, "seconds": 292.2, "step": "live_datalink", "utc": "2026-12-03T21:05:49+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 597792, "seconds": 291.0, "step": "live_datalink", "utc": "2026-12-03T21:05:55+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 626440, "seconds": 296.7, "step": "live_datalink", "utc": "2026-12-03T21:06:06+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "step": "live_datalink", "utc": "2026-12-03T21:06:19+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 644933, "seconds": 308.7, "step": "live_datalink", "utc": "2026-12-03T21:07:01+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 26369, "seconds": 107.6, "step": "live_datalink", "utc": "2026-12-03T21:07:29+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21078, "seconds": 104.1, "step": "live_datalink", "utc": "2026-12-03T21:09:16+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 644345, "seconds": 283.8, "step": "live_datalink", "utc": "2026-12-03T21:10:36+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 693234, "seconds": 288.4, "step": "live_datalink", "utc": "2026-12-03T21:10:57+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 16726, "seconds": 109.3, "step": "live_datalink", "utc": "2026-12-03T21:11:08+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 682181, "seconds": 287.1, "step": "live_datalink", "utc": "2026-12-03T21:11:21+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 605844, "seconds": 282.3, "step": "live_datalink", "utc": "2026-12-03T21:11:46+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /data-server/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='gea.esac.es", "step": "live_datalink", "utc": "2026-12-03T21:12:10+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 17812, "seconds": 107.2, "step": "live_datalink", "utc": "2026-12-03T21:12:59+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:13:10+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 17460, "seconds": 124.6, "step": "live_datalink", "utc": "2026-12-03T21:15:30+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 595006, "seconds": 303.1, "step": "live_datalink", "utc": "2026-12-03T21:15:42+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 665095, "seconds": 304.1, "step": "live_datalink", "utc": "2026-12-03T21:16:05+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 616993, "seconds": 302.6, "step": "live_datalink", "utc": "2026-12-03T21:16:27+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 17742, "seconds": 114.9, "step": "live_datalink", "utc": "2026-12-03T21:17:28+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 647526, "seconds": 302.6, "step": "live_datalink", "utc": "2026-12-03T21:17:28+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 15585, "seconds": 120.9, "step": "live_datalink", "utc": "2026-12-03T21:19:31+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 590295, "seconds": 313.2, "step": "live_datalink", "utc": "2026-12-03T21:20:58+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 650473, "seconds": 312.5, "step": "live_datalink", "utc": "2026-12-03T21:21:20+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 18355, "seconds": 119.8, "step": "live_datalink", "utc": "2026-12-03T21:21:34+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 712598, "seconds": 312.4, "step": "live_datalink", "utc": "2026-12-03T21:21:42+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:21:45+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 684451, "seconds": 315.5, "step": "live_datalink", "utc": "2026-12-03T21:22:46+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21777, "seconds": 108.0, "step": "live_datalink", "utc": "2026-12-03T21:23:25+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:23:28+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 18069, "seconds": 116.6, "step": "live_datalink", "utc": "2026-12-03T21:25:40+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 682813, "seconds": 296.5, "step": "live_datalink", "utc": "2026-12-03T21:25:58+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 639220, "seconds": 301.7, "step": "live_datalink", "utc": "2026-12-03T21:26:25+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 726345, "seconds": 299.0, "step": "live_datalink", "utc": "2026-12-03T21:26:59+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21377, "seconds": 121.1, "step": "live_datalink", "utc": "2026-12-03T21:27:44+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 717832, "seconds": 301.3, "step": "live_datalink", "utc": "2026-12-03T21:27:51+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:28:02+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21711, "seconds": 122.8, "step": "live_datalink", "utc": "2026-12-03T21:29:50+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 700132, "seconds": 335.3, "step": "live_datalink", "utc": "2026-12-03T21:31:36+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 626292, "seconds": 333.5, "step": "live_datalink", "utc": "2026-12-03T21:32:01+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:32:09+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 20755, "seconds": 138.5, "step": "live_datalink", "utc": "2026-12-03T21:32:11+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 598088, "seconds": 341.5, "step": "live_datalink", "utc": "2026-12-03T21:32:44+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 687813, "seconds": 340.6, "step": "live_datalink", "utc": "2026-12-03T21:33:58+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 15524, "seconds": 113.4, "step": "live_datalink", "utc": "2026-12-03T21:34:08+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 16391, "seconds": 128.5, "step": "live_datalink", "utc": "2026-12-03T21:36:19+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:36:25+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 659409, "seconds": 321.5, "step": "live_datalink", "utc": "2026-12-03T21:37:01+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 528608, "seconds": 319.3, "step": "live_datalink", "utc": "2026-12-03T21:37:43+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 647604, "seconds": 317.7, "step": "live_datalink", "utc": "2026-12-03T21:38:04+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 24906, "seconds": 121.7, "step": "live_datalink", "utc": "2026-12-03T21:38:41+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:38:46+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 696656, "seconds": 320.3, "step": "live_datalink", "utc": "2026-12-03T21:39:21+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 20070, "seconds": 110.9, "step": "live_datalink", "utc": "2026-12-03T21:40:52+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 703422, "seconds": 322.4, "step": "live_datalink", "utc": "2026-12-03T21:42:26+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 670208, "seconds": 325.3, "step": "live_datalink", "utc": "2026-12-03T21:43:11+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 20927, "seconds": 139.7, "step": "live_datalink", "utc": "2026-12-03T21:43:15+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 658016, "seconds": 326.6, "step": "live_datalink", "utc": "2026-12-03T21:43:34+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "attempt": 1, "error": "ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))", "step": "live_datalink", "utc": "2026-12-03T21:43:49+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 612331, "seconds": 335.8, "step": "live_datalink", "utc": "2026-12-03T21:45:00+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 19421, "seconds": 129.9, "step": "live_datalink", "utc": "2026-12-03T21:45:28+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 21862, "seconds": 111.3, "step": "live_datalink", "utc": "2026-12-03T21:47:22+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 567654, "seconds": 322.4, "step": "live_datalink", "utc": "2026-12-03T21:47:52+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 653659, "seconds": 319.5, "step": "live_datalink", "utc": "2026-12-03T21:48:34+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 614675, "seconds": 314.2, "step": "live_datalink", "utc": "2026-12-03T21:49:19+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 19321, "seconds": 123.3, "step": "live_datalink", "utc": "2026-12-03T21:49:28+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 659570, "seconds": 303.0, "step": "live_datalink", "utc": "2026-12-03T21:50:06+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 17012, "seconds": 142.8, "step": "live_datalink", "utc": "2026-12-03T21:51:54+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 665607, "seconds": 336.2, "step": "live_datalink", "utc": "2026-12-03T21:53:31+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 18866, "seconds": 111.7, "step": "live_datalink", "utc": "2026-12-03T21:53:49+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 657196, "seconds": 327.6, "step": "live_datalink", "utc": "2026-12-03T21:54:04+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 599590, "seconds": 326.0, "step": "live_datalink", "utc": "2026-12-03T21:54:47+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 674987, "seconds": 325.4, "step": "live_datalink", "utc": "2026-12-03T21:55:34+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 22219, "seconds": 107.6, "step": "live_datalink", "utc": "2026-12-03T21:55:40+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 19987, "seconds": 103.1, "step": "live_datalink", "utc": "2026-12-03T21:57:26+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 720765, "seconds": 284.2, "step": "live_datalink", "utc": "2026-12-03T21:58:18+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 671303, "seconds": 282.3, "step": "live_datalink", "utc": "2026-12-03T21:58:50+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 23411, "seconds": 108.1, "step": "live_datalink", "utc": "2026-12-03T21:59:17+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 604566, "seconds": 280.3, "step": "live_datalink", "utc": "2026-12-03T21:59:31+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 659654, "seconds": 279.0, "step": "live_datalink", "utc": "2026-12-03T22:00:16+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 19150, "seconds": 104.4, "step": "live_datalink", "utc": "2026-12-03T22:01:04+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 18455, "seconds": 107.6, "step": "live_datalink", "utc": "2026-12-03T22:02:55+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 670496, "seconds": 285.0, "step": "live_datalink", "utc": "2026-12-03T22:03:06+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 671285, "seconds": 320.9, "step": "live_datalink", "utc": "2026-12-03T22:04:14+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 667937, "seconds": 330.2, "step": "live_datalink", "utc": "2026-12-03T22:05:04+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 19907, "seconds": 154.2, "step": "live_datalink", "utc": "2026-12-03T22:05:32+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 715724, "seconds": 333.7, "step": "live_datalink", "utc": "2026-12-03T22:05:53+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 27368, "seconds": 112.6, "step": "live_datalink", "utc": "2026-12-03T22:07:28+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 605538, "seconds": 335.5, "step": "live_datalink", "utc": "2026-12-03T22:08:44+00:00"}
+{"what": "ctl_ipd_0", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 200, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:08:57+00:00"}
+{"what": "ctl_ipd_200", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 200, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:04+00:00"}
+{"what": "ctl_ipd_400", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 200, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:08+00:00"}
+{"what": "ctl_ipd_target", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:12+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 688786, "seconds": 297.0, "step": "live_datalink", "utc": "2026-12-03T22:09:14+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 19833, "seconds": 103.7, "step": "live_datalink", "utc": "2026-12-03T22:09:14+00:00"}
+{"what": "ctl_spur_0", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 200, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:32+00:00"}
+{"what": "ctl_spur_200", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 200, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:36+00:00"}
+{"what": "ctl_spur_400", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 200, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:39+00:00"}
+{"what": "ctl_spur_target", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-03T22:09:41+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 651175, "seconds": 285.5, "step": "live_datalink", "utc": "2026-12-03T22:09:53+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 663427, "seconds": 274.4, "step": "live_datalink", "utc": "2026-12-03T22:10:30+00:00"}
+{"type": "EPOCH_PARAMETERS_RVS_SINGLE", "structure": "DATAMODEL_GAIA", "n_ids": 3, "files": 1, "bytes": 24460, "seconds": 100.4, "step": "live_datalink", "utc": "2026-12-03T22:10:58+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 619488, "seconds": 254.2, "step": "live_datalink", "utc": "2026-12-03T22:13:01+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 715330, "seconds": 258.1, "step": "live_datalink", "utc": "2026-12-03T22:14:14+00:00"}
+{"type": "EPOCH_ASTROMETRY", "structure": "DATAMODEL_GAIA", "n_ids": 8, "files": 1, "bytes": 644730, "seconds": 251.9, "step": "live_datalink", "utc": "2026-12-03T22:14:45+00:00"}
+{"what": "local_cmd_gaiadr4", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALQueryError: Maximum execution time (60 s) reached. Job aborted.", "step": "live_tap_error", "utc": "2026-12-04T08:57:12+00:00"}
+{"what": "local_cmd_gaiadr4", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 2, "error": "DALQueryError: Maximum execution time (60 s) reached. Job aborted.", "step": "live_tap_error", "utc": "2026-12-04T08:58:21+00:00"}
+{"what": "local_cmd_gaiadr4", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 3, "error": "DALQueryError: Maximum execution time (60 s) reached. Job aborted.", "step": "live_tap_error", "utc": "2026-12-04T09:00:02+00:00"}
+{"what": "local_cmd_gaiadr4", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 4, "error": "DALQueryError: Maximum execution time (60 s) reached. Job aborted.", "step": "live_tap_error", "utc": "2026-12-04T09:01:49+00:00"}
+{"what": "local_cmd_gaiadr3", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 20184, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T09:03:03+00:00"}
+{"what": "neighbours_extinction", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 2320, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T09:53:37+00:00"}
+{"what": "dr4_transit_tables", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 3, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:04:23+00:00"}
+{"what": "cnt_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:04:25+00:00"}
+{"what": "cols_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 7, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:04:28+00:00"}
+{"what": "hit_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:04:31+00:00"}
+{"what": "ctl_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:04:34+00:00"}
+{"what": "pos_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:04:36+00:00"}
+{"what": "cnt_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 1, "error": "DALQueryError: Job timeout/aborted.", "step": "live_tap_error", "utc": "2026-12-04T10:05:40+00:00"}
+{"what": "cnt_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 2, "error": "DALQueryError: Job timeout/aborted.", "step": "live_tap_error", "utc": "2026-12-04T10:06:47+00:00"}
+{"what": "cnt_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 3, "error": "DALQueryError: Job timeout/aborted.", "step": "live_tap_error", "utc": "2026-12-04T10:07:59+00:00"}
+{"what": "cnt_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 4, "error": "DALQueryError: Job timeout/aborted.", "step": "live_tap_error", "utc": "2026-12-04T10:09:21+00:00"}
+{"what": "dr4_transit_tables", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 3, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:22+00:00"}
+{"what": "cols_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 7, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:25+00:00"}
+{"what": "hit_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:29+00:00"}
+{"what": "ctl_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:31+00:00"}
+{"what": "pos_gaia_exoplanet_candidates", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:34+00:00"}
+{"what": "cols_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 8, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:35+00:00"}
+{"what": "hit_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 76, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:39+00:00"}
+{"what": "ctl_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:43+00:00"}
+{"what": "pos_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:45+00:00"}
+{"what": "cols_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 7, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:48+00:00"}
+{"what": "hit_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:51+00:00"}
+{"what": "ctl_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:53+00:00"}
+{"what": "pos_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:09:56+00:00"}
+{"what": "cnt_rvs_transit_description", "url": "https://gea.esac.esa.int/tap-server/tap", "attempt": 5, "error": "DALFormatError: ReadTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Read timed out. (read timeout=120)", "step": "live_tap_error", "utc": "2026-12-04T10:12:02+00:00"}
+{"what": "cnt_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:13:24+00:00"}
+{"what": "cols_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 7, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:13:26+00:00"}
+{"what": "hit_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 0, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:13:30+00:00"}
+{"what": "ctl_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:13:32+00:00"}
+{"what": "pos_vari_planetary_transit", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 1, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T10:13:34+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='tapvizier.cds.unistra.fr', port=443) at", "step": "live_tap_error", "utc": "2026-12-04T12:26:57+00:00"}
+{"what": "starhorse", "url": "http://tapvizier.u-strasbg.fr/TAPVizieR/tap", "attempt": 1, "error": "DALFormatError: ConnectTimeout: HTTPConnectionPool(host='tapvizier.u-strasbg.fr', port=80): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPConnection(host='tapvizier.u-strasbg.fr', port=80) at 0x23d76", "step": "live_tap_error", "utc": "2026-12-04T12:27:18+00:00"}
+{"what": "local_cmd_mh", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 20184, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T12:27:19+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cfa.harvard.edu/TAPVizieR/tap", "attempt": 1, "error": "DALFormatError: ConnectionError: HTTPSConnectionPool(host='tapvizier.cfa.harvard.edu', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by NameResolutionError(\"HTTPSConnection(host='tapvizier.cfa.harvard.edu', port=443)", "step": "live_tap_error", "utc": "2026-12-04T12:27:30+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap", "attempt": 2, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='tapvizier.cds.unistra.fr', port=443) at", "step": "live_tap_error", "utc": "2026-12-04T12:27:56+00:00"}
+{"what": "starhorse", "url": "http://tapvizier.u-strasbg.fr/TAPVizieR/tap", "attempt": 2, "error": "DALFormatError: ConnectTimeout: HTTPConnectionPool(host='tapvizier.u-strasbg.fr', port=80): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPConnection(host='tapvizier.u-strasbg.fr', port=80) at 0x23d76", "step": "live_tap_error", "utc": "2026-12-04T12:28:17+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cfa.harvard.edu/TAPVizieR/tap", "attempt": 2, "error": "DALFormatError: ConnectionError: HTTPSConnectionPool(host='tapvizier.cfa.harvard.edu', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by NameResolutionError(\"HTTPSConnection(host='tapvizier.cfa.harvard.edu', port=443)", "step": "live_tap_error", "utc": "2026-12-04T12:28:28+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap", "attempt": 3, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='tapvizier.cds.unistra.fr', port=443) at", "step": "live_tap_error", "utc": "2026-12-04T12:28:59+00:00"}
+{"what": "starhorse", "url": "http://tapvizier.u-strasbg.fr/TAPVizieR/tap", "attempt": 3, "error": "DALFormatError: ConnectTimeout: HTTPConnectionPool(host='tapvizier.u-strasbg.fr', port=80): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPConnection(host='tapvizier.u-strasbg.fr', port=80) at 0x23d76", "step": "live_tap_error", "utc": "2026-12-04T12:29:20+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cfa.harvard.edu/TAPVizieR/tap", "attempt": 3, "error": "DALFormatError: ConnectionError: HTTPSConnectionPool(host='tapvizier.cfa.harvard.edu', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by NameResolutionError(\"HTTPSConnection(host='tapvizier.cfa.harvard.edu', port=443)", "step": "live_tap_error", "utc": "2026-12-04T12:29:31+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap", "attempt": 4, "error": "DALFormatError: ConnectTimeout: HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPSConnection(host='tapvizier.cds.unistra.fr', port=443) at", "step": "live_tap_error", "utc": "2026-12-04T12:30:12+00:00"}
+{"what": "starhorse", "url": "http://tapvizier.u-strasbg.fr/TAPVizieR/tap", "attempt": 4, "error": "DALFormatError: ConnectTimeout: HTTPConnectionPool(host='tapvizier.u-strasbg.fr', port=80): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by ConnectTimeoutError(<HTTPConnection(host='tapvizier.u-strasbg.fr', port=80) at 0x23d76", "step": "live_tap_error", "utc": "2026-12-04T12:30:33+00:00"}
+{"what": "starhorse", "url": "https://tapvizier.cfa.harvard.edu/TAPVizieR/tap", "attempt": 4, "error": "DALFormatError: ConnectionError: HTTPSConnectionPool(host='tapvizier.cfa.harvard.edu', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync (Caused by NameResolutionError(\"HTTPSConnection(host='tapvizier.cfa.harvard.edu', port=443)", "step": "live_tap_error", "utc": "2026-12-04T12:30:44+00:00"}
+{"what": "nss_columns", "url": "https://gea.esac.esa.int/tap-server/tap", "rows": 8, "attempt": 1, "step": "live_tap", "utc": "2026-12-04T12:50:19+00:00"}

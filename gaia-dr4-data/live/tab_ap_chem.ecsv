@@ -1,0 +1,1321 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: fem_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.median}
+# - name: fem_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: fem_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: fem_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Fe/M] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: fem_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Fe/M] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Fe}
+# - name: fem_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Fe/M] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.min}
+# - name: fem_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.median}
+# - name: fem_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: fem_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: sife_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Silicon [Si/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: sife_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of silicon [Si/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: sife_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of silicon [Si/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: sife_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Si/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: sife_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Si/Fe] abundance
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: sife_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Si/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: sife_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Silicon [Si/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: sife_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Silicon [Si/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: sife_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Silicon [Si/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cafe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: cafe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cafe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cafe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Ca/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: cafe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Ca/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: cafe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Ca/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: cafe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: cafe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cafe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: tife_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: tife_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: tife_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: tife_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Ti/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: tife_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Ti/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: tife_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Ti/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: tife_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: tife_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: tife_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: mgfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: mgfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: mgfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: mgfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Mg/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: mgfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Mg/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: mgfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Mg/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: mgfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: mgfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: mgfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: ndfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: ndfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: ndfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: ndfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Nd/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: ndfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Nd/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: ndfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Nd/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: ndfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: ndfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: ndfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: feiim_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.median}
+# - name: feiim_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: feiim_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: feiim_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [FeII/M] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: feiim_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [FeII/M] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Fe}
+# - name: feiim_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [FeII/M] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.min}
+# - name: feiim_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.median}
+# - name: feiim_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: feiim_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Fe}
+# - name: sfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: sfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: sfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: sfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [S/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: sfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [S/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: sfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [S/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: sfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: sfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: sfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: zrfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: zrfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: zrfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: zrfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Zr/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: zrfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Zr/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: zrfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Zr/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: zrfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: zrfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: zrfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: nfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [N/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: nfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [N/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: nfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [N/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: nfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: nfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: crfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: crfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: crfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: crfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Cr/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.record}
+# - name: crfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Cr/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: crfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Cr/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: crfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: crfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: crfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cefe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: cefe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cefe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cefe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Ce/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: cefe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Ce/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.error;phys.abund.Z}
+# - name: cefe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Ce/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: cefe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: cefe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: cefe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nife_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: nife_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nife_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nife_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Ni/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: nife_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Ni/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nife_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Ni/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: nife_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: nife_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nife_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nafe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: nafe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nafe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nafe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Na/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: nafe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Na/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nafe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Na/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: nafe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: nafe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: nafe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: alfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: alfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: alfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: alfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Al/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: alfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Al/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: alfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Al/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: alfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: alfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: alfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: pfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: pfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: pfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: pfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [P/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: pfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [P/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: pfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [P/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: pfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: pfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: pfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of Phosphorus [P/Fe] element [X3/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: fem_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.mean}
+# - name: fem_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of neutral iron [Fe/M] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Fe}
+# - name: sife_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Silicon [Si/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: sife_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of silicon [Si/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: cafe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: cafe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Calcium [Ca/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: tife_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: tife_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Titanium [Ti/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: mgfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: mgfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Magnesium [Mg/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: ndfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of neodymium [Nd/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: ndfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Neodymium [Nd/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: feiim_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Fe;stat.mean}
+# - name: feiim_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of ionised iron [FeII/M] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Fe}
+# - name: sfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: sfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Sulphur [S/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: zrfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: zrfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Zirconium [Zr/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: nfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: nfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Nitrogen [N/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: crfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: crfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Chromium [Cr/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: cefe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: cefe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Cerium [Ce/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: nife_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: nife_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Nickel [Ni/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: nafe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: nafe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Sodium [Na/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: alfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: alfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Aluminum [Al/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: pfe_gspspec_epoch_mean
+#   unit: dex
+#   datatype: float32
+#   description: Mean abundance of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.mean}
+# - name: pfe_gspspec_epoch_std
+#   unit: dex
+#   datatype: float32
+#   description: Standard deviation of the abundance of Phosphorus [P/Fe] from GSP-Spec MatisseGauguin using epoch RVS spectra
+#   meta: !!omap
+#   - {ucd: stat.stdev;phys.abund.Z}
+# - name: clfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Chlorine [Cl/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: clfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Chlorine [Cl/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: clfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Chlorine [Cl/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: clfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Cl/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: clfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Cl/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: clfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Cl/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: clfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Chlorine [Cl/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: clfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Chlorine [Cl/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: clfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Chlorine [Cl/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: kfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Potassium [K/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: kfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Potassium [K/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: kfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Potassium [K/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: kfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [K/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: kfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [K/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: kfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [K/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: kfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Potassium [K/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: kfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Potassium [K/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: kfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Potassium [K/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: srfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Strontium [Sr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: srfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Strontium [Sr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: srfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Strontium [Sr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: srfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Sr/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: srfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Sr/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: srfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Sr/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: srfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Strontium [Sr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: srfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Strontium [Sr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: srfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Strontium [Sr/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: smfe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Samarium [Sm/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: smfe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Samarium [Sm/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: smfe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Samarium [Sm/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: smfe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Sm/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: smfe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Sm/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: smfe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Sm/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: smfe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Samarium [Sm/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: smfe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Samarium [Sm/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: smfe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Samarium [Sm/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: hffe_gspspec
+#   unit: dex
+#   datatype: float32
+#   description: Abundance of Hafnium [Hf/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: hffe_gspspec_lower
+#   unit: dex
+#   datatype: float32
+#   description: 16th percentile of the abundance of Hafnium [Hf/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: hffe_gspspec_upper
+#   unit: dex
+#   datatype: float32
+#   description: 84th percentile of the abundance of Hafnium [Hf/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: hffe_gspspec_nlines
+#   datatype: int32
+#   description: Number of lines used for [Hf/Fe] abundance estimation
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: hffe_gspspec_linescatter
+#   unit: dex
+#   datatype: float32
+#   description: Uncertainty estimation of [Hf/Fe] abundance
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: hffe_gspspec_ulim
+#   unit: dex
+#   datatype: float32
+#   description: Minimum value of [Hf/Fe] that can be measured.
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.min}
+# - name: hffe_gspspec_calib
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated abundance of Hafnium [Hf/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: phys.abund.Z;stat.median}
+# - name: hffe_gspspec_calib_lower
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 16th percentile of the abundance of Hafnium [Hf/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# - name: hffe_gspspec_calib_upper
+#   unit: dex
+#   datatype: float32
+#   description: Calibrated 84th percentile of the abundance of Hafnium [Hf/Fe] from GSP-Spec MatisseGauguin
+#   meta: !!omap
+#   - {ucd: stat.value;phys.abund.Z}
+# schema: astropy-2.0
+solution_id source_id fem_gspspec fem_gspspec_lower fem_gspspec_upper fem_gspspec_nlines fem_gspspec_linescatter fem_gspspec_ulim fem_gspspec_calib fem_gspspec_calib_lower fem_gspspec_calib_upper sife_gspspec sife_gspspec_lower sife_gspspec_upper sife_gspspec_nlines sife_gspspec_linescatter sife_gspspec_ulim sife_gspspec_calib sife_gspspec_calib_lower sife_gspspec_calib_upper cafe_gspspec cafe_gspspec_lower cafe_gspspec_upper cafe_gspspec_nlines cafe_gspspec_linescatter cafe_gspspec_ulim cafe_gspspec_calib cafe_gspspec_calib_lower cafe_gspspec_calib_upper tife_gspspec tife_gspspec_lower tife_gspspec_upper tife_gspspec_nlines tife_gspspec_linescatter tife_gspspec_ulim tife_gspspec_calib tife_gspspec_calib_lower tife_gspspec_calib_upper mgfe_gspspec mgfe_gspspec_lower mgfe_gspspec_upper mgfe_gspspec_nlines mgfe_gspspec_linescatter mgfe_gspspec_ulim mgfe_gspspec_calib mgfe_gspspec_calib_lower mgfe_gspspec_calib_upper ndfe_gspspec ndfe_gspspec_lower ndfe_gspspec_upper ndfe_gspspec_nlines ndfe_gspspec_linescatter ndfe_gspspec_ulim ndfe_gspspec_calib ndfe_gspspec_calib_lower ndfe_gspspec_calib_upper feiim_gspspec feiim_gspspec_lower feiim_gspspec_upper feiim_gspspec_nlines feiim_gspspec_linescatter feiim_gspspec_ulim feiim_gspspec_calib feiim_gspspec_calib_lower feiim_gspspec_calib_upper sfe_gspspec sfe_gspspec_lower sfe_gspspec_upper sfe_gspspec_nlines sfe_gspspec_linescatter sfe_gspspec_ulim sfe_gspspec_calib sfe_gspspec_calib_lower sfe_gspspec_calib_upper zrfe_gspspec zrfe_gspspec_lower zrfe_gspspec_upper zrfe_gspspec_nlines zrfe_gspspec_linescatter zrfe_gspspec_ulim zrfe_gspspec_calib zrfe_gspspec_calib_lower zrfe_gspspec_calib_upper nfe_gspspec nfe_gspspec_lower nfe_gspspec_upper nfe_gspspec_nlines nfe_gspspec_linescatter nfe_gspspec_ulim nfe_gspspec_calib nfe_gspspec_calib_lower nfe_gspspec_calib_upper crfe_gspspec crfe_gspspec_lower crfe_gspspec_upper crfe_gspspec_nlines crfe_gspspec_linescatter crfe_gspspec_ulim crfe_gspspec_calib crfe_gspspec_calib_lower crfe_gspspec_calib_upper cefe_gspspec cefe_gspspec_lower cefe_gspspec_upper cefe_gspspec_nlines cefe_gspspec_linescatter cefe_gspspec_ulim cefe_gspspec_calib cefe_gspspec_calib_lower cefe_gspspec_calib_upper nife_gspspec nife_gspspec_lower nife_gspspec_upper nife_gspspec_nlines nife_gspspec_linescatter nife_gspspec_ulim nife_gspspec_calib nife_gspspec_calib_lower nife_gspspec_calib_upper nafe_gspspec nafe_gspspec_lower nafe_gspspec_upper nafe_gspspec_nlines nafe_gspspec_linescatter nafe_gspspec_ulim nafe_gspspec_calib nafe_gspspec_calib_lower nafe_gspspec_calib_upper alfe_gspspec alfe_gspspec_lower alfe_gspspec_upper alfe_gspspec_nlines alfe_gspspec_linescatter alfe_gspspec_ulim alfe_gspspec_calib alfe_gspspec_calib_lower alfe_gspspec_calib_upper pfe_gspspec pfe_gspspec_lower pfe_gspspec_upper pfe_gspspec_nlines pfe_gspspec_linescatter pfe_gspspec_ulim pfe_gspspec_calib pfe_gspspec_calib_lower pfe_gspspec_calib_upper fem_gspspec_epoch_mean fem_gspspec_epoch_std sife_gspspec_epoch_mean sife_gspspec_epoch_std cafe_gspspec_epoch_mean cafe_gspspec_epoch_std tife_gspspec_epoch_mean tife_gspspec_epoch_std mgfe_gspspec_epoch_mean mgfe_gspspec_epoch_std ndfe_gspspec_epoch_mean ndfe_gspspec_epoch_std feiim_gspspec_epoch_mean feiim_gspspec_epoch_std sfe_gspspec_epoch_mean sfe_gspspec_epoch_std zrfe_gspspec_epoch_mean zrfe_gspspec_epoch_std nfe_gspspec_epoch_mean nfe_gspspec_epoch_std crfe_gspspec_epoch_mean crfe_gspspec_epoch_std cefe_gspspec_epoch_mean cefe_gspspec_epoch_std nife_gspspec_epoch_mean nife_gspspec_epoch_std nafe_gspspec_epoch_mean nafe_gspspec_epoch_std alfe_gspspec_epoch_mean alfe_gspspec_epoch_std pfe_gspspec_epoch_mean pfe_gspspec_epoch_std clfe_gspspec clfe_gspspec_lower clfe_gspspec_upper clfe_gspspec_nlines clfe_gspspec_linescatter clfe_gspspec_ulim clfe_gspspec_calib clfe_gspspec_calib_lower clfe_gspspec_calib_upper kfe_gspspec kfe_gspspec_lower kfe_gspspec_upper kfe_gspspec_nlines kfe_gspspec_linescatter kfe_gspspec_ulim kfe_gspspec_calib kfe_gspspec_calib_lower kfe_gspspec_calib_upper srfe_gspspec srfe_gspspec_lower srfe_gspspec_upper srfe_gspspec_nlines srfe_gspspec_linescatter srfe_gspspec_ulim srfe_gspspec_calib srfe_gspspec_calib_lower srfe_gspspec_calib_upper smfe_gspspec smfe_gspspec_lower smfe_gspspec_upper smfe_gspspec_nlines smfe_gspspec_linescatter smfe_gspspec_ulim smfe_gspspec_calib smfe_gspspec_calib_lower smfe_gspspec_calib_upper hffe_gspspec hffe_gspspec_lower hffe_gspspec_upper hffe_gspspec_nlines hffe_gspspec_linescatter hffe_gspspec_ulim hffe_gspspec_calib hffe_gspspec_calib_lower hffe_gspspec_calib_upper
+1636464728270176259 2991678303464551808 "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""

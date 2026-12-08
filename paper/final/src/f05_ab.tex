@@ -1,0 +1,83 @@
+\headroom{7.5}
+\section{The transiting companion Ab} \label{sec:ab}
+
+\subsection{The velocity amplitude} \label{sec:kexp}
+
+A body of mass $M_{\rm Ab}$ on a circular orbit of period $P$ and inclination $i_{\rm in}$ moves its star along the line of sight with a semi-amplitude
+\begin{equation}
+K=\left(\frac{2\pi G}{P}\right)^{1/3}\frac{M_{\rm Ab}\sin i_{\rm in}}{\left(M_\star+M_{\rm Ab}\right)^{2/3}} , \label{eq:K}
+\end{equation}
+which for \target\ is \nKrefThirteen\,\kms\ at $13\,\mjup$, \nKrefHBL\,\kms\ at the hydrogen-burning limit ($0.075\,\msun$) and \nKref\,\kms\ at $\nMvlms\,\msun$. The period and the time of transit are known from \tess, and the astrometric orbit fixes the velocity curve $v_{\rm B}(t)$ of the centre of mass of the inner pair up to its sign $S$, because astrometry alone cannot tell which node is the ascending one. The model for the velocities is therefore
+\begin{equation}
+v(t)=\gamma-K\sin\left[\frac{2\pi\left(t-T_0\right)}{P}\right]+S\,v_{\rm B}(t), \label{eq:rvfixed}
+\end{equation}
+with $S=\pm1$, and with $K$, $\gamma$ and a noise term added in quadrature to the errors (\nFvJitAd\,\kms) as free parameters, fitted to the \nNrvGood\ velocities of the \gaia\ pipeline. The velocities choose the sign, the other being worse by $\Delta\chi^2=\nNodePipe$, which fixes the ascending node of the outer orbit at $\nOmOutAsc^\circ$ (Figure~\ref{fig:rv}c). The fit gives $K=\nKfixPipe\pm\nKfixPipeErr$\,\kms\ and $\gamma=\nGamma\pm\nGammaErr$\,\kms\ (Table~\ref{tab:kmass}). With the amplitude of $v_{\rm B}$ left free, it comes out at $\nSfreeAbs\pm\nSfreeAbsErr$ of the predicted one, so the velocities also see the outer orbit, at two standard deviations, and $K$ becomes \nKjoint\,\kms; I carry the difference, \nKouterShift\,\kms, as a systematic uncertainty. The catalogue orbit used here carries a flag for the availability and use of radial velocities, set to 1, whose meaning I could not establish; with my own orbit from the positions alone, $K=\nKownOrbit$\,\kms.
+
+The pipeline velocities could share an error that another extraction would not, so I measured the velocities again from the epoch spectra, in two ways: by cross-correlating each spectrum with the mean of all the others, and with a parametric template of the Ca\,{\sc ii} triplet fitted to the stacked spectrum. They give $K=\nKfixLoo\pm\nKfixLooErr$ and $\nKfixCaT\pm\nKfixCaTErr$\,\kms, and a signal of \nSpecInjK\,\kms\ injected into the spectra with shuffled epochs is recovered as $\nSpecInjRecA\pm\nSpecInjSDA$ and $\nSpecInjRec\pm\nSpecInjSD$\,\kms. The spectra stacked near the two quadratures are displaced by $\nStackDv\pm\nStackDvErr$\,\kms, where \nStackExp\,\kms\ is expected. The template matters: with the mean spectrum of the catalogue, which contains the noise of every epoch, the amplitude falls to \nKbroken\,\kms, because at a signal-to-noise ratio of \nSpecSNR\ each measured shift is pulled towards zero.
+
+\begin{figure*}[t!]
+\includegraphics[width=\linewidth]{figures_v5/fig_rv.pdf}
+\caption{The \gaia\ DR4 radial velocities of \target. (a) Pipeline velocities folded on the \tess\ ephemeris after subtracting the centre-of-mass velocity and the outer orbit. Grey: single epochs; black: weighted means in eight phase bins; red: the fitted sinusoid, whose phase is fixed by the transits. (b) The same for velocities that I measured from the epoch spectra with a template of the Ca\,{\sc ii} triplet. (c) Pipeline velocities after subtracting the 11.62-day orbit, folded on the 790-day orbit. Red: the velocity curve predicted by the astrometric orbit with the node that the velocities prefer; dashed blue: the other node.\label{fig:rv}}
+\end{figure*}
+
+\begingroup\setlength{\tabcolsep}{4pt}
+\begin{deluxetable*}{R{5.6cm}cccccc}[t!]
+\tabletypesize{\footnotesize}
+\tablecaption{Velocity semi-amplitude of the F star on the 11.62-day orbit and the resulting mass of Ab\label{tab:kmass}}
+\tablehead{\colhead{Velocities and model} & \colhead{$N$} & \colhead{$K$ (\kms)} & \colhead{BIC of three models} & \colhead{$\Delta\chi^2$ (node)} & \colhead{$M_{\rm Ab}$ ($\msun$)} & \colhead{$P(<0.075\,\msun)$}}
+\startdata
+Pipeline, outer orbit fixed (\textbf{adopted}) & \nNPipe & $\nKfixPipe\pm\nKfixPipeErr$ & \nBICfixPipe, \nBICfreePipe, \nBICquadPipe & \nNodePipe & $\nMbPipe\pm\nMbPipeErr$ & \nPhblPipe \\
+Spectra, Ca\,{\sc ii} template, outer orbit fixed & \nNCaT & $\nKfixCaT\pm\nKfixCaTErr$ & \nBICfixCaT, \nBICfreeCaT, \nBICquadCaT & \nNodeCaT & $\nMbCaT\pm\nMbCaTErr$ & \nPhblCaT \\
+Spectra, leave-one-out template, outer orbit fixed & \nNLoo & $\nKfixLoo\pm\nKfixLooErr$ & \nBICfixLoo, \nBICfreeLoo, \nBICquadLoo & \nNodeLoo & $\nMbLoo\pm\nMbLooErr$ & \nPhblLoo \\
+Pipeline, parabola in place of the outer orbit (Equation~\ref{eq:rvtrend}; biased) & \nNPipe & $\nKpre\pm\nKpreErr$ & \nodata & \nodata & $\nMbPreMC\pm\nMbPreMCErr$ & \nPhblPre \\
+\gaia\ catalogue, spectroscopic orbit (eccentricity free) & \nGsbN & $\nGsbK\pm\nGsbKerr$ & \nodata & \nodata & \nodata & \nodata \\
+\enddata
+\tablecomments{$N$ is the number of velocities. The three BIC values compare, on the same data, the outer orbit of the \gaia\ catalogue fixed at its astrometric amplitude (Equation~\ref{eq:rvfixed}), the same with a free amplitude, and a parabola in time in place of the outer orbit; a lower value is better, and values in different rows cannot be compared. $\Delta\chi^2$ (node) is the penalty for the other sign of $S$. Masses assume $M_\star=\nMstar\pm\nMstarErr\,\msun$ and a circular orbit; the last column is the probability that the mass of Ab is below $0.075\,\msun$. The parabola is not orthogonal to the 11.62-day sinusoid at these epochs and biases $K$ upwards by \nKbiasInj\,\kms.}
+\end{deluxetable*}
+\endgroup
+
+\subsection{Significance of the velocity signal} \label{sec:ksig}
+
+The test fixed before the release fits the target and the \nNctlRV\ control stars, which have no transit ephemeris and no known outer orbit, with
+\begin{equation}
+\begin{split}
+v(t)={}&\gamma+c_1\left(t-\bar t\,\right)+c_2\left(t-\bar t\,\right)^2\\
+&-K\sin\left[\frac{2\pi\left(t-T_0\right)}{P}\right]
+\end{split} \label{eq:rvtrend}
+\end{equation}
+at the period and phase of the transits, the parabola standing for an outer companion of unknown period, and a common noise term of \nCtlJit\,\kms, the median of the controls. Its criterion, a likelihood ratio above $e^{\nPreLnLR}$ for an amplitude of \nKrefFrozen\,\kms\ against none with the sign that the transit phase requires (the amplitude of a $\nMvlms\,\msun$ star for the stellar mass of \nMstarFrozen\,$\msun$ in use when the criterion was fixed), is met by the target ($K=\nKpre\pm\nKpreErr$\,\kms, a likelihood ratio of $e^{\nLnLR}$) and by \nRVCnRulew\ controls (\nRVCruleFrac), with likelihood ratios up to $e^{\nRVClnLRmax}$. A check of the noise model fixed with the test failed: the ratios $K/\sigma_K$ of the controls should have a standard deviation of $1\pm0.2$ but have \nCtlKsd, because \nRVCnHigh\ of them vary in velocity themselves, by up to \nRVCjitMax\,\kms, for which one common noise term is wrong. With a noise term fitted to each star, as the rule for that case required, the standard deviation is \nRVCsdOwn\ and the largest ratio \nRVCmaxOwn, where the target has \nFvRVCtargetOwn. Rather than a probability from either distribution, I quote the rank of the target among the controls with the common noise term, the less favourable of the two; this reading I chose after the release. One control has a larger $|K|/\sigma_K$, with the sign that a body transiting at $T_0$ cannot produce ($K=\nRVCbigK$\,\kms; a variable with a scatter of \nRVCbigJit\,\kms). None reaches the target with the right sign, so the false-alarm probability is at most $1/\nNctlRVplus=\nRVCfapSigned$, the smallest value that \nNctlRV\ controls can give, and $\nRVCnGEplus/\nNctlRVplus=\nRVCfap$ if the sign is ignored.
+
+Further checks use no control stars. Shuffling the velocities among the epochs \nPermN\ times, either together with their errors or as residuals in units of their errors, never reached the observed amplitude ($p<\nPermP$); a third scheme, which moves the velocities and leaves the errors at their epochs and errs on the cautious side, reached it in \nPermThreeN\ of \nPermThreeTot\ shuffles ($\nPermThreeP$). The catalogue found its spectroscopic orbit by a period search in the same velocities, without the transits, and its period lies \nSBdP\,d (\nGsbDP\ standard deviations) from the \tess\ period. If that orbit were spurious and its period drawn uniformly in $\log P$ between 1 and 100\,d, a period within \nSBdP\,d of the \tess\ period, on either side, would arise with a probability of \nSBpNarrow\ (\nSBpWide\ between 0.2 and 2000\,d); the window is set by the observed offset, and the test uses the same velocities, but no choice of control stars or of a noise model. A periodogram that uses nothing from \tess\ peaks at \nPgBest\,d, but not by a margin that would make it a detection by itself: fits at \nKwrongN\ wrong periods between 2 and 60\,d reach amplitudes of up to \nKwrongMax\,\kms\ (\nKwrongMaxRes\,\kms\ after the fitted signal is subtracted), so the significance belongs to the test at the period and phase that \tess\ fixes. The periodogram shows no comparable power at twice the period ($\Delta\chi^2=\nPgAtP$ at $P$ and \nPgAtTwoP\ at $2P$), so the velocities do not vary as they would if the transits were the eclipses of two similar stars. Leaving out any epoch moves $K$ within \nKjackLo--\nKjackHi\,\kms, and errors with heavy tails (Student $t$ with four degrees of freedom) give $\nKtee\pm\nKteeErr$\,\kms.
+
+\subsection{Mass, radius and nature} \label{sec:nature}
+
+For a stellar mass of $\nMstar\pm\nMstarErr\,\msun$ and the inclination from the transit, Equation~(\ref{eq:K}) gives Ab a mass of $\nMbPipe\pm\nMbPipeErr\,\msun$ ($\nMbPipeMJ\,\mjup$) from the pipeline velocities and $\nMbCaT\pm\nMbCaTErr\,\msun$ from the re-extracted ones, a dynamical mass that uses no model of low-mass stars. The mass table of the \gaia\ catalogue gives, from its own spectroscopic orbit and $\nGmSBone\,\msun$ for the F star, only a 16th percentile for the minimum mass of the companion, $\nGmSBtwoLo\,\msun$; the mass here is lower because the amplitude of that orbit, fitted with the eccentricity free and without the transits, is higher by about one standard deviation ($\nGsbK\pm\nGsbKerr$ against $\nKfixPipe\pm\nKfixPipeErr$\,\kms). From the velocities alone the probability that Ab lies below the hydrogen-burning limit is \nPhblCaT--\nPhblPipe, and a planet, which would need $K<\nKrefThirteen$\,\kms, lies \nKplanetSig\ standard deviations from the adopted value. The radius is $R_{\rm Ab}=\nRb\pm\nRbErr\,\rsun=\nRbJ\pm\nRbJErr\,\rjup$ (\nRbJRaw\,$\rjup$ without the parallax correction), plus the systematic \nKtotPct\ of Section~\ref{sec:fit}. The models of \citet{baraffe2015} at 3\,Gyr give \nBHRten\ and \nBHReleven\,$\rsun$ at 0.10 and $0.11\,\msun$, so the radius corresponds to about \nFvMbRadAbout\,$\msun$, or $\nMbRad\,\msun$ (\nMbRadLo--\nMbRadHi) if radii may exceed the models by $3\pm5$\%; \citet{davis2026} measure $0.3\pm1.6$\% for 66 such stars. Both agree with the dynamical mass (Figure~\ref{fig:mr}), and the velocity amplitude and the radius together give $\nMbComb\pm\nMbCombErr\,\msun$ through the models. Such a star has about \nBHTeleven\,K and contributes \nLightAb\ of the light in $G$, which is why neither its lines nor its eclipse are seen.
+
+\begin{figure}
+\includegraphics[width=\linewidth]{figures_v5/fig_mr.pdf}
+\caption{Mass and radius of Ab (red: mass from the pipeline velocities; orange: from the re-extracted velocities), compared with the low-mass companions in the eclipsing binaries of \citet{davis2026} (blue) and with the models of \citet{baraffe2015} at three ages (grey lines). The mass is dynamical (Equation~\ref{eq:K}); the radius comes from the transit depth and the radius of the F star.\label{fig:mr}}
+\end{figure}
+
+To classify Ab, I weighed three classes: giant planets of 0.3 to $13\,\mjup$, brown dwarfs of $13\,\mjup$ to $0.075\,\msun$, and stars of 0.075 to $0.2\,\msun$. Before the velocities, the occurrence of each class at this period \citep{santerne2016,moe2017}, the likelihood of the measured radius, the secondary-eclipse data and the metallicity of the host \citep{fischer2005} give \nPriStarCorr\ for a star, \nPriGPcorr\ for a giant planet and \nPriBDcorr\ for a brown dwarf, and \nPriSEBcorr\ for a pair of eclipsing stars bound to the F star (Section~\ref{sec:alt}); these numbers depend more on the population statistics than on the data. With the radius likelihood taken out, the priors are \nFvPriStarR, \nFvPriGPR\ and \nFvPriBDR. I computed the posterior of each class from the likelihoods of $K$ and of the radius, with masses uniform in $\log M$ within each class, the radii of \citet{baraffe2015} with the allowance above for stars and brown dwarfs and $1.15\pm0.20\,\rjup$ for planets, for \nNcomb\ combinations of the choices of $K$, distance and error model (Table~\ref{tab:class}). A brown dwarf as large as Ab must be younger than a few hundred million years, so the result depends on the age prior. With the age from \gaia, or with ages uniform between 50\,Myr and 6\,Gyr, Ab is a star with a probability of at least \nFvStarUnif; under the least favourable prior tried, uniform in $\log$ age, which puts \nFvYoungPriLog\ of its weight below 0.3\,Gyr, at least \nFvStarLog. The further \nKtotPct\ in the radius lowers these limits to \nFvStarUnifSys\ and \nFvStarLogSys.
+
+\begingroup\setlength{\tabcolsep}{2pt}
+\begin{deluxetable}{lccc}
+\tabletypesize{\footnotesize}
+\tablecaption{Posterior probability of each class for Ab, from the velocity amplitude and the radius\label{tab:class}}
+\tablehead{\colhead{Age prior} & \colhead{Star} & \colhead{Giant planet} & \colhead{Brown dwarf}}
+\startdata
+\multicolumn{4}{c}{\textit{Adopted combination}} \\
+\gaia\ FLAME age & \nFvAgeStarAdFlame & \nFvAgeGPAdFlame & \nFvAgeBDAdFlame \\
+Uniform, 0.05--6\,Gyr & \nFvAgeStarAdUnif & \nFvAgeGPAdUnif & \nFvAgeBDAdUnif \\
+Log-uniform, 0.05--6\,Gyr & \nFvAgeStarAdLog & \nFvAgeGPAdLog & \nFvAgeBDAdLog \\
+\multicolumn{4}{c}{\textit{Least favourable of \nNcomb\ combinations}} \\
+\gaia\ FLAME age & $\geq$\nFvStarFlame & $\leq$\nFvAgeGPFlame & $\leq$\nFvAgeBDFlame \\
+Uniform, 0.05--6\,Gyr & $\geq$\nFvStarUnif & $\leq$\nFvAgeGPUnif & $\leq$\nFvAgeBDUnif \\
+Log-uniform, 0.05--6\,Gyr & $\geq$\nFvStarLog & $\leq$\nFvAgeGPLog & $\leq$\nFvAgeBDLog \\
+\enddata
+\tablecomments{Prior probabilities: star \nFvPriStarR, giant planet \nFvPriGPR, brown dwarf \nFvPriBDR. The adopted combination uses the pipeline velocities with the outer orbit fixed, the corrected parallax and Gaussian errors; the combinations vary the velocities and the model of the outer orbit (nine choices), the distance (two) and the error model of $K$ (Gaussian or Student $t$). The FLAME prior is a split normal distribution in $\log$ age with median \nAgeFlame\,Gyr and 68\% interval \nAgeFlameLo--\nAgeFlameHi\,Gyr. Entries are means over Monte Carlo runs of two million draws; a limit lies three standard errors beyond the mean, for the less favourable of two interpolations of the model radii. In the lower block each entry is the extreme over the combinations, so a row need not sum to 100\%.}
+\end{deluxetable}
+\endgroup
+
+The eccentricity of the inner orbit is not measured. The catalogue orbit has $e=\nGsbE\pm\nGsbEerr$; in my fits a free phase comes out $\nPhaseOff\pm\nPhaseOffErr^\circ$ from the transit phase and a second harmonic has $\nHtwo\pm\nHtwoErr$\,\kms; and the ratio of $a/R_\star$ from the transit shape to that from Kepler's third law is $\nGobs^{+\nGobsUp}_{-\nGobsDn}$ \citep{dawson2012}. Depending on the prior on $e$, the probability that $e>0.2$ is \nPeccLo--\nPeccHi. All masses assume a circular orbit; for $e=0.2$ the mass from Equation~(\ref{eq:K}) would be \nMassEcc\ lower.
+

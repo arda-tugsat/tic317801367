@@ -1,0 +1,29 @@
+AF search: {"label": "AF", "n_windows": 975, "n_good": 961, "n_transits": 126, "median_flux_e": 455180.0258532996, "median_red_chi2": 72.87378266900764, "max_z": 2.9159762362455806, "max_at": {"rho_mas": 525.0, "theta_deg": 95.0, "f": 0.0005066035614718507}, "min_z": -5.2230415103661345, "n_cells": 2952, "frac_abs_z_gt3": 0.011517615176151762, "n_z_gt5": 0}
+AF splits of the strongest cell: {"fov0": {"f": 0.00038312940244702824, "n": 510}, "fov1": {"f": 0.0006633475899703214, "n": 451}, "first_half": {"f": 0.0005791789166015206, "n": 476}, "second_half": {"f": 0.0003933483196001453, "n": 485}}
+   AF injection {"rho_mas": 120.0, "f_inj": 0.002, "recovered_fraction": 0.6894015325443292, "sd": 0.03846150464990208, "n": 4}
+   AF injection {"rho_mas": 180.0, "f_inj": 0.002, "recovered_fraction": 0.764116713314466, "sd": 0.0073382739572585825, "n": 4}
+   AF injection {"rho_mas": 250.0, "f_inj": 0.002, "recovered_fraction": 0.8027087655902, "sd": 0.010586242897269242, "n": 4}
+   AF injection {"rho_mas": 350.0, "f_inj": 0.002, "recovered_fraction": 0.7944019524334128, "sd": 0.03215926355064966, "n": 4}
+   AF injection {"rho_mas": 500.0, "f_inj": 0.002, "recovered_fraction": 0.8565763654587274, "sd": 0.006941871433802756, "n": 4}
+   AF injection {"rho_mas": 650.0, "f_inj": 0.002, "recovered_fraction": 0.8723392408705869, "sd": 0.013907482526215589, "n": 4}
+convention: {"slope": 0.9853615081671511, "offset_mas": -0.7339165435125592, "rms_mas": 1.492738202427089, "corr": 0.9713269952273007, "corr_wrong_convention": 0.40977418195653803, "pred_range_mas": [-13.962007932784253, 14.491116221180436], "note": "slope +1 and corr ~1 = samples run along the scan direction at position angle scan_pos_angle (east of north)"}
+SM search: {"label": "SM", "n_windows": 124, "n_good": 115, "n_transits": 124, "median_flux_e": 296512.83718469436, "median_red_chi2": 28.688547186144724, "max_z": 3.665430802981442, "max_at": {"rho_mas": 1700.0, "theta_deg": 205.0, "f": -5.174504903617536e-05}, "min_z": -3.1701095603908223, "n_cells": 1944, "frac_abs_z_gt3": 0.00360082304526749, "n_z_gt5": 0}
+SM splits of the strongest cell: {"fov0": {"f": 2.028205228964202e-05, "n": 66}, "fov1": {"f": -0.00012700286118524256, "n": 49}}
+   SM injection {"rho_mas": 800.0, "f_inj": 0.002, "recovered_fraction": 0.7521663471727172, "sd": 0.05877948072062351, "n": 4}
+   SM injection {"rho_mas": 1100.0, "f_inj": 0.002, "recovered_fraction": 0.8141474615810212, "sd": 0.046666708778534696, "n": 4}
+   SM injection {"rho_mas": 1400.0, "f_inj": 0.002, "recovered_fraction": 0.8344235440994806, "sd": 0.03234463372353623, "n": 4}
+   SM injection {"rho_mas": 1700.0, "f_inj": 0.002, "recovered_fraction": 0.8526635799823955, "sd": 0.02297074099268016, "n": 4}
+   SM injection {"rho_mas": 2000.0, "f_inj": 0.002, "recovered_fraction": 0.8863271559069736, "sd": 0.044441933690909506, "n": 4}
+  AF 5-sigma limit at 120 mas (89 au): dG > 5.2 (conservative 5.2), recovery 0.69
+  AF 5-sigma limit at 180 mas (133 au): dG > 5.9 (conservative 5.9), recovery 0.76
+  AF 5-sigma limit at 255 mas (189 au): dG > 6.6 (conservative 6.6), recovery 0.80
+  AF 5-sigma limit at 345 mas (256 au): dG > 8.2 (conservative 8.2), recovery 0.79
+  AF 5-sigma limit at 495 mas (367 au): dG > 7.8 (conservative 7.8), recovery 0.85
+  AF 5-sigma limit at 645 mas (478 au): dG > 7.4 (conservative 7.4), recovery 0.87
+  SM 5-sigma limit at 800 mas (593 au): dG > 6.7 (conservative 6.7), recovery 0.75
+  SM 5-sigma limit at 1000 mas (741 au): dG > 7.9 (conservative 7.9), recovery 0.79
+  SM 5-sigma limit at 1250 mas (926 au): dG > 8.4 (conservative 8.4), recovery 0.82
+  SM 5-sigma limit at 1500 mas (1112 au): dG > 8.3 (conservative 8.3), recovery 0.84
+  SM 5-sigma limit at 1750 mas (1297 au): dG > 8.5 (conservative 8.5), recovery 0.86
+  SM 5-sigma limit at 2000 mas (1482 au): dG > 8.3 (conservative 8.3), recovery 0.89
+written

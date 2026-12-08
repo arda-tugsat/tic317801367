@@ -1,0 +1,38 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: source_id
+#   datatype: int64
+#   description: Source identifier in Gaia DR4
+#   meta: !!omap
+#   - {ucd: meta.id.cross;meta.main}
+# - name: dr3_source_id
+#   datatype: int64
+#   description: Source identifier in Gaia E/DR3
+#   meta: !!omap
+#   - {ucd: meta.id.cross}
+# - name: angular_distance
+#   unit: mas
+#   datatype: float32
+#   description: Angular distance between the two sources
+#   meta: !!omap
+#   - {ucd: pos.angDistance}
+# - name: magnitude_difference
+#   unit: mag
+#   datatype: float32
+#   description: G band magnitude difference between the sources
+#   meta: !!omap
+#   - {ucd: phot.mag;arith.diff}
+# - name: proper_motion_propagation
+#   datatype: bool
+#   description: Have DR4 coordinates been proper motion corrected?
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: probable_match
+#   datatype: bool
+#   description: Are both sources probably associated with the same astronomical object?
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# schema: astropy-2.0
+source_id dr3_source_id angular_distance magnitude_difference proper_motion_propagation probable_match
+2991678303464551808 2991678303464551808 0.18181838 0.015444756 True True

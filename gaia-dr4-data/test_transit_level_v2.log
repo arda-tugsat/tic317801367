@@ -1,0 +1,3 @@
+nominal {'ccd_dchi2_jerk_q': [3.9, 8.3, 11.8], 'transit_dbic_kep_q': [nan, -28.4, -25.5], 'frac_transit_gt20': 0.0}
+pessimistic {'ccd_dchi2_jerk_q': [12.4, 29.9, 40.8], 'transit_dbic_kep_q': [nan, -8.1, -1.0], 'frac_transit_gt20': 0.0}
+ACCEPTANCE transit-level false-orbit rate <= 5 % at DBIC > 20: PASS

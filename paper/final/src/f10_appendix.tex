@@ -1,0 +1,29 @@
+% the appendix title needs room for itself and the first heading; with less, it starts the next column
+\headroom{9}
+\appendix
+\restartappendixnumbering
+
+\section{Transit times} \label{sec:ttimes}
+
+Table~\ref{tab:ttimes} lists the mid-transit times of the 18 transits observed by \tess, measured as described in Section~\ref{sec:ttv}.
+
+\begingroup\setlength{\tabcolsep}{2.5pt}
+\begin{deluxetable}{ccccccc}[h!]
+\tabletypesize{\footnotesize}
+\tablecaption{Mid-transit times of \target\label{tab:ttimes}}
+\tablehead{\colhead{Epoch} & \colhead{Sector} & \colhead{Data} & \colhead{Date} & \colhead{$T_c$ (BJD$_{\rm TDB}$)} & \colhead{$\sigma$} & \colhead{O$-$C} \\[-9pt] & & & & & \colhead{(min)} & \colhead{(min)}}
+\startdata
+\input{final/tab_ttimes.tex}
+\enddata
+\tablecomments{Epoch is the number of orbits since the epoch of Table~\ref{tab:transit}, and O$-$C is relative to that ephemeris. Uncertainties are formal; the scatter implies that they are underestimated by a factor of \ninflation.}
+\end{deluxetable}
+\endgroup
+
+\section{Earlier reports and other signals} \label{sec:novelty}
+
+On 2026 November 29 and 30 neither star had an entry in the ExoFOP lists of TOIs (8\,175 rows) and community candidates (5\,139 rows), and the F star had none among the SPOC threshold-crossing events of Sectors~1--108. The red dwarf has one, at 14.2011\,d, made of two events, one on its rotational modulation and one immediately before a flare, neither at an 11.62-day transit. The F star is not in the \tess\ eclipsing-binary catalogue of \citet{prsa2022}, the T16 catalogue \citep{roth2026}, the \gaia\ DR3 tables of eclipsing binaries and variables, VSX, ASAS-SN, ATLAS or the Zwicky Transient Facility, or among the vetted eclipsing binaries of \citet{kostov2025}, although it is in their unvetted list of stars with eclipse-like features, without a period or depth. Two automated searches of the full-frame images list it with a score of zero: \citet{ijspeert2024}, with a period of 12.708\,d and a reference time of BTJD 2208.163, 3\,min from the measured middle of the transit of Sector~33 at epoch 63, and \citet{green2023}, with 0.451\,d, close to the rotation period of the red dwarf. On 2026 December 8 the ExoFOP pages of both stars still listed no TOI, community candidate or uploaded file. No companion was listed in the Washington Double Star Catalog \citep{mason2001}, by \citet{elbadry2021} or among the non-single stars of \gaia\ DR3, and RAVE, APOGEE, GALAH and LAMOST have not observed the star. On \nFvQueryDate\ SIMBAD had no entry for either star, and \target\ was in neither the DR4 table of planetary-transit candidates \citep{binnenfeld2026} nor its table of exoplanet candidates. What this paper adds to the DR4 rows of Section~\ref{sec:dr4data} is the identification of the spectroscopic orbit with a transit, the radius and mass of the transiting star, the test of the outer orbit against control stars, and the geometry of the triple.
+
+A search of Sectors~107--110 for further periodic transits (up to 33\,d) finds its strongest peak at \nFvBlsP\,d (SDE \nFvSdeSearch), which is also the strongest peak in most of the searches of injected planets that missed their planet; I attribute it to noise. A scan of all sectors for single events of 2--10\,h finds \nSingNreal\ events above $5\sigma$, each instrumental, on the red dwarf or absent from the unflagged data, except one 10-h dip in Sector~6 that a local baseline reduces to below $2\sigma$ and that QLP and TGLC do not show. \gaia\ DR4 lists a rotation period of \nRotP\,d for the F star, which loses its significance when a signal locked to the scan angle is removed. Doppler beaming by the orbit of the F star would be \nBeamExp\,ppm, far below the noise of the \tess\ data.
+
+% the heading of the reference list is not left alone at the foot of a page
+\headroom{9}
