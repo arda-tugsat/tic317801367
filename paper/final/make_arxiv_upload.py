@@ -9,7 +9,8 @@ publication/3-arxiv/:
   upload-contents/aastex631.cls the class file the paper was built and checked with
   upload-contents/00README.json asks arXiv to compile ms.tex with xelatex, the engine of the checked build
   UPLOAD-THIS-FILE.zip          the same files at the root of a zip archive: the one file to upload
-  check-preview-against-this.pdf  the zip, unpacked into an empty folder and compiled with tectonic (XeTeX)
+  A Star Disguised as a Planet.pdf  the zip, unpacked into an empty folder and compiled with tectonic (XeTeX); compare
+                                arXiv's preview with it, and attach it to endorsement requests
   copy-into-arxiv-form.txt      title, author, abstract (plain text), comments, categories, licence
 The text of the test build is compared with paper/tic317801367_final.pdf; the script stops on any difference.
 """
@@ -28,6 +29,7 @@ PAPER = ROOT / "paper"
 OUT = ROOT / "publication" / "3-arxiv"
 REL = json.loads((ROOT / "src" / "final" / "release" / "release.json").read_text(encoding="utf-8"))
 CONTENTS = OUT / "upload-contents"
+PREVIEW = OUT / "A Star Disguised as a Planet.pdf"
 TEC = "C:/Users/tugsat/AppData/Local/hermes/tools/tectonic-0.17.0/tectonic.exe"
 CLS = Path("C:/Users/tugsat/AppData/Local/TectonicProject/Tectonic/cache/bundles/data/"
            "6ffe055852f8faf66c0acbe1a7fb27f87b869a90bad1204f3bf4d9683f597c7c/aastex631.cls")
@@ -123,7 +125,7 @@ with tempfile.TemporaryDirectory() as td:
     log = (Path(td) / "ms.log").read_text(encoding="utf-8", errors="replace")
     warn = [l_ for l_ in log.split("\n") if re.search(r"LaTeX Warning|Overfull|undefined", l_)]
     used_cls = re.findall(r"\(\./aastex631\.cls|aastex631\.cls", log)
-    shutil.copy2(Path(td) / "ms.pdf", OUT / "check-preview-against-this.pdf")
+    shutil.copy2(Path(td) / "ms.pdf", PREVIEW)
 
 
 def words(pdf):
@@ -131,7 +133,7 @@ def words(pdf):
     return len(d), " ".join(" ".join(pg.get_text() for pg in d).split())
 
 
-n_new, t_new = words(OUT / "check-preview-against-this.pdf")
+n_new, t_new = words(PREVIEW)
 n_ref, t_ref = words(PAPER / "tic317801367_final.pdf")
 same = t_new == t_ref
 if not same:
