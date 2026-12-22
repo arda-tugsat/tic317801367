@@ -34,3 +34,8 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0006-8631-2727"
       affiliation: "Independent researcher, Istanbul, Türkiye"
   year: 2026
+  journal: "arXiv e-prints"
+  url: "https://arxiv.org/abs/2612.18653"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.18653"

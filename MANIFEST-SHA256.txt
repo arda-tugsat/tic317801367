@@ -2,7 +2,7 @@ sha256  bytes  path
 ec4df935a93267aaeeb4962012d55beb1156f13a21b590022836f59c2a86f176          310  .gitattributes
 16a2c3e5123d9dd32f0451c6b2cb46581c9d8d2ea4727813a7252551e1ced345           59  .gitignore
 e19a4a48f2a04019ba06b52118eb696de830067fa3643b00085f82df4c86212c      3831968  catalogs/toi_snapshot_20261130_0125.csv
-b5a1e7ff6d8a70024356473c0e66c1d24a8876cfa82d5fe99be70340f4c2be6b         1121  CITATION.cff
+f7491ef64740ee3368933f53fe3a1d812a92e885e5756d199e12e1d78c1d7b21         1256  CITATION.cff
 f0c2195325f6dc6749c48aab4c45285fca2b237e635641b4701290996feafbe6        27478  data/gost/gost_ctl_00.csv
 a5bde3f17e66ee06b6b7ed86ec5b8ae9d143588f9607e1ea72cd06470855ad74        23570  data/gost/gost_ctl_01.csv
 020010f7075e7148c65713746ef8cc14e7110ede07b9a4f4cdd9dec7ec71eeca        21221  data/gost/gost_ctl_02.csv
@@ -1087,7 +1087,7 @@ e1b0ce43b584965a9803fdacbd2be5b1cb27ff6830c9af85cb6ccc935ba75a0b        89096  p
 2a2e4a3de133f41e1363ca9088037a287b897ce7768d0956122107fca49a76fb        14582  paper/v5/bib.tex
 48045b13e0c7fc74f5d09933d7734544443ff0055e47471ba7601f6f9df43c5e        40177  paper/v5/numbers_listing.txt
 ceb63d3c240e8df7ba0141a26dd5f20b74b2de0a34253c1c7544ec0c35e618d0         5534  paper/verify_crossref.py
-661d068ae5ddb18d1c6ff1b3b0de823210cb66796e650e96ca32007ec45dc60d         9107  README.md
+1da0f584273a6adf06533022912a93387729473386840a8c666b03d1c2a50d7e         9163  README.md
 e6874813fa6a061b1d90c8f8ca49c0b1e11737ced0c6296a0c58e733eec03dc9         7319  research/05_DR4_PREREGISTRATION.md
 91ba5b5d57ff2875d7c87713d893d68dc7a50229964f18260a98f8eb5290ba5f        15741  research/05b_ADDENDUM1.md
 4a3da6b946f9942e19e1c9155568c11a9adde7fe4f47fd7f5086d205b3521cc3         7969  research/05c_ADDENDUM2_DR4_SCORECARD.md
@@ -1598,7 +1598,7 @@ c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c        11358  s
 45515634ab33872b8fd709d01451b40a3f93ca9e4b5a761c9c8f9ab5c4692f12         1068  src/final/release/LICENSE-DATA.md
 9795d571857882cf2dc0f6ea24b35e0e309abfe29cfc9de9ae80359da4714423        25840  src/final/release/media/model.jpg
 972851cfc4e60e0b22784d4d1baedd72f331c88dceab8d79c404a4ddfd7be2a5         8877  src/final/release/README.template.md
-32b0b7966943d7a17e8e11d39023bd3f36061e3e911796486224151fd3e4e38b          175  src/final/release/release.json
+47180fa9094e47804a3995a83c0a21ffb78799fe78adfc6178e481a2c9e7537d          185  src/final/release/release.json
 cc77ca722ddf4b990635a24389800b2f4a1d667e5d680dd161cbf14aebf1b7a9         3412  src/final/tglc_depth.py
 4de6e6e6a50796ff8a0ff7d9d8e1f99b5b90b33d6629ea6c9c4085a79404ac9e         5001  src/fit_fstar.py
 e1e16d218fdcf646877fcafe365e92bd3fbc4842c9285b2a9c616f8801bd4ccb         4613  src/fit_transit.py
