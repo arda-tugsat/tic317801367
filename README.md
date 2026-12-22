@@ -3,7 +3,7 @@
 Data, code, dated records and an interactive 3D model for the paper
 
 > **A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367**
-> Arda Tuğsat (2026). [PDF](paper/tic317801367_final.pdf) · Data: [doi:10.5281/zenodo.24982208](https://doi.org/10.5281/zenodo.24982208)
+> Arda Tuğsat (2026). [arXiv:2612.18653](https://arxiv.org/abs/2612.18653) · [PDF](paper/tic317801367_final.pdf) · Data: [doi:10.5281/zenodo.24982208](https://doi.org/10.5281/zenodo.24982208)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24982208.svg)](https://doi.org/10.5281/zenodo.24982208)
 
