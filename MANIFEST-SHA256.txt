@@ -1046,6 +1046,7 @@ c40e0a2da27c6db3eabe627e2e2ba8c033de244b15e805a33ec4425d026fd7b7        19974  p
 b975ac141adaac98e41320ac1b216068c823df381c022593ff44798ad4b1f6ae        32756  paper/arxiv-source/figures/fig_rv.pdf
 81c954f44701888dac56cae1aa9d4513adac471208c399181509072384f78803       191093  paper/arxiv-source/figures/fig_sectors.pdf
 cfc41bcee62c0e7c39ac55d22829b8c0315fdda20a652733e2f76eba93b2304a       168412  paper/arxiv-source/ms.tex
+0f2ee115e26e89bce8b4c944d21a7608a880ed88f95ebff4233ad5de59523022          627  paper/data/transit_times.csv
 d9537db57e23fd8af45c663c0e71c36700d98d75a9ecf0c47d834dcdbd0f10cc        39750  paper/figures_v5/fig_astrom.pdf
 9ac95054a8ad5d0ce24dfc98accdb8687a1f3bb10810511e72daab90503aa655       117214  paper/figures_v5/fig_fit.pdf
 c40e0a2da27c6db3eabe627e2e2ba8c033de244b15e805a33ec4425d026fd7b7        19974  paper/figures_v5/fig_gaiaphot.pdf
@@ -1087,7 +1088,7 @@ e1b0ce43b584965a9803fdacbd2be5b1cb27ff6830c9af85cb6ccc935ba75a0b        89096  p
 2a2e4a3de133f41e1363ca9088037a287b897ce7768d0956122107fca49a76fb        14582  paper/v5/bib.tex
 48045b13e0c7fc74f5d09933d7734544443ff0055e47471ba7601f6f9df43c5e        40177  paper/v5/numbers_listing.txt
 ceb63d3c240e8df7ba0141a26dd5f20b74b2de0a34253c1c7544ec0c35e618d0         5534  paper/verify_crossref.py
-1da0f584273a6adf06533022912a93387729473386840a8c666b03d1c2a50d7e         9163  README.md
+c4077de607f6c52eed1bcd523105823afd07f6f3bbccfb1c2a346e9fd8be7079         9449  README.md
 e6874813fa6a061b1d90c8f8ca49c0b1e11737ced0c6296a0c58e733eec03dc9         7319  research/05_DR4_PREREGISTRATION.md
 91ba5b5d57ff2875d7c87713d893d68dc7a50229964f18260a98f8eb5290ba5f        15741  research/05b_ADDENDUM1.md
 4a3da6b946f9942e19e1c9155568c11a9adde7fe4f47fd7f5086d205b3521cc3         7969  research/05c_ADDENDUM2_DR4_SCORECARD.md
